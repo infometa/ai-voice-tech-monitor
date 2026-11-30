@@ -690,3 +690,26 @@
 - 智能家居补充：smarthomeassistant.co.uk 近两日无 AI 新品（首页仍为 Home Assistant 指南与英国网络星期一门锁/门铃促销） | https://smarthomeassistant.co.uk/ | 2026-11-27 复查
 - 关注：联想来酷「行者 ONE」11/28 开售；青岛文旅大会 11/28 计划首发「文旅 Agent 2.0」；Nothing Ear (note) 12/8 发布（此前已收录）
 - 关注：消息称小米 AI 眼镜 2 代将于 12 月中旬与小米 18 标准版同步上市（含 Q95 Pro、电致变色镜片版及 Q95 显示版，尚未官方确认） | 官网未核实 | https://www.ithome.com/1/033/203.htm | 报道 2026-11-27
+
+## 2026-11-28
+- 联想来酷「行者 ONE」外骨骼正式开售（1.8kg，首发 ¥6999 / 定价 ¥7999；11/23 上架时已收录，本次为开售跟进） | 官网未单独核实（京东已开售） | https://www.ithome.com/1/034/015.htm ; https://finance.sina.com.cn/tech/digi/2026-11-28/doc-inkaifyy9106418.shtml | 开售 2026-11-28
+- GemRing R2（新加坡 JAGAT 智能健康戒指，日本 Makuake 众筹，早鸟 29,300 日元起，计划零售 46,600 日元，应用无订阅；最早 2027-03 交付） | https://shop.gemring.ai/ ; https://www.makuake.com/project/gemringr2/ | https://prtimes.jp/main/html/rd/p/000000001.000191374.html ; https://www.smartwatchlife.jp/101904/ | 众筹开启 2026-11-27
+- 俄罗斯储蓄银行（Sber）Green 2.0 人形、运动机器人「尤尼」（Yuni）及轮足配送机器人（GreenVLA 2.0，莫斯科 AI Journey 亮相，无公开售价） | 官网未单独核实 | https://www.rbc.ru/finances/26/11/2026/6b084f5dcabec9ea8a489475 ; https://www.dronenews.org/story/sber-unveils-its-green-2-0-humanoid-and-two-more-robots-built-on-its-greenvla-2-0-model | 2026-11-26
+- 开源鸿蒙 RoboOH 2.0 具身智能操作系统（南京开源鸿蒙技术大会；同场设备平台 1.0、统一互联 3.0） | https://gitcode.com/openharmony-robot | https://www.ithome.com/1/033/980.htm ; https://www.nbd.com.cn/articles/2026-11-28/4661986.html | 2026-11-28
+- 🔥 旧项目：Snap SPECS AR 眼镜开始向预订用户发货（2026-09-16 已收录，起售 $2,195 / 含蜂窝盒 $2,395；新订单排至 2027 年初，仅美/英/法可订） | https://specs.com/ | https://vr.org/articles/snap-specs-starting-to-ship-preorders-new-orders-early-2027 | 发货报道约 2026-11-26
+- 智能家居补充：smarthomeassistant.co.uk 近两日无 AI 新品（有英国网一促销盘点更新，活动至 12/1，非新品） | https://smarthomeassistant.co.uk/ | https://smarthomeassistant.co.uk/articles/home-automation/black-friday-smart-home-deals-uk | 2026-11-28 复查
+- 关注：青岛「文旅 Agent 2.0」大会已到 11/28 预定日，公开报道仍为 11/26 会前预告，未见会后产品细节与签约名单；Nothing Ear (note) 12/8 发布；消息称小米 AI 眼镜 2 代或 12 月中旬与小米 18 同步上市（尚未官方确认）
+
+## 2026-11-29
+- 长兴文旅 AI 伴游系统（景小智；长兴县文广旅体局、县融媒体中心联合上线，覆盖太湖龙之梦、太湖博物馆等核心点位） | https://www.aidaoyou.com.cn/ | https://www.15386.cn/post/221787.html （旅荐网转载，文末来源标注「长兴文旅」；未见县政府网站原文） | 报道 2026-11-29
+- 优必选 Walker S3 工业人形机器人（174cm / 59.3kg / 51 DoF，官方称 8 小时作业、30 秒双电池热插拔，无公开售价） | https://www.ubtrobot.com/cn | https://www.yicai.com/news/103458842.html ; https://finance.sina.com.cn/tech/roll/2026-11-29/doc-inkakuah8630141.shtml | 2026-11-29
+- Udgam Labs Alder-1.6B（Apache-2.0 开源本地小模型，1.59B，从零训练全项目约 980 美元，GGUF Q8_0 约 1.6GB） | https://udgamlabs.com/blog/alder ; https://huggingface.co/udgamlabs/alder-1.6b | https://udgamlabs.com/blog/alder | 2026-11-28
+- 智能家居补充：smarthomeassistant.co.uk 近两日无 AI 新品（首页为英国 Cyber Monday 门锁/门铃/扫地机促销，活动至 12/1，非新品） | https://smarthomeassistant.co.uk/ | 2026-11-29 复查
+- 关注：青岛「文旅 Agent 2.0」大会已过 11/28 预定日，公开报道仍为 11/26 会前预告，未见会后产品细节与签约名单；Nothing Ear (note) 12/8 发布；三星/Google/Gentle Monster 智能眼镜 12/10 在韩国和美国正式开售，二次预售近日已重新开放；消息称小米 AI 眼镜 2 代或 12 月中旬与小米 18 同步上市（尚未官方确认）
+
+## 2026-11-30
+- 青岛「文旅 Agent 2.0」与「游拍AI·智游系统」（第三届 AI 赋能青岛文旅发展大会正式发布并现场演示；华普索道、青岛市咖啡协会、奈良鹿岛（青岛）森林公园、仕好传媒、显生纪意向签约） | 官网未单独核实 | https://epaper.qingdaonews.com/qdzb/html/2026-11/30/content_144744_4060823.htm ; https://sd.ifeng.com/c/8yTeLY9vB3f | 发布 2026-11-28（青岛早报 11/29 讯，11/30 见报）
+- 兰州复古拍报机与商圈「人生四格」大头贴落地（地铁东方红广场站 A3 纪念报纸；兰州中心、王府井等实体出片；非 AI 新品，属落地观察） | 未见品牌官网 | https://gansu.gansudaily.com.cn/system/2026/11/28/031465518.shtml | 报道 2026-11-28
+- Moeru AI Verre-26B-A3B-Preview-1129（Apache-2.0，Inkling-2-Mini 后训练预览，20.2GB，保留 1M 上下文/视觉/工具调用，另提供 GGUF 与 LoRA） | https://blog.moeru.ai/introducing-verre/ ; https://huggingface.co/moeru-ai/Verre-26B-A3B-Preview-1129 | https://blog.moeru.ai/introducing-verre/ | 2026-11-29
+- 智能家居补充：smarthomeassistant.co.uk 近两日无 AI 新品（首页为英国 Cyber Monday 门锁/门铃/扫地机促销，活动至 12/1，非新品） | https://smarthomeassistant.co.uk/ | 2026-11-30 复查
+- 关注：Nothing Ear (note) 12/8 发布；三星/Google/Gentle Monster 智能眼镜 12/10 在韩国和美国正式开售；AROTI R1 众筹页仍为即将上线，官方预告 12/15 开始（此前曾预告 11/16），押金 $10 可 $199 锁定；消息称小米 AI 眼镜 2 代或 12 月中旬与小米 18 同步上市（尚未官方确认）；乎零 AI 语音健康戒指原计划 11 月底预售，截至复查仍未见公开开启
