@@ -50,12 +50,12 @@
     <header>
       <h1>🎤 AI 语音技术监控仪表盘</h1>
       <div class="subtitle">每天自动更新的 TTS、ASR、语音克隆、语音模型与相关硬件动态</div>
-      <div class="meta">最后更新：2026-11-29 · 今日无重大全新发布，以下为近期值得关注的更新</div>
+      <div class="meta">最后更新：2026-11-30 · 今日无重大全新模型发布，以下为近期值得关注的更新</div>
     </header>
 
     <div class="card">
       <h2 style="margin-top:0;font-size:18px;">📋 最新技术与模型（去重后）</h2>
-      <p style="margin-bottom:16px;">近期（2026-11-26至29）已上线、有API/demo/开源权重的可用技术：重点关注开源高性能流式ASR、多语言方言升级与端侧实时TTS。</p>
+      <p style="margin-bottom:16px;">近期（2026-11-26至30）已上线、有API/demo/开源权重的可用技术：重点关注多语言方言扩展与实时语音智能体全链路升级。</p>
       <table>
         <thead>
           <tr>
@@ -70,40 +70,31 @@
         </thead>
         <tbody>
           <tr>
-            <td><a href="https://github.com/salute-developers/GigaAM" target="_blank">Sber GigaAM-v4 / Multilingual-v2</a><br><small>开源高性能流式ASR</small></td>
-            <td>2026-11-27</td>
-            <td>Sber开源ASR模型：GigaAM-v4（238M，俄英，超越Whisper large-v3）、Multilingual-v2（776M，21种语言）。支持流式（160/320/640ms）、低延迟，MIT许可。</td>
-            <td>是（HF权重、GitHub代码可直接部署，支持Transformers/ONNX）</td>
-            <td>是（MIT）</td>
-            <td>本地/边缘语音转写、多语言会议记录、俄罗斯/CIS语言应用、开源语音助手</td>
-            <td class="score">9/10（小模型高性能、完全开源易部署；多语言覆盖好，适合自托管）</td>
-          </tr>
-          <tr>
             <td><a href="https://x.com/Alibaba_Qwen/status/2125798914490249411" target="_blank">Qwen-Audio-3.1 多语言与方言扩展</a><br><small>方言强化</small></td>
-            <td>2026-11-26/27</td>
-            <td>阿里通义Qwen语音模型家族升级：ASR扩至59种语言+8种中文方言，TTS扩至65种语言+6种方言，Realtime扩至53种语言+6种方言。强化方言识别与合成。</td>
+            <td>2026-11-26</td>
+            <td>阿里通义Qwen语音模型家族升级：ASR扩至59种语言+8种中文方言，TTS扩至65种语言+6种方言，Realtime扩至53种语言+6种方言。强化方言识别与合成，价格不变。</td>
             <td>是（官方宣布已可用，有云端API与demo）</td>
-            <td>部分（生产端点多为托管API，部分基础模型开源）</td>
+            <td>否（云端闭源API，无开源权重）</td>
             <td>中文方言语音识别/合成、多语言客服、实时语音助手、跨语言内容制作</td>
             <td class="score">8.5/10（覆盖广、方言实用性强；需API调用，各语言实际准确率需实测）</td>
           </tr>
           <tr>
-            <td><a href="https://huggingface.co/Zyphra/ZONOS3-Mini" target="_blank">Zyphra ZONOS3-Mini</a><br><small>端侧实时语音克隆TTS</small></td>
-            <td>2026-11-11/12</td>
-            <td>开源TTS模型（Apache 2.0），支持43种语言零样本语音克隆，情绪/语速等细粒度控制，可在浏览器与手机上实时运行（100M活跃参数）。</td>
-            <td>是（HF权重、开源运行时、浏览器demo可用）</td>
-            <td>是（Apache 2.0）</td>
-            <td>边缘/离线配音、游戏角色语音、移动端内容创作、低延迟本地TTS</td>
-            <td class="score">8.5/10（实时端侧运行、完全开源；多语言与控制力强，成熟度高）</td>
+            <td><a href="https://www.nxrte.com/zixun/73575.html" target="_blank">ZEGO 即构 AI Agent 语音通话全链路升级</a><br><small>实时互动</small></td>
+            <td>2026-11-27</td>
+            <td>即构实时互动AI Agent全链路升级：多厂商ASR（腾讯、阿里、火山、微软、ElevenLabs等），多情感TTS（MiniMax、豆包、CosyVoice等），支持自然语气填充词与方言控制，普通话识别99%+。</td>
+            <td>是（商业产品已上线，有SDK与API）</td>
+            <td>否（闭源商业服务）</td>
+            <td>AI陪伴、智能客服、数字人直播、实时语音互动应用</td>
+            <td class="score">8/10（低延迟实时体验优化好，多厂商适配方便；需付费，具体效果依赖集成）</td>
           </tr>
           <tr>
-            <td><a href="https://github.com/meituan-longcat/LongCat-AudioDiT" target="_blank">Meituan LongCat-AudioDiT</a><br><small>高保真扩散TTS</small></td>
-            <td>近期开源（新闻覆盖中）</td>
-            <td>美团开源扩散式TTS（MIT），直接在波形潜空间生成，零样本语音克隆SOTA水平（1B/3.5B版本），Seed基准相似度领先。</td>
-            <td>是（GitHub代码、HF权重可用，有推理脚本）</td>
+            <td><a href="https://github.com/jamiepine/voicebox" target="_blank">Voicebox 本地语音工作室</a><br><small>开源本地工具</small></td>
+            <td>持续更新（近期关注度提升）</td>
+            <td>开源本地优先AI语音工作室（MIT），支持多引擎（Qwen3-TTS、Chatterbox等）零样本语音克隆、Whisper转写、本地LLM与MCP集成，完全离线运行。</td>
+            <td>是（GitHub开源，有桌面应用与demo）</td>
             <td>是（MIT）</td>
-            <td>高质量语音克隆、内容创作配音、本地部署TTS、研究与定制</td>
-            <td class="score">8/10（克隆质量高、开源；需GPU，推理速度与成熟度一般）</td>
+            <td>本地配音、隐私优先语音克隆、AI智能体语音输出、离线内容创作</td>
+            <td class="score">8.5/10（完全本地免费、多引擎灵活；易用性高，适合自托管）</td>
           </tr>
         </tbody>
       </table>
@@ -112,7 +103,7 @@
     <div class="card">
       <h2 style="margin-top:0;font-size:18px;">📊 当前趋势</h2>
       <div class="trend">
-        2026-11-29 监测：语音AI继续向低延迟、端侧/本地部署与开源小模型倾斜（GigaAM流式ASR、ZONOS3-Mini浏览器实时TTS）；多语言一致性与方言支持加速（Qwen中文方言扩展、GigaAM 21语）；语音克隆与细粒度控制（情绪、音调）成为标配。开源方案使自托管更易实现，云端API则强调易用与多语言覆盖。
+        2026-11-30 监测：语音AI继续向低延迟实时互动与多语言/方言一致性倾斜（Qwen方言扩展、ZEGO全链路自然语气优化）；开源本地工具（如Voicebox）使自托管语音克隆与转写更易实现。云端API强调易用与广覆盖，开源方案则降低成本与隐私风险。整体趋势为端到端实时性能提升与多语言能力加速普及。
       </div>
     </div>
 
