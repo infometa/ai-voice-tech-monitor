@@ -50,12 +50,12 @@
     <header>
       <h1>🎤 AI 语音技术监控仪表盘</h1>
       <div class="subtitle">每天自动更新的 TTS、ASR、语音克隆、语音模型与相关硬件动态</div>
-      <div class="meta">最后更新：2026-11-30 · 今日重点：实时语音翻译加速、语音智能体轮次优化与轻量开源TTS</div>
+      <div class="meta">最后更新：2026-12-01 · 今日重点：Qwen TTS 登顶排行榜、轻量开源语音合成与全双工推理模型</div>
     </header>
 
     <div class="card">
       <h2 style="margin-top:0;font-size:18px;">📋 最新技术与模型（去重后）</h2>
-      <p style="margin-bottom:16px;">近期（2026-11-25至30）已上线、有API/demo/开源权重的可用技术：重点关注实时翻译延迟降低、语音智能体端到端轮次与轻量边侧开源方案。</p>
+      <p style="margin-bottom:16px;">近期（2026-11-29至12-01）已上线、有API/demo/开源权重的可用技术：重点关注高质量托管TTS、轻量本地开源模型与全双工语音推理。</p>
       <table>
         <thead>
           <tr>
@@ -70,58 +70,49 @@
         </thead>
         <tbody>
           <tr>
-            <td><a href="https://www.deepl.com/en/products/voice/aure" target="_blank">DeepL Aure v2</a><br><small>实时语音翻译</small></td>
-            <td>2026-11-26</td>
-            <td>端到端语音到语音翻译模型，延迟中位数比前作降低50%，支持英语等六种语言，表现力与准确度提升。已集成至DeepL Voice产品。</td>
-            <td>是（商业产品已上线，无需额外设置）</td>
-            <td>否（闭源）</td>
-            <td>在线会议实时翻译、多语言对话、商业跨语言沟通</td>
-            <td class="score">9/10（实时性强、已落地；语言覆盖初期有限）</td>
+            <td><a href="https://artificialanalysis.ai/text-to-speech/models/qwen-audio-3-1-tts-plus" target="_blank">Qwen-Audio-3.1-TTS-Plus</a><br><small>阿里巴巴 TTS</small></td>
+            <td>2026-11-30</td>
+            <td>登顶Artificial Analysis Speech Arena两大榜（Provider Voice与Controlled Voice），支持语音克隆与65语言，价格约$27.59/百万字符，质量超越ElevenLabs。</td>
+            <td>是（阿里云API可用）</td>
+            <td>否（闭源托管）</td>
+            <td>内容创作、有声书、品牌声音、语音智能体</td>
+            <td class="score">9/10（质量与性价比优异；生成速度较慢）</td>
           </tr>
           <tr>
-            <td><a href="https://aws.amazon.com/about-aws/whats-new/2026/11/transcribe-turbo-preview/" target="_blank">Amazon Transcribe Turbo</a><br><small>STT 语音智能体</small></td>
-            <td>2026-11-25</td>
-            <td>下一代语音转文字，流式WER降低约14%（英语），支持语义轮次检测（非仅静默）与运行时提示，针对语音智能体优化。</td>
-            <td>是（公开预览，无API变更）</td>
-            <td>否（闭源）</td>
-            <td>语音智能体、呼叫中心、实时会议转写</td>
-            <td class="score">8.5/10（轮次优化实用，准确度提升；预览阶段）</td>
+            <td><a href="https://github.com/ysharma3501/VelvetVoice" target="_blank">VelvetVoice</a><br><small>轻量开源TTS</small></td>
+            <td>2026-11-29/30</td>
+            <td>轻量高速流匹配TTS，支持语音克隆、文本提示声线设计（如“scary zombie”）、情绪/音高控制与复杂文本规范化，GPU可达数百倍实时。</td>
+            <td>是（GitHub + Hugging Face权重与代码可用）</td>
+            <td>是（Apache 2.0 / CC-BY-4.0）</td>
+            <td>本地/边侧语音合成、私有化应用、创意声线设计</td>
+            <td class="score">8.5/10（超轻量易部署；新发布成熟度待验证）</td>
           </tr>
           <tr>
-            <td><a href="https://www.assemblyai.com/blog/introducing-assemblyai-stt-3-7" target="_blank">AssemblyAI STT-3.7</a><br><small>实时STT家族</small></td>
-            <td>2026-11-18</td>
-            <td>三种模型：实时对话、语音智能体（86ms最终转录）与预录音频。32语言，优化说话人标签与低延迟。</td>
-            <td>是（API已可用）</td>
-            <td>否（闭源）</td>
-            <td>语音智能体、实时字幕、会议笔记、呼叫转写</td>
-            <td class="score">9/10（低延迟强、分场景优化好）</td>
-          </tr>
-          <tr>
-            <td><a href="https://github.com/Edge0-AI/Audio8_TTS" target="_blank">Audio8 TTS (Realistic-Air / 0.1B)</a><br><small>轻量开源TTS</small></td>
-            <td>2026-11（GGUF支持近期）</td>
-            <td>Apache 2.0开源零样本声音克隆TTS，0.6B支持23语言，0.1B极轻量。支持CPU、ONNX INT8、llama.cpp/GGUF流式与生产部署。</td>
-            <td>是（权重与代码可用）</td>
+            <td><a href="https://www.rightnowai.co/blog/rightnow-duplex" target="_blank">RightNow Duplex</a><br><small>全双工推理语音</small></td>
+            <td>2026-11-30</td>
+            <td>开源全双工语音推理模型，边听边思再答，支持打断，思考后准确率从65%提升至96%，首音约1秒。</td>
+            <td>是（代码与权重开源，可自托管）</td>
             <td>是（Apache 2.0）</td>
-            <td>端侧/本地AI助手、私有化TTS、边缘设备、低成本语音克隆</td>
-            <td class="score">8.5/10（轻量易部署、多语言实用；音质依赖语言）</td>
+            <td>语音智能体、客服辅助、实时对话系统</td>
+            <td class="score">8/10（推理能力强；评测规模有限）</td>
           </tr>
           <tr>
-            <td><a href="https://github.com/k2-fsa/OmniVoice" target="_blank">Xiaomi OmniVoice</a><br><small>多语言开源TTS</small></td>
-            <td>2026-05（近期关注度升）</td>
-            <td>开源零样本TTS，覆盖600+语言，中文WER低至0.84%，支挃-10秒克隆与自然语言声线设计，RTF可低至0.025。</td>
-            <td>是（权重开源）</td>
-            <td>是（Apache 2.0）</td>
-            <td>多语言本地化、游戏NPC语音、低资源语言TTS、内容创作</td>
-            <td class="score">8/10（语言覆盖极广；大模型部署需注意资源）</td>
+            <td><a href="https://x.com/Alibaba_Qwen/status/2127335657353969688" target="_blank">Qwen-Audio-3.1-Live</a><br><small>全双工实时语音</small></td>
+            <td>2026-11-30</td>
+            <td>全双工实时语音模型，支持边聊边办事，与自定义后台模型/业务Agent集成，智能轮次与持续生成。</td>
+            <td>是（QwenCloud / 百炼API可用）</td>
+            <td>否（闭源）</td>
+            <td>客服、移动助手、车载语音、数字人</td>
+            <td class="score">8.5/10（实时任务协作强；依赖云端）</td>
           </tr>
           <tr>
-            <td><a href="https://github.com/zyphra/Zonos" target="_blank">Zyphra ZONOS3-Mini</a><br><small>浏览器/手机TTS</small></td>
-            <td>2026-11-09</td>
-            <td>Apache 2.0开源TTS，43语言零样本克隆，可在浏览器或手机实时运行，首音延迟极低。</td>
-            <td>是（权重与运行时可用）</td>
-            <td>是（Apache 2.0）</td>
-            <td>浏览器应用、移动端TTS、本地语音克隆、游戏叙事</td>
-            <td class="score">8.5/10（边侧友好、多语言强）</td>
+            <td><a href="https://github.com/QwenAudio/Qwen-Audio-Jev" target="_blank">Qwen-Audio-Jev</a><br><small>音频决策模型</small></td>
+            <td>2026-11-29/30</td>
+            <td>统一音频决策接口（Choice/Noul/Score），直接输出概率或评分，适用于说话人验证、音质评估等，无需自回归生成。</td>
+            <td>是（代码与权重可下载）</td>
+            <td>部分（代码MIT，权重非商业）</td>
+            <td>语音管线中的说话人验证、质量过滤、音频分类</td>
+            <td class="score">7.5/10（高效决策；非纯TTS/ASR，权重限制）</td>
           </tr>
         </tbody>
       </table>
@@ -130,7 +121,7 @@
     <div class="card">
       <h2 style="margin-top:0;font-size:18px;">📊 当前趋势</h2>
       <div class="trend">
-        2026-11-30 监测：语音AI重点向实时低延迟端到端方案（DeepL Aure v2语音到语音翻译延迟半减、Amazon Transcribe Turbo语义轮次、AssemblyAI智能体86ms转录）与轻量开源部署（Audio8 TTS、ZONOS3-Mini、OmniVoice）倾斜。开源模型在边侧与多语言覆盖上持续进步，云端API则强化语音智能体完整链路优化。整体趋势为降低延迟、提升轮次自然度与扩大可访问性。
+        2026-12-01 监测：语音AI趋势集中在高质量低成本TTS（Qwen-Audio-3.1-TTS-Plus登顶排行榜）、轻量开源本地模型（VelvetVoice等）与全双工推理/任务协作模型（RightNow Duplex、Qwen-Audio-3.1-Live）。开源小模型与边侧部署持续发力，云端则强化实时与推理能力。整体向低延迟、更自然轮次与可本地化方向发展。
       </div>
     </div>
 
