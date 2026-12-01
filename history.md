@@ -713,3 +713,16 @@
 - Moeru AI Verre-26B-A3B-Preview-1129（Apache-2.0，Inkling-2-Mini 后训练预览，20.2GB，保留 1M 上下文/视觉/工具调用，另提供 GGUF 与 LoRA） | https://blog.moeru.ai/introducing-verre/ ; https://huggingface.co/moeru-ai/Verre-26B-A3B-Preview-1129 | https://blog.moeru.ai/introducing-verre/ | 2026-11-29
 - 智能家居补充：smarthomeassistant.co.uk 近两日无 AI 新品（首页为英国 Cyber Monday 门锁/门铃/扫地机促销，活动至 12/1，非新品） | https://smarthomeassistant.co.uk/ | 2026-11-30 复查
 - 关注：Nothing Ear (note) 12/8 发布；三星/Google/Gentle Monster 智能眼镜 12/10 在韩国和美国正式开售；AROTI R1 众筹页仍为即将上线，官方预告 12/15 开始（此前曾预告 11/16），押金 $10 可 $199 锁定；消息称小米 AI 眼镜 2 代或 12 月中旬与小米 18 同步上市（尚未官方确认）；乎零 AI 语音健康戒指原计划 11 月底预售，截至复查仍未见公开开启
+
+## 2026-12-01
+- 新华网「票根经济」行业综述（敦煌莫高窟壁画票根扫码听讲解、集齐兑文创；引用中国演出行业协会带动系数 1:6.85；文中「十五五」表述为对此前已印发规划的引用，非当天新政策） | 无官方产品页 | http://csj.news.cn/20261201/f8341cb6de65449795318df376ab8048/c.html | 报道 2026-12-01
+- 魅族 PANDAER × 豆小宝 Pocket AI 终端（青少年随身 AI 设备，2.14 英寸 AMOLED、抽拉式 5MP 摄像头、Dora/豆包，基础版与联名版众筹价 799 元起 / 定价 999 元，预计 2027-01 中旬发货） | 官网未单独核实（DreamGoGo 热爱众筹 / B 站会员购） | https://www.ithome.com/1/035/078.htm ; https://www.leikeji.com/article/80879 ; https://finance.sina.com.cn/tech/mobile/n/n/2026-11-30/doc-inkappxc3242902.shtml | 众筹上线 2026-11-30（报道 2026-12-01）
+- 理想 AI 眼镜 Livis 11 月 OTA（App 2.10.0 / 固件 2.4.35：自适应音量；录音打点自动摘要，单击拍照关联录音节点）（好书记） | 官网未单独核实（理想同学 App） | https://www.ithome.com/1/034/659.htm | 2026-11-30
+- Verne Robotics Ardan（轮式双臂车间机器人，23×23 英寸底座，双臂各约 2.5 英尺，头显+腕部相机，示范教学，训练数据超 200 万条；预计 2027 年交付） | https://vernerobotics.com/ardan | https://vernerobotics.com/ardan ; https://www.roboticstomorrow.com/news/2026/11/30/verne-robotics-introduces-ardan-the-robot-youll-want-to-hug-pairing-approachable-design-with-frontier-physical-ai/27450 | 2026-11-30
+- FF EAI Robotics Ecosystem（FFR）中东发布六款机器人（Futurist / Master Mini / Nova / Nova Mini / Aegis Mega A / Faber；区域建议价 Nova Mini 起 1,190 迪拉姆，Faber 39.9 万–65 万迪拉姆；直销/租赁/RaaS；官方称仍为演示与潜在试点） | 官网未单独核实 | https://www.prnewswire.com/news-releases/ff-eai-robotics-ecosystem-ffr-debuts-six-robots-and-five-application-scenarios-at-dubai-event-opening-a-new-phase-for-physical-ai-commercialization-in-the-middle-east-302953236.html | 迪拜活动 2026-11-30（中文报道 2026-12-01）
+- Ai2 Olmicro（Apache-2.0 开源小模型套件，275M / 450M / 810M / 1.4B / 2.7B，64K 上下文，开放权重/数据/代码及 1,707 个中间检查点） | https://huggingface.co/collections/allenai/olmicro ; https://github.com/allenai/olmicro | https://huggingface.co/blog/allenai/olmicro | 2026-11-30
+- Mistral Clipstral / Mistral Multimodal Embed（Apache-2.0，约 12 亿参数多模态嵌入，图像/视频/多语言文本统一向量空间） | https://mistral.ai/news/mistral-multimodal-embed/ ; https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B | https://mistral.ai/news/mistral-multimodal-embed/ | 2026-11-30
+- 智能家居补充：smarthomeassistant.co.uk 近两日无 AI 新品（首页为英国选购指南与截至 12/1 的促销盘点，非新品） | https://smarthomeassistant.co.uk/ | 2026-12-01 复查
+- 关注：Nothing Ear (note) 12/8 发布；12/1 报道补充配套 App Essential（约 5 米外收音、自动转写、说话人区分、会前简报、日历同步、MCP 连接 Claude/ChatGPT）（好书记） | https://www.ithome.com/1/035/342.htm | 报道 2026-12-01（官方此前一日公布）
+- 关注：三星/Google/Gentle Monster 智能眼镜 12/10 在韩国和美国开售；AROTI R1 仍定 12/15 众筹，11/30 通稿给出公开价 $219、处方镜片 $59 起（此前预告 $10 押金锁 $199，以众筹页为准） | https://www.globenewswire.com/news-release/2026/11/30/3412095/0/en/aroti-r1-brings-ai-ar-to-everyday-eyewear-at-219-with-prescription-lenses-from-59.html | 通稿 2026-11-30
+- 关注：消息称小米 AI 眼镜 2 代或 12 月中旬与小米 18 同步上市（尚未官方确认）；乎零 AI 语音健康戒指原计划 11 月底预售，截至复查仍未见公开开启
