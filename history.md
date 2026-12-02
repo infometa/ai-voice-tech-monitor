@@ -726,3 +726,17 @@
 - 关注：Nothing Ear (note) 12/8 发布；12/1 报道补充配套 App Essential（约 5 米外收音、自动转写、说话人区分、会前简报、日历同步、MCP 连接 Claude/ChatGPT）（好书记） | https://www.ithome.com/1/035/342.htm | 报道 2026-12-01（官方此前一日公布）
 - 关注：三星/Google/Gentle Monster 智能眼镜 12/10 在韩国和美国开售；AROTI R1 仍定 12/15 众筹，11/30 通稿给出公开价 $219、处方镜片 $59 起（此前预告 $10 押金锁 $199，以众筹页为准） | https://www.globenewswire.com/news-release/2026/11/30/3412095/0/en/aroti-r1-brings-ai-ar-to-everyday-eyewear-at-219-with-prescription-lenses-from-59.html | 通稿 2026-11-30
 - 关注：消息称小米 AI 眼镜 2 代或 12 月中旬与小米 18 同步上市（尚未官方确认）；乎零 AI 语音健康戒指原计划 11 月底预售，截至复查仍未见公开开启
+
+## 2026-12-02
+- 台湾「2026观光产业数位博览会」台北场（圆山大饭店实地演示：机器狗迎宾、无人车接驳、5G无人机巡检；西密道接入「环球睿视」AI多语导览，扫QR用母语听中文解说；同步推出「台湾保游｜Taiwan BoBeGo」，高屏示范，签诗行程+打卡+数字优惠券） | 官网未单独核实 | https://www.tad.gov.tw/m1.aspx?sNo=0044665 | 展期 2026-12-01 至 2026-12-02（观光署 12/1 发稿，12/2 更新）
+- 中国旅游报「智能语言系统助力入境旅游服务提升」（行业观察，非新品；引用国家移民管理局：2026年前三季度外国人入境 1160.1 万人次同比+15.6%，免签 899.2 万占 77.5% 同比+24.1%；截至 2025 年底持证导游约 66 万、外语导游约 8.4%） | 无官方产品页 | https://www.ctnews.com.cn/chanye/content/2026-12/01/content_195077.html | 报道 2026-12-01
+- Meta Muse Charm（开售跟进：9/23 发布会上亮相，12/1 开放预订，定价 299 美元，12/3 起美国 Meta 门店开卖；需在 Muse 应用内请智能体下单并确认；OLED 小屏+语音，可记会议笔记，前后摄像头，IP54，24 小时续航，首年 Verizon 5G 免费，此后资费未公布）（好书记） | https://www.meta.com/muse-charm/ | https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date ; https://www.macrumors.com/2026/12/01/meta-launches-muse-charm/ | 预订 2026-12-01（门店开卖 2026-12-03）
+- 小米 Xiaomi-Lens-0（补收：11/30 开源 4B 多模态圈图/分割模型，基座 Qwen3.5-4B；用于 HyperOS 4 / 超级小爱 2.0「灵感球」，可圈选路人、商品等区域；已公开权重与训练/推理代码） | https://huggingface.co/xiaomi-research/xiaomi-lens-0 ; https://github.com/xiaomi-research/xiaomi-lens-0 | https://www.ithome.com/1/034/580.htm | 2026-11-30（12/1 日报漏收，今日补上）
+- Ai2 MolmoWeb 2（开源视觉网页智能体，4B 至 27B，基于 Qwen3.5；27B 在 Odysseys 上完美完成率 46.0%，官方对比 Claude Opus 4.6 为 44.5%；公开权重、训练数据、训练代码与评测工具） | https://huggingface.co/blog/allenai/molmoweb2 | https://huggingface.co/blog/allenai/molmoweb2 | 2026-12-02
+- 小米 Xiaomi-Robotics-U1（开源具身多视角生成与编辑模型，支持迁移/替换/添加/移除/移动；编辑数据训练后，未见环境五项任务平均成功率由 11.1% 升至 82.2%） | https://robotics.xiaomi.com/xiaomi-robotics-u1.html ; https://github.com/XiaomiRobotics/Xiaomi-Robotics-U1 | https://www.ithome.com/1/035/837.htm ; https://www.nbd.com.cn/articles/2026-12-02/4665886.html | 2026-12-02
+- Ai2 DR Tulu 2（开源深度研究智能体 DR-Tulu2-4B，官方称 10 项基准中 9 项为开源 DR 最优，平均高于通义 DeepResearch 9.7 分；同步开源 DR-Anything 训练框架与模拟环境） | https://huggingface.co/blog/allenai/dr-tulu2 ; https://allenai.org/blog/dr-tulu2 | https://huggingface.co/blog/allenai/dr-tulu2 | 2026-12-01（12/1 日报后见报，今日补上）
+- KiWear Ring（旧项目突然火起来：9 月已报道 Kickstarter 上线；36氪 12/1 报道众筹近 500 万元人民币，并称已获吉利等头部车企量产订单，计划 2027 年全球交付） | https://www.kiwear.com/ | https://www.36kr.com/p/4071122469704582 | 报道 2026-12-01（项目首次收录 2026-09-07）
+- 智能家居补充：smarthomeassistant.co.uk 近两日无 AI 新品（首页为 2026 年选购指南，如 Home Assistant 平板/智能屏/继电器等，非新品发布） | https://smarthomeassistant.co.uk/ | 2026-12-02 复查
+- 关注：Nothing Ear (note) 12/8 发布；三星/Google/Gentle Monster 智能眼镜 12/10 在韩国和美国开售，12/1 报道已开放试戴预约；AROTI R1 仍定 12/15 众筹；消息称小米 AI 眼镜 2 代或 12 月中旬与小米 18 同步上市（尚未官方确认）；乎零 AI 语音健康戒指原计划 11 月底预售，截至复查仍未见公开开启
+- 关注：梅赛德斯-奔驰 12/1 宣布与 Meta 合作，导航提示和电话可通过 Meta AI 眼镜播放，媒体声仍走车机，非新硬件发布 | https://www.ithome.com/1/035/348.htm | 2026-12-01
+- 关注：英伟达 12/1 华盛顿 GTC 强调 IGX Thor 已通过 TÜV Rheinland 安全认证；GR00T 2 权重仍未公开下载；会上提及的 Agile ONE SN 研究型人形为 2026-10-21 已发布平台，非今日新品 | https://www.ithome.com/1/035/426.htm ; https://nvidianews.nvidia.com/news/nvidia-accelerates-us-leadership-with-infrastructure-across-energy-robotics-healthcare-and-quantum-research | 2026-12-01
