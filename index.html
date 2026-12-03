@@ -50,12 +50,12 @@
     <header>
       <h1>🎤 AI 语音技术监控仪表盘</h1>
       <div class="subtitle">每天自动更新的 TTS、ASR、语音克隆、语音模型与相关硬件动态</div>
-      <div class="meta">最后更新：2026-12-02 · 今日无重大新发布，以下为近期值得关注的更新</div>
+      <div class="meta">最后更新：2026-12-03 · 今日有重大新发布：Google Gemini 4 Live 等</div>
     </header>
 
     <div class="card">
       <h2 style="margin-top:0;font-size:18px;">📋 最新技术与模型（去重后）</h2>
-      <p style="margin-bottom:16px;">近期（2026-11-30前后至12-02）已上线、有API/demo/开源权重的可用技术：重点关注全双工任务协作、上下文dictation、开源轻量模型与Apple端侧加速。</p>
+      <p style="margin-bottom:16px;">近期（2026-12-01至12-03）已上线、有API/demo/开源权重的可用技术：重点关注超低延迟实时语音、高质量多语言TTS与全双工任务协作。</p>
       <table>
         <thead>
           <tr>
@@ -70,58 +70,40 @@
         </thead>
         <tbody>
           <tr>
+            <td><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/" target="_blank">Gemini 4 Live & Live Translate</a><br><small>超低延迟实时语音</small></td>
+            <td>2026-12-02</td>
+            <td>Google发布的实时语音模型，首音延迟降至0.39秒（3倍提速），支持2000+语音、主动视频分析、可调思考级别；Live Translate覆盖70+语言同传，启动延迟压到约1.8秒。</td>
+            <td>是（已上线Gemini App、AI Studio、Gemini Live API，滚动到Translate/Meet等）</td>
+            <td>否（闭源托管）</td>
+            <td>实时语音Agent、智能眼镜、同传翻译、语音编程</td>
+            <td class="score">9/10（延迟极低、生态完善、价格竞争力强；闭源依赖云端）</td>
+          </tr>
+          <tr>
+            <td><a href="https://technode.com/2026/12/02/bytedance-launches-seed-tts-3-0-with-more-than-1000-voices/" target="_blank">Seed TTS 3.0</a><br><small>高质量多语言TTS</small></td>
+            <td>2026-12-01/02</td>
+            <td>ByteDance发布，1000+语音、100+语言、17种中文方言，80+情感/副语言标签控制，支持几秒语音克隆与跨语言声线保持，API定价约$20/百万字符。</td>
+            <td>是（火山引擎/BytePlus API开放，已集成即梦、剪映等）</td>
+            <td>否（闭源托管）</td>
+            <td>有声书、视频配音、多语言内容创作、数字人</td>
+            <td class="score">8.5/10（质量与控制强、性价比高；闭源，主要面向中国生态）</td>
+          </tr>
+          <tr>
+            <td><a href="https://openrouter.ai/qwen/qwen-audio-3.1-tts-flash" target="_blank">Qwen-Audio-3.1-TTS Flash</a><br><small>快速多语言TTS</small></td>
+            <td>2026-12-02</td>
+            <td>Alibaba Qwen团队快速TTS，支持自然语言风格指令、情感标签、多语言/方言系统语音，通过OpenRouter等可用，延迟低。</td>
+            <td>是（OpenRouter API可用，有playground）</td>
+            <td>否（闭源托管）</td>
+            <td>语音广播、有声书、虚拟助手、实时交互</td>
+            <td class="score">8/10（速度快、价格亲民；多语言表现稳定）</td>
+          </tr>
+          <tr>
             <td><a href="https://www.qwencloud.com/models/qwen-audio-3.1-live" target="_blank">Qwen-Audio-3.1-Live</a><br><small>全双工实时语音</small></td>
-            <td>2026-11-30</td>
-            <td>全双工实时语音服务，边聊边办事：前台持续对话，后台可调用自定义模型或业务Agent处理任务（Client/Responses模式），支持打断与轮次管理。</td>
+            <td>2026-11-30（近期高亮）</td>
+            <td>全双工实时语音服务，边聊边办事：前台持续对话，后台可调用自定义模型或业务Agent处理任务，支持打断与轮次管理。</td>
             <td>是（QwenCloud API可用，新加坡/北京区域）</td>
             <td>否（闭源托管）</td>
             <td>智能客服、语音助手、车载语音、实时数字人</td>
             <td class="score">8.5/10（任务协作能力强，实时体验好；依赖云端，按会话秒计费）</td>
-          </tr>
-          <tr>
-            <td><a href="https://wisprflow.ai/canto-2" target="_blank">Wispr Flow Canto-2</a><br><small>上下文感知STT</small></td>
-            <td>2026-11-24/25</td>
-            <td>自研上下文感知STT，专为dictation优化，难名/术语识别提升至约69%，14-15语言平均错误率显著下降（约三分之一）。</td>
-            <td>是（已集成Wispr Flow桌面/移动App，美洲已上线）</td>
-            <td>否</td>
-            <td>高效语音输入、办公dictation、多语言笔记</td>
-            <td class="score">8.5/10（实际产品成熟、编辑率低；闭源且绑定应用）</td>
-          </tr>
-          <tr>
-            <td><a href="https://docs.sarvam.ai/api/api-guides-tutorials/dictate/overview" target="_blank">Sarvam Dictate</a><br><small>上下文精修Dictation</small></td>
-            <td>2026-11-23</td>
-            <td>将messy speech转为“本意要打的干净文本”，支持英语+22种印度语言，可传入词汇表/上下文/风格，返回原始转录+精修文本。</td>
-            <td>是（完整API：短片、长文件Job、实时WebSocket）</td>
-            <td>否</td>
-            <td>印度语言dictation、CRM录入、聊天消息生成</td>
-            <td class="score">8/10（语言覆盖强、上下文友好；价格低（约₹0.5/分钟），区域性强）</td>
-          </tr>
-          <tr>
-            <td><a href="https://huggingface.co/adventists-ai/Sophon-Realtime-v1" target="_blank">Sophon-Realtime</a><br><small>开源全双工语音</small></td>
-            <td>2026-11（持续更新）</td>
-            <td>开源全双工语音模型家族（4B/32B Tag/Flash/E2E），能听语气、自然打断、表达笑声/叹气，支持HF Space在线试玩与Mac MLX本地运行。</td>
-            <td>是（HF Space demo + GitHub + 开源权重，可自托管）</td>
-            <td>是（Apache-2.0）</td>
-            <td>语音陪伴、角色扮演、本地/自托管语音Agent</td>
-            <td class="score">8/10（真正开源全双工、硬件友好；较大模型需显存）</td>
-          </tr>
-          <tr>
-            <td><a href="https://huggingface.co/TontaubeAI/TontaubeV1.1-Flash" target="_blank">TontaubeV1.1 Flash</a><br><small>轻量流式TTS</small></td>
-            <td>2026-11下旬</td>
-            <td>小巧开源英文TTS（单声Marcus），GPU上约25-30x实时、首音~10ms，CPU/浏览器也能实时流式，内置文本规范化。</td>
-            <td>是（HF权重 + GitHub + 浏览器demo/扩展）</td>
-            <td>是（Apache-2.0）</td>
-            <td>本地/浏览器语音播报、轻量Agent、阅读器</td>
-            <td class="score">7.5/10（极轻量、低延迟、易部署；仅英文单声）</td>
-          </tr>
-          <tr>
-            <td><a href="https://github.com/aystream/gigaam-mlx" target="_blank">GigaAM MLX Port</a><br><small>Apple Silicon极速ASR</small></td>
-            <td>2026-12-02</td>
-            <td>将GigaAM-v4（238M）与Multilingual-v2（776M，21语言）纯MLX移植到Apple Silicon，本地极速ASR（最高~199x实时），支持流式与VAD。</td>
-            <td>是（GitHub代码 + HF模型，1命令CLI）</td>
-            <td>是（MIT）</td>
-            <td>Mac本地离线转录、隐私优先dictation、多语言会议</td>
-            <td class="score">8/10（Apple设备上速度与隐私极佳；仅限Apple Silicon）</td>
           </tr>
         </tbody>
       </table>
@@ -130,7 +112,7 @@
     <div class="card">
       <h2 style="margin-top:0;font-size:18px;">📊 当前趋势</h2>
       <div class="trend">
-        2026-12-02 监测：今日无重大全新发布。语音AI趋势集中在低延迟全双工与“边聊边办事”（Qwen-Audio-3.1-Live、Sophon-Realtime等），云端高质量TTS持续降价并登顶排行榜；开源小模型与端侧/本地部署加速（Flash级TTS、Apple MLX极速ASR），多语言（尤其印度语言与方言）覆盖扩大。整体从单纯转写/合成转向可中断、带上下文、可本地化的实用语音Agent栈。
+        2026-12-03 监测：Google Gemini 4 Live 带来超低延迟（0.39s）与生态集成，ByteDance Seed TTS 3.0 在多语言控制与声线库上表现突出，Qwen系列持续推进快速TTS与全双工。整体趋势集中于低延迟实时交互、情感/风格细粒度控制、多语言一致性与任务协作能力，开源小模型与端侧部署仍在加速，但大厂云端模型在质量与分发上占主导。
       </div>
     </div>
 
