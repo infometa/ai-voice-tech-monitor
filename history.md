@@ -750,3 +750,18 @@
 - Home Assistant 2026.12（官方 12/2 发布：AI 助手可协助添加集成/整理房间，并开放 MCP 供 Claude/ChatGPT 等外部智能体调用；下一代语音进入 Labs；Cloud 更名为 Home Assistant Link） | https://www.home-assistant.io/blog/2026/12/02/release-202612/ | https://www.home-assistant.io/blog/2026/12/02/release-202612/ ; https://smarthomeassistant.co.uk/articles/home-automation/home-assistant-2026-12-update | 2026-12-02（SHA 评述 2026-12-03）
 - 智能家居补充：smarthomeassistant.co.uk 近两日核心更新即上述 Home Assistant 2026.12 说明；首页其余为 CO2/平板/继电器等选购指南，无新 AI 硬件 | https://smarthomeassistant.co.uk/ | https://smarthomeassistant.co.uk/articles/home-automation/home-assistant-2026-12-update | 2026-12-03 复查
 - 关注：AIE 东莞专场 12/4 预告斯乐克景区导览/文旅 AI 眼镜、克里特 E02（22.9 克）和友宏 JCRing，会后再收录；Nothing Ear (note) 12/8 发布；三星/Google/Gentle Monster 智能眼镜 12/10 开售；小米 AI 眼镜 Pro 于 12/3 开启 1 元预定，有爆料称 12/10 发布并加眼动追踪与 5000 万像素摄像头（尚未官方发布会确认）；AROTI R1 仍定 12/15 众筹；乎零 AI 语音健康戒指原计划 11 月底预售，截至复查仍未见公开开启
+
+## 2026-12-04
+- 斯乐克东莞博物馆、玉龙雪山联名文旅AI眼镜（AIE东莞专场澳门发布，整机约25克，多语言翻译/AR导航/录音转写；公开报道未公布此款售价与景区投放规模；公司此前已有同重量级产品） | 官网未单独核实 | https://www.21jingji.com/article/20261204/herald/ad8ef7f6f0f8220e34a6ae5eff329357.html ; https://static.nfnews.com/content/202612/04/c13049630.html | 发布会 2026-12-04
+- 山东省「十五五」旅游业规划发布会（规划2026年10月已印发，12/4解读：齐鲁文化大模型、AI行程助手、数字人讲解、AIGC文创、具身智能+旅游、山岳景区登山助力机器人；乡村旅拍市场突破15亿元） | 无单一产品页 | https://www.chinanews.com.cn/gn/2026/12-04/10742728.shtml | 发布会 2026-12-04（《规划》2026-10印发）
+- 泰山文旅集团博鳌论坛分享（「泰山伴游」2026春节上线，行程规划/点位讲解/数字人私域；AI智能购票；AIGC视频工厂可生成个人文旅微电影；登山助力机器人已投入；非新品首发） | 官网未单独核实 | https://taian.iqilu.com/taianminsheng/2026/1204/5968157.shtml | 论坛 2026-12-04
+- 2026澳门国际光影节AI冰箱贴（12/5–2027/1/10；社交分享指定标签后，咨询站免费用AI自助机拍人像并打印磁吸冰箱贴；未公布设备品牌） | https://lum.macaotourism.gov.mo | https://www.dst.gov.mo/zh-hans/about-us/press-release/c37c35d9da7d4235a5c779e55c856844.html | 揭幕 2026-12-05（旅游局发稿 2026-11-26）
+- 飞雅 FIYA A1 AGENT录音智能眼镜（36g，本地录音、云端转写，六栏纪要，可对接 WorkBuddy 出 HTML 汇报；8–10小时播放续航；未见公开售价）（好书记） | 官网未单独核实 | https://news.zol.com.cn/1279/12798271.html | 2026-12-04
+- 友宏医疗 JCRing Med X7（约3克医疗级智能戒指，体温/心率/血氧，运动与生理周期；未见公开售价） | https://www.youhongmedical.com/ | https://www.21jingji.com/article/20261204/herald/ad8ef7f6f0f8220e34a6ae5eff329357.html | 2026-12-04
+- 克里特云科助听/助盲/儿童坐姿AI眼镜（东莞专场展出；会前预告含 E02 钛金框 22.9克、KRETA 助盲与 UO2 儿童款；未见公开售价） | 官网未单独核实 | https://www.21jingji.com/article/20261204/herald/ad8ef7f6f0f8220e34a6ae5eff329357.html ; https://www.aie-expo.com/news/si-cheng-xin-pin-qi-fa-ke-ji-kan-dian-la-man-guang-shen-zhu-wan-si-da-zhuan-chang-qi-ju-a-i-e-yao-ni-xian-chang-chang-xian | 2026-12-04
+- 智会云 ICCT-221 语音转写智能盒（12/2 报道，昨日漏收；本地离线6路中文转写，字幕上屏，无需服务器和外网）（好书记） | 官网未单独核实 | https://www.dav01.com/article/2026/12/a6294657.html | 报道 2026-12-02
+- 面壁智能 MiniCPM5-15B-A2.5B（开源端侧 Agent MoE，15B总参/2.5B激活，Apache-2.0） | https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B ; https://openbmb.cn/docs/models/minicpm-text/minicpm5-15b-a2.5b | https://www.ithome.com/1/036/912.htm | 2026-12-03
+- Recursive Flint 1.1（12/2 开源补收；39.8B MoE / 约2.5B激活，Apache-2.0，262K上下文） | https://huggingface.co/RecursiveSI/flint-v1.1 | https://huggingface.co/RecursiveSI/flint-v1.1 ; https://ai.info/news/recursive-flint-1-1-open-coding-agent-model | 2026-12-02
+- 微软 MAI Transcribe 2.5（65语，1小时音频约6秒转完，定价0.10美元/小时）（好书记） | https://microsoft.ai/news/mai-transcribe-2-5/ | https://microsoft.ai/news/mai-transcribe-2-5/ ; https://www.ithome.com/1/036/925.htm | 2026-12-03
+- 智能家居补充：smarthomeassistant.co.uk 近两日无 AI 新品（首页为圣诞后安装/节礼日促销及氡气监测等选购指南；Home Assistant 2026.12 已于昨日收录） | https://smarthomeassistant.co.uk/ | 2026-12-04 复查
+- 关注：Nothing Ear (note) 12/8 发布；三星/Google/Gentle Monster 智能眼镜 12/10 开售；小米 AI 眼镜 Pro 12/3 已开 1 元预定，有爆料称 12/10 发布并加眼动追踪与 5000 万像素摄像头（尚未官方发布会确认）；AROTI R1 仍定 12/15 众筹；乎零 AI 语音健康戒指仍未见公开开售实锤
