@@ -50,12 +50,12 @@
     <header>
       <h1>🎤 AI 语音技术监控仪表盘</h1>
       <div class="subtitle">每天自动更新的 TTS、ASR、语音克隆、语音模型与相关硬件动态</div>
-      <div class="meta">最后更新：2026-12-04 · 今日有重大新发布：Salesforce SOV-Omni-1-Mini、Microsoft MAI Transcribe 2.5、HigurashiAI Haru-122B</div>
+      <div class="meta">最后更新：2026-12-05 · 今日无重大新发布，以下为近期值得关注的更新</div>
     </header>
 
     <div class="card">
       <h2 style="margin-top:0;font-size:18px;">📋 最新技术与模型（去重后）</h2>
-      <p style="margin-bottom:16px;">近期（2026-12-02至12-04）已上线、有API/demo/开源权重的可用技术：重点关注开源语音代理、高精度ASR与大规模全双工语音模型。</p>
+      <p style="margin-bottom:16px;">近期（2026-12-02至12-04）已上线、有API/demo/开源权重的可用技术：重点关注高现实度开源TTS、低延迟高精度TTS与大规模全双工语音模型。</p>
       <table>
         <thead>
           <tr>
@@ -70,6 +70,33 @@
         </thead>
         <tbody>
           <tr>
+            <td><a href="https://huggingface.co/cloud0day3/spero-1" target="_blank">Spero TTS</a><br><small>PatientDesk / 高现实度TTS</small></td>
+            <td>2026-12-04</td>
+            <td>PatientDesk团队发布的高现实度语音合成模型，在Design Arena Audio Realism榜单中超越所有AI语音（仅次于真人），支持OpenAI兼容API，提供女/男声音。</td>
+            <td>是（HF开源权重可用，API与Playground可用，发布周至12-11免费）</td>
+            <td>是（Apache 2.0）</td>
+            <td>高现实度语音交互、客服语音、内容创作、自托管部署</td>
+            <td class="score">9/10（现实度领先、开源可用、API友好；语言覆盖待观察）</td>
+          </tr>
+          <tr>
+            <td><a href="https://fish.audio/blog/fish-audio-s3-pro/" target="_blank">Fish Audio S3 Pro</a><br><small>高精度低延迟TTS</small></td>
+            <td>2026-12-02</td>
+            <td>Fish Audio旗舰TTS模型，Artificial Analysis发音鲁棒性榜单第一（95.8%），首音约胣80-100ms，支持68语言，专为语音代理与实时交互优化。</td>
+            <td>是（API、Studio与App可用，有免费额度）</td>
+            <td>否（闭源托管）</td>
+            <td>语音Agent、IVR、客服、多语言内容配音</td>
+            <td class="score">9/10（精度与延迟优秀、多语言强；闭源依赖云端）</td>
+          </tr>
+          <tr>
+            <td><a href="https://huggingface.co/higurashi-ai/Haru-122B-A10B-Preview" target="_blank">Haru-122B-A10B-Preview</a><br><small>大规模全双工语音</small></td>
+            <td>2026-12-03/04</td>
+            <td>HigurashiAI发布的最大开源权重全双工语音对话模型（MoE 122B/10B活跃），支持表达性对话、语音克隆、9语言，基于约4000万小时真实音频训练。</td>
+            <td>是（HF权重开源，官方Web demo可用，API正在推出）</td>
+            <td>是（Apache 2.0）</td>
+            <td>自然语音助手、多语言对话、语音克隆交互、研究与定制</td>
+            <td class="score">8/10（规模巨大、表达力强、开源；运行成本高、尚处预览阶段）</td>
+          </tr>
+          <tr>
             <td><a href="https://huggingface.co/salesforce-sovereign-intelligence/SOV-Omni-1-Mini" target="_blank">SOV-Omni-1-Mini</a><br><small>Salesforce 开源语音代理</small></td>
             <td>2026-12-03</td>
             <td>Salesforce Missionforce发布的开源权重语音理解与推理模型（31.4B，基于Whisper编码器+Gemma 4 31B），直接接受语音输入输出文本或工具调用，在τ-Voice 2.0代理客服基准上开源模型第一。</td>
@@ -78,33 +105,6 @@
             <td>自托管语音客服Agent、CRM语音操作、企业内部语音助手</td>
             <td class="score">8.5/10（开源代理能力强、基准领先；需大显存、英语主、轮次制）</td>
           </tr>
-          <tr>
-            <td><a href="https://microsoft.ai/news/mai-transcribe-2-5/" target="_blank">MAI Transcribe 2.5</a><br><small>Microsoft 高精度ASR</small></td>
-            <td>2026-12-03</td>
-            <td>Microsoft AI发布的语音识别模型，支持65语言、最多10000关键词偏置、改进话者分离与词级时间戳，1小时音频不到6秒转写，相对上代WER降低23%。</td>
-            <td>是（Microsoft Foundry、OpenRouter、Vercel等API可用，$0.10/小时）</td>
-            <td>否（闭源托管）</td>
-            <td>会议转写、字幕、客服分析、无障碍工具、多语言内容</td>
-            <td class="score">9/10（精度高、速度快、价格极低、多语言强；依赖云端）</td>
-          </tr>
-          <tr>
-            <td><a href="https://huggingface.co/higurashi-ai/Haru-122B-A10B-Preview" target="_blank">Haru-122B-A10B-Preview</a><br><small>大规模全双工语音</small></td>
-            <td>2026-12-04</td>
-            <td>HigurashiAI发布的最大开源权重全双工语音对话模型，支持表达性对话、语音克隆、9语言，基于约4000万小时真实音频训练。</td>
-            <td>是（HF权重开源，官方demo可用，API正在推出）</td>
-            <td>是（Apache 2.0）</td>
-            <td>自然语音助手、多语言对话、语音克隆交互、研究与定制</td>
-            <td class="score">8/10（规模巨大、表达力强、开源；运行成本高、尚处预览阶段）</td>
-          </tr>
-          <tr>
-            <td><a href="https://technode.com/2026/12/02/bytedance-launches-seed-tts-3-0-with-more-than-1000-voices/" target="_blank">Seed TTS 3.0</a><br><small>高质量多语言TTS</small></td>
-            <td>2026-12-01/02</td>
-            <td>ByteDance发布，1000+语音、100+语言、17种中文方言，80+情感/副语言标签控制，支持几秒语音克隆与跨语言声线保持，API定价约$20/百万字符。</td>
-            <td>是（火山引擎/BytePlus API开放，已集成即梦、剪映等）</td>
-            <td>否（闭源托管）</td>
-            <td>有声书、视频配音、多语言内容创作、数字人</td>
-            <td class="score">8.5/10（质量与控制强、性价比高；闭源，主要面向中国生态）</td>
-          </tr>
         </tbody>
       </table>
     </div>
@@ -112,7 +112,7 @@
     <div class="card">
       <h2 style="margin-top:0;font-size:18px;">📊 当前趋势</h2>
       <div class="trend">
-        2026-12-04 监测：Salesforce开源了强代理能力的SOV-Omni-1-Mini，Microsoft以极低价格推出高精度多语言ASR MAI Transcribe 2.5，HigurashiAI发布百亿级全双工开源模型Haru-122B。整体趋势集中于开源语音Agent与全双工大模型、低成本高精度ASR、多语言一致性与情感细粒度控制，云端托管与端侧/自托管并行发展。
+        2026-12-05 监测：今日无重大全新发布。近期亮点包括PatientDesk的Spero TTS以极高现实度与Apache 2.0开源权重冲击榜单，Fish Audio S3 Pro以高发音精度与超低延迟适配语音Agent，以及Haru-122B等大规模开源全双工模型持续推进。整体趋势集中于高现实度与低延迟并行、开源权重加速流通、多语言一致性与全双工自然交互，云端托管与端侧/自托管并行发展。
       </div>
     </div>
 
