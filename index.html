@@ -50,12 +50,12 @@
     <header>
       <h1>🎤 AI 语音技术监控仪表盘</h1>
       <div class="subtitle">每天自动更新的 TTS、ASR、语音克隆、语音模型与相关硬件动态</div>
-      <div class="meta">最后更新：2026-12-07 · 今日无重大新发布，以下为近期值得关注的更新</div>
+      <div class="meta">最后更新：2026-12-07 · 近期重点关注全双工语音对话与开源语音编码器</div>
     </header>
 
     <div class="card">
       <h2 style="margin-top:0;font-size:18px;">📋 最新技术与模型（去重后）</h2>
-      <p style="margin-bottom:16px;">近期（2026-12-01至12-07）已上线、有API/demo/开源权重的可用技术：重点关注高表现力多语种TTS、低延迟语音Agent与开源语音理解模型。</p>
+      <p style="margin-bottom:16px;">近期（2026-12-02至12-07）已上线、有API/demo/开源权重的可用技术：重点关注全双工实时语音对话、开源语音编码器与多语种TTS。</p>
       <table>
         <thead>
           <tr>
@@ -70,31 +70,40 @@
         </thead>
         <tbody>
           <tr>
-            <td><a href="https://www.byteplus.com/" target="_blank">Seed TTS 3.0</a><br><small>字节跳动 / Volcano Engine</small></td>
-            <td>2026-12-01/02</td>
-            <td>字节跳动新一代高表现力TTS，支持1000+音色、100+语言与17种中文方言，支持方括号内联80+情绪/副语言标签控制、跨语种音色保持与快速语音克隆。</td>
-            <td>是（火山引擎API开放，集成至即梦、剪映等；多个第三方平台可用，约$20/百万字符）</td>
-            <td>否（闭源托管）</td>
-            <td>有声书/播客配音、多语种视频配音、数字人、实时语音交互</td>
-            <td class="score">8.5/10（表现力强、多语种方言支持好、价格亲民；闭源，依赖云端）</td>
+            <td><a href="https://www.higurashi.ai/haru122b/" target="_blank">Haru-122B-A10B-Preview</a><br><small>Higurashi AI</small></td>
+            <td>2026-12-04</td>
+            <td>最大开源全双工语音对话模型（122B参数，10B激活），同时听说、支持9语言、语音克隆，基于约4000万小时真实对话数据训练。</td>
+            <td>是（HF权重+Web演示可用，量化版可单GPU运行；预览版，V1中旬发布）</td>
+            <td>是（Apache 2.0）</td>
+            <td>实时语音Agent、多语种客服对话、人机交互、角色播放</td>
+            <td class="score">9/10（全双工突破、开源可商用、表现力强；预览稳定性待提升）</td>
           </tr>
           <tr>
-            <td><a href="https://www.boson.ai/blog/higgs-tts-3-1" target="_blank">Higgs TTS 3.1</a><br><small>Boson AI</small></td>
-            <td>2026-12-02</td>
-            <td>专为语音Agent设计的低延迟TTS，支持197语言、流式生成、实时语音克隆与内联情绪/风格标签，首音延迟约76ms，自然度领先。</td>
-            <td>是（官方API可用，支持流式WebSocket；旧版权重可自托管，约$14/百万字符）</td>
-            <td>部分（主要API；旧版开源权重研究使用，非完全商业）</td>
-            <td>实时语音Agent、客服对话、多语种应用、内容创作</td>
-            <td class="score">8.5/10（低延迟优异、多语种覆盖广、性能强；新版以API为主，开源有限制）</td>
+            <td><a href="https://huggingface.co/kakaocorp/kanana-2-audio-encoder-mediumplus" target="_blank">Kanana-2 Audio Encoder</a><br><small>Kakao</small></td>
+            <td>2026-12-04</td>
+            <td>开源音频编码器（Medium Plus 0.6B / Tiny 0.12B），专注韩语语音识别，CER低至6.52%，支持流式与长音频，效率提升显著。</td>
+            <td>是（HF权重已公开，可直接集成）</td>
+            <td>是（Kanana Open License，可商用）</td>
+            <td>实时ASR、语音Agent前端、多模态模型语音理解、韩语应用</td>
+            <td class="score">8.5/10（韩语优势明显、开源高效；主要面向韩语）</td>
           </tr>
           <tr>
             <td><a href="https://huggingface.co/salesforce-sovereign-intelligence/SOV-Omni-1-Mini" target="_blank">SOV-Omni-1-Mini</a><br><small>Salesforce</small></td>
             <td>2026-12-03</td>
-            <td>开源语音原生模型（Whisper编码器+Gemma 4 31B，31.4B参数），直接从语音生成回复或工具调用，适合语音Agent，英语专用。</td>
-            <td>是（HF权重+示例代码可用，可用vLLM自托管，单H100可跑）</td>
+            <td>开源语音到动作模型（语音编码器+Gemma 4，31.4B参数），支持工具调用与Agentic客服，τ-Voice 2.0表现优于部分闭源模型。</td>
+            <td>是（HF权重+示例代码可用，可vLLM自托管）</td>
             <td>是（Apache-2.0）</td>
-            <td>企业语音Agent、客服工具调用、自主部署的语音理解与动作</td>
-            <td class="score">8/10（开源自主、工具调用强；仅英语、非全双工、资源要求较高）</td>
+            <td>企业语音Agent、客服工具调用、自主部署语音理解</td>
+            <td class="score">8/10（开源自主、工具调用强；仅英语、非全双工）</td>
+          </tr>
+          <tr>
+            <td><a href="https://www.byteplus.com/" target="_blank">Seed TTS 3.0</a><br><small>字节跳动 / Volcano Engine</small></td>
+            <td>2026-12-02</td>
+            <td>新一代高表现力TTS，支持1000+音色、100+语言与17种中文方言，支持80+情绪/副语言标签控制、跨语种音色保持与快速语音克隆。</td>
+            <td>是（火山引擎API开放，集成至即梦、剪映等）</td>
+            <td>否（闭源托管）</td>
+            <td>有声书/播客配音、多语种视频配音、数字人、实时语音交互</td>
+            <td class="score">8.5/10（表现力强、多语种方言支持好；闭源，依赖云端）</td>
           </tr>
         </tbody>
       </table>
@@ -103,7 +112,7 @@
     <div class="card">
       <h2 style="margin-top:0;font-size:18px;">📊 当前趋势</h2>
       <div class="trend">
-        2026-12-07 监测：今日无重大全新发布。近期亮点包括字节跳动Seed TTS 3.0提供大规模多语种与精细情感标签控制，Boson AI Higgs TTS 3.1以低延迟与197语言支持深耕语音Agent场景，以及Salesforce SOV-Omni-1-Mini开源语音到动作模型推动自主部署。整体趋势集中于低延迟流式生成、多语种一致性与方言支持、开源权重加速企业自主控制，云端托管与端侧/自托管并行发展。
+        2026-12-07 监测：近期亮点集中于全双工语音对话模型的突破（Higurashi Haru-122B开源权重与Web演示）与高效开源语音编码器（Kakao Kanana-2在韩语ASR上表现突出）。Salesforce SOV-Omni-1-Mini推动开源语音Agent工具调用，字节Seed TTS 3.0持续强化多语种与情感控制。整体趋势：从纯TTS向实时互动式语音Agent迈进，开源权重加速自主部署，多语种与低资源效率并行发展。
       </div>
     </div>
 
