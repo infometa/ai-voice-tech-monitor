@@ -50,12 +50,12 @@
     <header>
       <h1>🎤 AI 语音技术监控仪表盘</h1>
       <div class="subtitle">每天自动更新的 TTS、ASR、语音克隆、语音模型与相关硬件动态</div>
-      <div class="meta">最后更新：2026-12-06 · 今日无重大新发布，以下为近期值得关注的更新</div>
+      <div class="meta">最后更新：2026-12-07 · 今日无重大新发布，以下为近期值得关注的更新</div>
     </header>
 
     <div class="card">
       <h2 style="margin-top:0;font-size:18px;">📋 最新技术与模型（去重后）</h2>
-      <p style="margin-bottom:16px;">近期（2026-12-03至12-06）已上线、有API/demo/开源权重的可用技术：重点关注高现实度开源TTS、大规模全双工语音模型与本地工具集成。</p>
+      <p style="margin-bottom:16px;">近期（2026-12-01至12-07）已上线、有API/demo/开源权重的可用技术：重点关注高表现力多语种TTS、低延迟语音Agent与开源语音理解模型。</p>
       <table>
         <thead>
           <tr>
@@ -70,40 +70,31 @@
         </thead>
         <tbody>
           <tr>
-            <td><a href="https://spero.audio/" target="_blank">Spero TTS</a><br><small>PatientDesk / 高现实度TTS</small></td>
-            <td>2026-12-04</td>
-            <td>PatientDesk团队发布的高现实度英语TTS。Design Arena Audio Realism榜单AI语音第一（仅次于真人），基于Qwen3-TTS，提供女/男两个US声音，支持OpenAI兼容API与流式。</td>
-            <td>是（官方API+Playground可用，至12-11免费；HF开源权重+本地推理引擎）</td>
-            <td>是（Apache-2.0）</td>
-            <td>高现实度语音Agent、客服、内容配音、自托管部署</td>
-            <td class="score">9/10（现实度领先、开源+兼容API易用；目前仅英语，高质量需一定显存）</td>
-          </tr>
-          <tr>
-            <td><a href="https://www.higurashi.ai/haru122b/" target="_blank">Haru-122B-A10B-Preview</a><br><small>大规模全双工语音</small></td>
-            <td>2026-12-03/04</td>
-            <td>HigurashiAI发布的大规模开源全双工语音对话模型（MoE 122B/10B活跃），基于Qwen3.5持续预训练，支持9语言、语音克隆、自然相榭与情感表达，约4000万小时真实音频训练。</td>
-            <td>是（HF开源权重可用，官方Web demo可实时对话；API waitlist中，预览版稳定性一般）</td>
-            <td>是（Apache-2.0）</td>
-            <td>自然全双工语音助手、多语言对话、研究与定制交互</td>
-            <td class="score">8/10（规模与表达力强、开源；资源消耗极高，尚处预览，中途可能静音）</td>
-          </tr>
-          <tr>
-            <td><a href="https://www.qianwenai.com/" target="_blank">Qwen-Audio-3.1-Live</a><br><small>阿里全双工语音服务</small></td>
-            <td>2026-11-23/30</td>
-            <td>阿里Qwen发布的全双工实时语音服务，可边对话边将任务交给后台模型/Agent执行，支持多语言与方言扩展。</td>
-            <td>是（阿里云Model Studio托管API可用，WebSocket）</td>
+            <td><a href="https://www.byteplus.com/" target="_blank">Seed TTS 3.0</a><br><small>字节跳动 / Volcano Engine</small></td>
+            <td>2026-12-01/02</td>
+            <td>字节跳动新一代高表现力TTS，支持1000+音色、100+语言与17种中文方言，支持方括号内联80+情绪/副语言标签控制、跨语种音色保持与快速语音克隆。</td>
+            <td>是（火山引擎API开放，集成至即梦、剪映等；多个第三方平台可用，约$20/百万字符）</td>
             <td>否（闭源托管）</td>
-            <td>实时语音客服、边聊边执行任务的Agent、电话场景</td>
-            <td class="score">7.5/10（全双工实用、集成方便；按秒计费含静音，闭源）</td>
+            <td>有声书/播客配音、多语种视频配音、数字人、实时语音交互</td>
+            <td class="score">8.5/10（表现力强、多语种方言支持好、价格亲民；闭源，依赖云端）</td>
           </tr>
           <tr>
-            <td><a href="https://mirli.app/" target="_blank">Mirli（原Soundbox）</a><br><small>本地开源语音/音频工具</small></td>
-            <td>近期持续更新（12月活跃）</td>
-            <td>免费开源本地桌面应用，集成TTS、语音克隆、音效与音乐生成（支持多种开源模型如Qwen3-TTS等），支持MCP让Agent驱动，MIT许可。</td>
-            <td>是（可下载桌面App，本地运行，支持MCP）</td>
-            <td>是（MIT）</td>
-            <td>本地内容创作、游戏音效、Agent音频生成、离线配音</td>
-            <td class="score">8/10（本地隐私友好、功能完整易用；依赖本地硬件与模型下载）</td>
+            <td><a href="https://www.boson.ai/blog/higgs-tts-3-1" target="_blank">Higgs TTS 3.1</a><br><small>Boson AI</small></td>
+            <td>2026-12-02</td>
+            <td>专为语音Agent设计的低延迟TTS，支持197语言、流式生成、实时语音克隆与内联情绪/风格标签，首音延迟约76ms，自然度领先。</td>
+            <td>是（官方API可用，支持流式WebSocket；旧版权重可自托管，约$14/百万字符）</td>
+            <td>部分（主要API；旧版开源权重研究使用，非完全商业）</td>
+            <td>实时语音Agent、客服对话、多语种应用、内容创作</td>
+            <td class="score">8.5/10（低延迟优异、多语种覆盖广、性能强；新版以API为主，开源有限制）</td>
+          </tr>
+          <tr>
+            <td><a href="https://huggingface.co/salesforce-sovereign-intelligence/SOV-Omni-1-Mini" target="_blank">SOV-Omni-1-Mini</a><br><small>Salesforce</small></td>
+            <td>2026-12-03</td>
+            <td>开源语音原生模型（Whisper编码器+Gemma 4 31B，31.4B参数），直接从语音生成回复或工具调用，适合语音Agent，英语专用。</td>
+            <td>是（HF权重+示例代码可用，可用vLLM自托管，单H100可跑）</td>
+            <td>是（Apache-2.0）</td>
+            <td>企业语音Agent、客服工具调用、自主部署的语音理解与动作</td>
+            <td class="score">8/10（开源自主、工具调用强；仅英语、非全双工、资源要求较高）</td>
           </tr>
         </tbody>
       </table>
@@ -112,7 +103,7 @@
     <div class="card">
       <h2 style="margin-top:0;font-size:18px;">📊 当前趋势</h2>
       <div class="trend">
-        2026-12-06 监测：今日无重大全新发布。近期亮点包括PatientDesk的Spero TTS以极高现实度与Apache-2.0开源权重冲击榜单，Haru-122B等大规模开源全双工模型推进自然交互，以及Qwen-Audio-3.1-Live等托管全双工服务与本地工具（如Mirli）的持续完善。整体趋势集中于高现实度与低延迟并行、开源权重加速流通、多语言一致性与全双工自然交互，云端托管与端侧/自托管并行发展。
+        2026-12-07 监测：今日无重大全新发布。近期亮点包括字节跳动Seed TTS 3.0提供大规模多语种与精细情感标签控制，Boson AI Higgs TTS 3.1以低延迟与197语言支持深耕语音Agent场景，以及Salesforce SOV-Omni-1-Mini开源语音到动作模型推动自主部署。整体趋势集中于低延迟流式生成、多语种一致性与方言支持、开源权重加速企业自主控制，云端托管与端侧/自托管并行发展。
       </div>
     </div>
 
