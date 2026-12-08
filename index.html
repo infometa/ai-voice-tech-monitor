@@ -50,12 +50,12 @@
     <header>
       <h1>🎤 AI 语音技术监控仪表盘</h1>
       <div class="subtitle">每天自动更新的 TTS、ASR、语音克隆、语音模型与相关硬件动态</div>
-      <div class="meta">最后更新：2026-12-07 · 近期重点关注全双工语音对话与开源语音编码器</div>
+      <div class="meta">最后更新：2026-12-08 · 今日无重大新发布，以下为近期值得关注的更新</div>
     </header>
 
     <div class="card">
       <h2 style="margin-top:0;font-size:18px;">📋 最新技术与模型（去重后）</h2>
-      <p style="margin-bottom:16px;">近期（2026-12-02至12-07）已上线、有API/demo/开源权重的可用技术：重点关注全双工实时语音对话、开源语音编码器与多语种TTS。</p>
+      <p style="margin-bottom:16px;">近期（2026-12-03至12-07）已上线、有API/demo/开源权重的可用技术：重点关注高精度开源ASR、全双工语音对话与语音Agent工具调用。</p>
       <table>
         <thead>
           <tr>
@@ -70,6 +70,15 @@
         </thead>
         <tbody>
           <tr>
+            <td><a href="https://cohere.com/blog/transcribe-2" target="_blank">Cohere Transcribe 2 / Nano</a><br><small>Cohere</small></td>
+            <td>2026-12-07</td>
+            <td>2B与450M参数开源ASR模型，在HF Open ASR Leaderboard上开源模型第一（英语约4.39% WER），支持14语言、词级时间戳、自动语言检测及逐字/清理转写。</td>
+            <td>是（HF权重、Cohere API、vLLM支持，可自托管）</td>
+            <td>是（Apache 2.0）</td>
+            <td>实时听写、会议转写、语音Agent前端、隐私敏感本地部署</td>
+            <td class="score">9/10（开源精度领先、易部署、功能完善；仍略输闭源API）</td>
+          </tr>
+          <tr>
             <td><a href="https://www.higurashi.ai/haru122b/" target="_blank">Haru-122B-A10B-Preview</a><br><small>Higurashi AI</small></td>
             <td>2026-12-04</td>
             <td>最大开源全双工语音对话模型（122B参数，10B激活），同时听说、支持9语言、语音克隆，基于约4000万小时真实对话数据训练。</td>
@@ -77,15 +86,6 @@
             <td>是（Apache 2.0）</td>
             <td>实时语音Agent、多语种客服对话、人机交互、角色播放</td>
             <td class="score">9/10（全双工突破、开源可商用、表现力强；预览稳定性待提升）</td>
-          </tr>
-          <tr>
-            <td><a href="https://huggingface.co/kakaocorp/kanana-2-audio-encoder-mediumplus" target="_blank">Kanana-2 Audio Encoder</a><br><small>Kakao</small></td>
-            <td>2026-12-04</td>
-            <td>开源音频编码器（Medium Plus 0.6B / Tiny 0.12B），专注韩语语音识别，CER低至6.52%，支持流式与长音频，效率提升显著。</td>
-            <td>是（HF权重已公开，可直接集成）</td>
-            <td>是（Kanana Open License，可商用）</td>
-            <td>实时ASR、语音Agent前端、多模态模型语音理解、韩语应用</td>
-            <td class="score">8.5/10（韩语优势明显、开源高效；主要面向韩语）</td>
           </tr>
           <tr>
             <td><a href="https://huggingface.co/salesforce-sovereign-intelligence/SOV-Omni-1-Mini" target="_blank">SOV-Omni-1-Mini</a><br><small>Salesforce</small></td>
@@ -97,13 +97,13 @@
             <td class="score">8/10（开源自主、工具调用强；仅英语、非全双工）</td>
           </tr>
           <tr>
-            <td><a href="https://www.byteplus.com/" target="_blank">Seed TTS 3.0</a><br><small>字节跳动 / Volcano Engine</small></td>
-            <td>2026-12-02</td>
-            <td>新一代高表现力TTS，支持1000+音色、100+语言与17种中文方言，支持80+情绪/副语言标签控制、跨语种音色保持与快速语音克隆。</td>
-            <td>是（火山引擎API开放，集成至即梦、剪映等）</td>
-            <td>否（闭源托管）</td>
-            <td>有声书/播客配音、多语种视频配音、数字人、实时语音交互</td>
-            <td class="score">8.5/10（表现力强、多语种方言支持好；闭源，依赖云端）</td>
+            <td><a href="https://github.com/NVIDIA-AI-Blueprints/nemotron-voice-agent" target="_blank">Nemotron Voice Agent 2.4.0</a><br><small>NVIDIA</small></td>
+            <td>2026-12-04</td>
+            <td>开源语音Agent蓝图，集成Nemotron 3.5 Transcribe ASR、LLM与TTS，支持LiveKit、打断处理与多配置部署。</td>
+            <td>是（GitHub开源蓝图，可直接部署与定制）</td>
+            <td>是（开源蓝图，基于Nemotron开源模型）</td>
+            <td>实时语音助手、企业客服、可定制语音Agent</td>
+            <td class="score">8.5/10（完整开源管道、易集成；依赖NVIDIA生态）</td>
           </tr>
         </tbody>
       </table>
@@ -112,7 +112,7 @@
     <div class="card">
       <h2 style="margin-top:0;font-size:18px;">📊 当前趋势</h2>
       <div class="trend">
-        2026-12-07 监测：近期亮点集中于全双工语音对话模型的突破（Higurashi Haru-122B开源权重与Web演示）与高效开源语音编码器（Kakao Kanana-2在韩语ASR上表现突出）。Salesforce SOV-Omni-1-Mini推动开源语音Agent工具调用，字节Seed TTS 3.0持续强化多语种与情感控制。整体趋势：从纯TTS向实时互动式语音Agent迈进，开源权重加速自主部署，多语种与低资源效率并行发展。
+        2026-12-08 监测：今日无重大新发布。近期亮点集中于高精度开源ASR（Cohere Transcribe 2在Open ASR Leaderboard上领先）与全双工语音对话模型的突破（Higurashi Haru-122B开源权重与Web演示）。Salesforce SOV-Omni-1-Mini推动开源语音Agent工具调用，NVIDIA Nemotron Voice Agent蓝图提供完整开源管道。整体趋势：开源小模型与大规模全双工并行发展，低延迟实时交互、多语言一致性与自托管部署成为主流。
       </div>
     </div>
 
