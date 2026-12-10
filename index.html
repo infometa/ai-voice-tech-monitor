@@ -50,12 +50,12 @@
     <header>
       <h1>🎤 AI 语音技术监控仪表盘</h1>
       <div class="subtitle">每天自动更新的 TTS、ASR、语音克隆、语音模型与相关硬件动态</div>
-      <div class="meta">最后更新：2026-12-09 · 新增Hugging Face本地语音编程Agent</div>
+      <div class="meta">最后更新：2026-12-10 · 新增AmphionLive全双工语音Agent与SkyAudio全音频模型</div>
     </header>
 
     <div class="card">
       <h2 style="margin-top:0;font-size:18px;">📋 最新技术与模型（去重后）</h2>
-      <p style="margin-bottom:16px;">近期（2026-12-03至12-09）已上线、有API/demo/开源权重的可用技术：重点关注高精度开源ASR、全双工语音对话、语音Agent工具调用与本地语音编程助手。</p>
+      <p style="margin-bottom:16px;">近期（2026-12-07至12-10）已上线、有API/demo/开源权重的可用技术：重点关注全双工语音Agent、高精度开源ASR与全音频一体化模型。</p>
       <table>
         <thead>
           <tr>
@@ -70,49 +70,40 @@
         </thead>
         <tbody>
           <tr>
-            <td><a href="https://github.com/huggingface/voice-agent" target="_blank">Hugging Face voice-agent</a><br><small>Hugging Face</small></td>
+            <td><a href="https://github.com/AmphionTeam/AmphionLive" target="_blank">AmphionLive</a><br><small>Amphion Team</small></td>
             <td>2026-12-08</td>
-            <td>本地语音Agent，可语音交互编程Agent（Claude Code、Codex、OpenCode等），监控进度、控制电脑、构建工具。一键运行 uvx hf-voice-agent。</td>
-            <td>是（GitHub开源，PyPI安装，本地运行，有demo）</td>
-            <td>是（开源，详见仓库）</td>
-            <td>开发者语音编程、后台任务监控、本地语音助手</td>
-            <td class="score">8.5/10（实用开发工具、易上手；依赖现有编程Agent）</td>
+            <td>开源全双工语音交互Agent：边说边听（80ms决策）、支持打断/回声通道、原生工具调用，并可异步委托给Claude Code/Codex/DeepSeek等编程Agent；提供1.7B/4B/9B模型+数据集+Harness。</td>
+            <td>是（GitHub+HF权重、在线demo live.amphion.dev、可本地/SGLang部署）</td>
+            <td>是（Apache-2.0风格，模型/数据/代码开放）</td>
+            <td>实时语音编程助手、客服对话、可打断的Agent交互</td>
+            <td class="score">9/10（全双工实用性强、开源可部署；大模型需一定算力）</td>
           </tr>
           <tr>
             <td><a href="https://cohere.com/blog/transcribe-2" target="_blank">Cohere Transcribe 2 / Nano</a><br><small>Cohere</small></td>
             <td>2026-12-07</td>
-            <td>2B与450M参数开源ASR模型，在HF Open ASR Leaderboard上开源模型第一（英语约4.39% WER），支持14语言、词级时间戳、自动语言检测及逐字/清理转写。</td>
-            <td>是（HF权重、Cohere API、vLLM支持，可自托管）</td>
+            <td>2B与450M参数开源ASR，HF Open ASR Leaderboard开源第一（英语约4.39% WER），支持14语言（含中文）、词级时间戳、自动语言检测、逐字/清理转写。</td>
+            <td>是（HF权重、Cohere API、vLLM兼容、可自托管）</td>
             <td>是（Apache 2.0）</td>
-            <td>实时听写、会议转写、语音Agent前端、隐私敏感本地部署</td>
-            <td class="score">9/10（开源精度领先、易部署、功能完善；仍略输闭源API）</td>
+            <td>会议转写、实时听写、语音Agent前端、隐私本地部署</td>
+            <td class="score">9/10（精度与功能领先开源、易集成；整体仍略逊最强闭源）</td>
           </tr>
           <tr>
-            <td><a href="https://www.higurashi.ai/haru122b/" target="_blank">Haru-122B-A10B-Preview</a><br><small>Higurashi AI</small></td>
-            <td>2026-12-04</td>
-            <td>最大开源全双工语音对话模型（122B参数，10B激活），同时听说、支持9语言、语音克隆，基于约4000万小时真实对话数据训练。</td>
-            <td>是（HF权重+Web演示可用，量化版可单GPU运行；预览版，V1中旬发布）</td>
-            <td>是（Apache 2.0）</td>
-            <td>实时语音Agent、多语种客服对话、人机交互、角色播放</td>
-            <td class="score">9/10（全双工突破、开源可商用、表现力强；预览稳定性待提升）</td>
+            <td><a href="https://github.com/SkyworkAI/SkyAudio-V1" target="_blank">SkyAudio</a><br><small>昆仑万维 / Skywork AI</small></td>
+            <td>2026-12-09</td>
+            <td>全音频一体化模型：统一语音/音乐/音效/环境声的理解、生成与编辑（74项功能），支持400+语言与26种中文方言，单次语音最长5分钟，中英双语错误率极低。</td>
+            <td>是（开源权重+基准、API内测、已接入视频配音链路）</td>
+            <td>是（开源权重与SkyAudio-EditBench）</td>
+            <td>影视配音、短剧/播客制作、多语言本地化、音频编辑</td>
+            <td class="score">8.5/10（生成与编辑一体、多语言强；商用API成熟度待观察）</td>
           </tr>
           <tr>
-            <td><a href="https://huggingface.co/salesforce-sovereign-intelligence/SOV-Omni-1-Mini" target="_blank">SOV-Omni-1-Mini</a><br><small>Salesforce</small></td>
-            <td>2026-12-03</td>
-            <td>开源语音到动作模型（语音编码器+Gemma 4，31.4B参数），支持工具调用与Agentic客服，τ-Voice 2.0表现优于部分闭源模型。</td>
-            <td>是（HF权重+示例代码可用，可vLLM自托管）</td>
-            <td>是（Apache-2.0）</td>
-            <td>企业语音Agent、客服工具调用、自主部署语音理解</td>
-            <td class="score">8/10（开源自主、工具调用强；仅英语、非全双工）</td>
-          </tr>
-          <tr>
-            <td><a href="https://github.com/NVIDIA-AI-Blueprints/nemotron-voice-agent" target="_blank">Nemotron Voice Agent 2.4.0</a><br><small>NVIDIA</small></td>
-            <td>2026-12-04</td>
-            <td>开源语音Agent蓝图，集成Nemotron 3.5 Transcribe ASR、LLM与TTS，支持LiveKit、打断处理与多配置部署。</td>
-            <td>是（GitHub开源蓝图，可直接部署与定制）</td>
-            <td>是（开源蓝图，基于Nemotron开源模型）</td>
-            <td>实时语音助手、企业客服、可定制语音Agent</td>
-            <td class="score">8.5/10（完整开源管道、易集成；依赖NVIDIA生态）</td>
+            <td><a href="https://github.com/huggingface/voice-agent" target="_blank">Hugging Face voice-agent</a><br><small>Hugging Face</small></td>
+            <td>2026-12-08</td>
+            <td>本地语音交互编程Agent工具：用语音对话Claude Code、Codex、OpenCode等，监控进度、控制电脑、构建工具，一键运行 uvx hf-voice-agent。</td>
+            <td>是（GitHub开源、PyPI可安装、本地运行）</td>
+            <td>是（开源）</td>
+            <td>开发者语音编程、后台任务监控、本地语音助手</td>
+            <td class="score">8.5/10（开发效率工具、易上手；依赖现有编程Agent）</td>
           </tr>
         </tbody>
       </table>
@@ -121,7 +112,7 @@
     <div class="card">
       <h2 style="margin-top:0;font-size:18px;">📊 当前趋势</h2>
       <div class="trend">
-        2026-12-09 监测：新增Hugging Face voice-agent，支持语音交互本地编程Agent，提升开发者效率。近期亮点仍集中于高精度开源ASR（Cohere Transcribe 2在Open ASR Leaderboard上领先）与全双工语音对话模型的突破（Higurashi Haru-122B开源权重与Web演示）。Salesforce SOV-Omni-1-Mini推动开源语音Agent工具调用，NVIDIA Nemotron Voice Agent蓝图提供完整开源管道。整体趋势：开源小模型与大规模全双工并行发展，低延迟实时交互、多语言一致性、自托管部署与语音驱动的开发工作流成为主流。
+        2026-12-10 监测：语音AI正快速走向“全双工+可部署开源”。AmphionLive代表了低延迟边听边说与编程Agent语音入口的成熟开源方案；Cohere Transcribe 2把开源ASR精度推到新高（词级时间戳+多语言）；SkyAudio则把语音、音乐、音效统一到一个可编辑模型，降低内容制作门槛。整体方向是更低延迟的实时交互、更强的开源小模型与自托管能力、多语言一致性，以及语音直接驱动开发与创作工作流。
       </div>
     </div>
 
