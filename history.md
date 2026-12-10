@@ -819,3 +819,16 @@
 - BOSS 直聘南北阁 Nanbeige4.3-3B（3B 循环 Transformer 端侧 agent 模型，Apache-2.0，官方 GGUF/INT4/FP8；官方称 41 项基准全面超过 ≤4B 基线） | https://huggingface.co/Nanbeige/Nanbeige4.3-3B ; https://huggingface.co/Nanbeige/Nanbeige4.3-3B-GGUF | https://huggingface.co/Nanbeige/Nanbeige4.3-3B | HF 仓库创建 2026-12-08（UTC），更新 2026-12-09
 - 上海 AI 实验室 Sage-Evolve-35B（约 36B MoE / 约 3B 激活，基于 Qwen3.5-35B-A3B，自动化后训练循环产出，权重 MIT，256K 上下文） | https://huggingface.co/internlm/Sage-Evolve-35B | https://www.orcarouter.ai/blog/sage-evolve-35b-release-date | 权重上架 2026-12-08
 - 🔥 旧项目：FIGUROBOT NIA 日本 GREEN FUNDING 众筹（10 月已收录）支援总額约 2,891 万日元 / 297 人（12/8 日报记为约 2,384 万日元 / 244 人），一天多增加约 500 万日元 | https://greenfunding.jp/figurobot/projects/9560 | https://mobilelaby.com/blog-entry-experiencing-nia-ai-robot-body-and-autonomous-walking-challenges.html | 众筹开启 2026-12-07
+
+## 2026-12-10
+- 成都「东八区数字片场」沉浸式公共文化服务数字体验新空间（AI智能拍照一键换景、国风AI照相馆、虚拟旅拍与短片） | 官网未单独核实 | https://www.sclyxw.com/contents/20261209/11612.html | 开放报道 2026-12-09
+- 『Pen』× KDDI Buffmee 杂志封面拍照亭（创刊30周年「New Attitude Museum」，专业摄影师拍摄＋生成AI提案封面标题与原创特集，二维码存图） | https://www.pen-online.jp/special/30th/ | https://www.marumie-magazine.com/news/2026-12-09-16 | 会期 2026-12-08 至 2026-12-13（报道 2026-12-09）
+- 达州「燃达州」文旅小程序（市文旅局，AI助手「巴小虎」，273处点位含60处景区、12条线路，接入川超赛程票务） | 官网未单独核实（微信小程序） | https://dzrb.dzrm.cn/html/202612/10/content_147088.html | 上线近日（报道 2026-12-10）
+- 义乌鸡鸣阁景区「旅拍合伙人」试点（限额5名、协议约束、全程留痕，规范流动旅拍） | 无产品页 | https://zjnews.zjol.com.cn/zjnews/202612/t20261210_32080424.shtml | 报道 2026-12-10
+- Ideogram 4.6 Dev（93亿参数开放权重图像编辑与生成模型，nf4 约14GB 可在单张24GB显卡运行；权重 Ideogram 4.6 Non-Commercial，年营收低于100万美元的企业可商用；代码 Apache-2.0） | https://ideogram.ai/models/4.6-dev/ ; https://huggingface.co/ideogram-ai/Ideogram-4.6-dev | https://ai-oriens.com/en/news/ideogram-4-6-dev/ | 权重发布 2026-12-09（日本时间 12/10）
+- 小米 AI 眼镜 Pro（2799元，国补价2379.15元；1/2.76″传感器、4K录制、眼动追踪、虹膜支付，约41.5–42g不含镜片，综合续航16小时） | 官网未单独核实 | https://www.ithome.com/1/040/115.htm ; https://www.fonearena.com/blog/498552/xiaomi-ai-glasses-pro-price-features.html | 发布并开售 2026-12-10
+- 三星 × Google Intelligent Eyewear 正式开售（美韩首发，395美元起，Gentle Monster 款449–489美元；约41g、无屏、1200万像素、Gemini、70+语翻译） | https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-on-shelf/ | https://www.androidheadlines.com/2026/12/samsung-intelligent-eyewear-on-sale-price.html ; https://www.ithome.com/1/040/182.htm | 开售 2026-12-10
+- 小米智能音箱 2 Pro（599元，球形陪伴屏，MiMo大模型「超级小爱专家模式」模糊指令控家，小爱陪伴） | 官网未单独核实（京东已开售） | https://www.ithome.com/1/040/128.htm | 开售 2026-12-10
+- 汉王 M6 Pro 录写本（2399元，6英寸300PPI墨水屏，189g，4麦阵列，离线转写并区分说话人，AI会议纪要）（好书记） | 官网未单独核实 | https://www.ithome.com/1/040/172.htm | 发售 2026-12-10
+- Tavus PAL Portal（30英寸透明OLED触屏AI数字人自助终端，42+语言，定向麦克风＋深度相机，PH 12/10） | 官网未单独核实 | https://hunted.space/product/tavus | 2026-12-10
+- ヨビタマ 人面犬（Whitepoop，5cm胶囊放手机上成像的毒舌AI全息宠物，Makuake；一般售价5,980日元，首批4,500日元） | https://www.makuake.com/project/jinmen-yobi-7160/ | https://ai.watch.impress.co.jp/docs/news/2163733.html | 众筹开启 2026-12-10
