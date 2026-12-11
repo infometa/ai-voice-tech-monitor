@@ -832,3 +832,18 @@
 - 汉王 M6 Pro 录写本（2399元，6英寸300PPI墨水屏，189g，4麦阵列，离线转写并区分说话人，AI会议纪要）（好书记） | 官网未单独核实 | https://www.ithome.com/1/040/172.htm | 发售 2026-12-10
 - Tavus PAL Portal（30英寸透明OLED触屏AI数字人自助终端，42+语言，定向麦克风＋深度相机，PH 12/10） | 官网未单独核实 | https://hunted.space/product/tavus | 2026-12-10
 - ヨビタマ 人面犬（Whitepoop，5cm胶囊放手机上成像的毒舌AI全息宠物，Makuake；一般售价5,980日元，首批4,500日元） | https://www.makuake.com/project/jinmen-yobi-7160/ | https://ai.watch.impress.co.jp/docs/news/2163733.html | 众筹开启 2026-12-10
+
+## 2026-12-11
+- 黑河旅俄华侨纪念馆数智人讲解员「AI侨丫」上岗（专属知识库问答、实时语音互动、星链图谱文物检索、文字提问） | 官网未单独核实 | https://feng.ifeng.com/c/8ylREMcbH4q | 近日上岗（报道 2026-12-11）
+- 哈尔滨冰雪大世界 × 高乐股份 AI IP「冰小雪」「雪小冰」及系列可交互 AI 玩具（实时对话、情景互动、故事创编，支持端侧离线交互；今冬雪季登陆园区联名门店与官方线上渠道） | 官网未单独核实 | https://finance.sina.com.cn/tjhz/2026-12-09/doc-inkcpauu2454177.shtml | 签约 2026-12-06（报道 2026-12-09）
+- 星际动力「星劢机器人 Model_A」接待人形机器人（面向文旅主题乐园、展馆展厅等；173cm、60kg、31 自由度、续航 10 小时，29 语种 + 7 大方言，可离线对话；未见售价） | 官网未单独核实 | https://flash.jin10.com/detail/20261206172913700800 ; https://www.gasgoo.com/robot/news/70480317 | 2026-12-06
+- Q-Booth（LumaQube）v5.10.3.0 拍照亭软件更新（AI 在线新增 Nano Banana 3 模型；照片链接可一次短信发给最多 10 个号码；前一日 v5.10.2.0 将 GPT Image 1.5 模板迁到 GPT Image 2.5 Flare） | https://www.lumaqube.com/changelog | https://www.lumaqube.com/changelog | 2026-12-10
+- 重庆鹅岭公园数字化旅拍服务「随手大片」（选主题方案后按导航与分镜提示拍摄，一键生成短视频；非 AI 出图） | 官网未单独核实 | http://cq.people.com.cn/n2/2026/1204/c367650-41769737.html | 体验 2026-11-30（报道 2026-12-04）
+- 雷鸟 iO+ AI 智能眼镜技术发布会亮相（45g，第四代彩色光学系统，双目/单目全彩切换，空间景深显示；春季正式发布，未公布售价） | 官网未单独核实 | https://www.ithome.com/1/040/750.htm | 亮相 2026-12-11
+- Tacit Headphones（耳罩两侧无线电传感器识别无声口型，转成文字、AI 提示或指令；ANC、蓝牙 5.4；创始版 $499，预售中，计划 2027 年秋季发货，仅美国本土） | 官网未单独核实 | https://www.hunted.space/dashboard/tacit-headphones | Product Hunt 2026-12-11
+- U&i UiAi G2 PRO AI Smart Glass（印度上市，800 万像素、32GB 存储、识图与多语翻译，1200p30 录像；Rs 3,699） | 官网未单独核实 | https://www.fonearena.com/blog/498621/ui-g2-pro-airclip-display-spare-sonic-32-price-features.html | 报道 2026-12-11
+- COCOMO 家庭陪伴机器人（LUDENS AI，带移动底座可在家中移动，识别最多 5 位家庭成员，手势/语音/触摸互动，完全离线；Kickstarter 12/8 开启，补收） | https://ludensai.com/cocomo/ ; https://www.kickstarter.com/projects/ludensai/cocomo-a-home-robot-that-responds-to-you | https://www.gadgetify.com/cocomo/ | 众筹开启 2026-12-08
+- Nico（Mac 桌面 AI 伙伴，看屏幕、语音或文字对话、指向答案，记住用户提到的人和计划；免费下载，新账户 7 天 Plus） | https://nico.app/ | https://www.producthunt.com/products/nico-2 | Product Hunt 2026-12-11
+- 宇树 Unitree RobotSkills 机器人技能库开源（接入 Codex、Claude Code 等 Agent，支持 G1-D、R1-D、R1-A7-D 等，无需采集数据或训练；Apache-2.0） | https://github.com/unitreerobotics/unitree_robotskills | https://www.ithome.com/1/040/732.htm | 2026-12-11
+- Kakao kanana-2-o-1.3b（约 1.53B 全模态模型，文本/图像/音频输入、文本输出；流式韩英转写与翻译、最多 7 人说话人区分转写；Kanana Open License） | https://huggingface.co/kakaocorp/kanana-2-o-1.3b | https://huggingface.co/kakaocorp/kanana-2-o-1.3b | 权重发布 2026-12-11
+- frugl（开源 LLM 语言与编译器，设定内存预算后预先规划训练缓冲，16GB 笔记本可全量微调 Llama 3.2 1B；支持 Apple Silicon 与 Linux） | 官网未单独核实 | https://hunted.space/dashboard/frugl-3 | Product Hunt 2026-12-11
