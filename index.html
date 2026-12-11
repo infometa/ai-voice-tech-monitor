@@ -50,12 +50,12 @@
     <header>
       <h1>🎤 AI 语音技术监控仪表盘</h1>
       <div class="subtitle">每天自动更新的 TTS、ASR、语音克隆、语音模型与相关硬件动态</div>
-      <div class="meta">最后更新：2026-12-10 · 新增AmphionLive全双工语音Agent与SkyAudio全音频模型</div>
+      <div class="meta">最后更新：2026-12-11 · 新增Google Gemini Transcribe、Gradium Phonon多语言与Tether QVAC TranscribePsy2</div>
     </header>
 
     <div class="card">
       <h2 style="margin-top:0;font-size:18px;">📋 最新技术与模型（去重后）</h2>
-      <p style="margin-bottom:16px;">近期（2026-12-07至12-10）已上线、有API/demo/开源权重的可用技术：重点关注全双工语音Agent、高精度开源ASR与全音频一体化模型。</p>
+      <p style="margin-bottom:16px;">近期（2026-12-09至12-11）已上线、有API/demo/开源权重的可用技术：重点关注高精度ASR、端侧轻量TTS与低延迟语音Agent。</p>
       <table>
         <thead>
           <tr>
@@ -70,40 +70,40 @@
         </thead>
         <tbody>
           <tr>
-            <td><a href="https://github.com/AmphionTeam/AmphionLive" target="_blank">AmphionLive</a><br><small>Amphion Team</small></td>
-            <td>2026-12-08</td>
-            <td>开源全双工语音交互Agent：边说边听（80ms决策）、支持打断/回声通道、原生工具调用，并可异步委托给Claude Code/Codex/DeepSeek等编程Agent；提供1.7B/4B/9B模型+数据集+Harness。</td>
-            <td>是（GitHub+HF权重、在线demo live.amphion.dev、可本地/SGLang部署）</td>
-            <td>是（Apache-2.0风格，模型/数据/代码开放）</td>
-            <td>实时语音编程助手、客服对话、可打断的Agent交互</td>
-            <td class="score">9/10（全双工实用性强、开源可部署；大模型需一定算力）</td>
+            <td><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/" target="_blank">Gemini Transcribe Live 1 & Transcribe 1</a><br><small>Google</small></td>
+            <td>2026-12-10</td>
+            <td>高精度语音识别模型：Live 1支持实时流式（88语言、电话级噪声鲁棒），Transcribe 1支持最长8小时批量转写（93语言、词级时间戳、8说话人），自定义词汇最多1000条。</td>
+            <td>是（Gemini API、AI Studio、已集成至YouTube字幕等）</td>
+            <td>否（商业API）</td>
+            <td>实时语音Agent、会议转写、电话客服、长音频存档</td>
+            <td class="score">9/10（精度领先、价格下调、多语言强；闭源）</td>
           </tr>
           <tr>
-            <td><a href="https://cohere.com/blog/transcribe-2" target="_blank">Cohere Transcribe 2 / Nano</a><br><small>Cohere</small></td>
-            <td>2026-12-07</td>
-            <td>2B与450M参数开源ASR，HF Open ASR Leaderboard开源第一（英语约4.39% WER），支持14语言（含中文）、词级时间戳、自动语言检测、逐字/清理转写。</td>
-            <td>是（HF权重、Cohere API、vLLM兼容、可自托管）</td>
+            <td><a href="https://gradium.ai/blog/phonon-closer-look" target="_blank">Phonon 40m 多语言扩展</a><br><small>Gradium</small></td>
+            <td>2026-12-10</td>
+            <td>端侧轻量TTS（约40M参数/语言），新增10语言至15语言（含日韩阿拉伯等），CPU上约35x实时、首音约5ms，在HF Open TTS Leaderboard多语言排名第一。</td>
+            <td>是（HF权重、浏览器demo、API）</td>
+            <td>部分（新语言CC-BY-NC，部分变体Apache 2.0）</td>
+            <td>手机/离线TTS、嵌入设备、多语言应用本地语音</td>
+            <td class="score">8.5/10（极低延迟、端侧可用；部分许可证限制商用）</td>
+          </tr>
+          <tr>
+            <td><a href="https://qvac.tether.io/blog/on-device-speech-recognition-transcribepsy2" target="_blank">QVAC TranscribePsy2</a><br><small>Tether AI Research</small></td>
+            <td>2026-12-10</td>
+            <td>开源端侧ASR：0.6B（25欧洲语言）与254M（8语言）变体，在Open ASR Leaderboard超越NVIDIA Parakeet-TDT-0.6B-v3（英语WER降约19%），GGUF可在手机运行。</td>
+            <td>是（HF权重、GGUF、NeMo/TensorRT）</td>
             <td>是（Apache 2.0）</td>
-            <td>会议转写、实时听写、语音Agent前端、隐私本地部署</td>
-            <td class="score">9/10（精度与功能领先开源、易集成；整体仍略逊最强闭源）</td>
+            <td>离线语音转写、私密设备、多语言手机应用</td>
+            <td class="score">8.5/10（端侧性能优异、开源完整；覆盖语言主要为欧洲）</td>
           </tr>
           <tr>
-            <td><a href="https://github.com/SkyworkAI/SkyAudio-V1" target="_blank">SkyAudio</a><br><small>昆仑万维 / Skywork AI</small></td>
+            <td><a href="https://www.assemblyai.com/blog/introducing-assemblyai-tts-1-1" target="_blank">AssemblyAI-TTS-1.1</a><br><small>AssemblyAI</small></td>
             <td>2026-12-09</td>
-            <td>全音频一体化模型：统一语音/音乐/音效/环境声的理解、生成与编辑（74项功能），支持400+语言与26种中文方言，单次语音最长5分钟，中英双语错误率极低。</td>
-            <td>是（开源权重+基准、API内测、已接入视频配音链路）</td>
-            <td>是（开源权重与SkyAudio-EditBench）</td>
-            <td>影视配音、短剧/播客制作、多语言本地化、音频编辑</td>
-            <td class="score">8.5/10（生成与编辑一体、多语言强；商用API成熟度待观察）</td>
-          </tr>
-          <tr>
-            <td><a href="https://github.com/huggingface/voice-agent" target="_blank">Hugging Face voice-agent</a><br><small>Hugging Face</small></td>
-            <td>2026-12-08</td>
-            <td>本地语音交互编程Agent工具：用语音对话Claude Code、Codex、OpenCode等，监控进度、控制电脑、构建工具，一键运行 uvx hf-voice-agent。</td>
-            <td>是（GitHub开源、PyPI可安装、本地运行）</td>
-            <td>是（开源）</td>
-            <td>开发者语音编程、后台任务监控、本地语音助手</td>
-            <td class="score">8.5/10（开发效率工具、易上手；依赖现有编程Agent）</td>
+            <td>专为语音Agent优化的自然TTS：25语言、约60ms首音延迟、内置不可听水印、即时克隆，价格$15/百万字符，无限并发。</td>
+            <td>是（官方API、OpenRouter）</td>
+            <td>否（商业API）</td>
+            <td>实时语音Agent、客服电话、低延迟对话系统</td>
+            <td class="score">8/10（延迟极低、自然度高、性价比优；闭源）</td>
           </tr>
         </tbody>
       </table>
@@ -112,7 +112,7 @@
     <div class="card">
       <h2 style="margin-top:0;font-size:18px;">📊 当前趋势</h2>
       <div class="trend">
-        2026-12-10 监测：语音AI正快速走向“全双工+可部署开源”。AmphionLive代表了低延迟边听边说与编程Agent语音入口的成熟开源方案；Cohere Transcribe 2把开源ASR精度推到新高（词级时间戳+多语言）；SkyAudio则把语音、音乐、音效统一到一个可编辑模型，降低内容制作门槛。整体方向是更低延迟的实时交互、更强的开源小模型与自托管能力、多语言一致性，以及语音直接驱动开发与创作工作流。
+        2026-12-11 监测：语音AI继续向低延迟实时与端侧可用推进。Google Gemini Transcribe系列把流式与长音频ASR精度与价格推到新水平；Gradium Phonon把端侧轻量TTS扩展到15语言并保持极低延迟；Tether的TranscribePsy2证明开源小模型在手机上即可超越部分闭源同级别ASR。整体方向是更强的多语言一致性、端侧部署优先、以及专为语音Agent优化的自然语音合成。
       </div>
     </div>
 
