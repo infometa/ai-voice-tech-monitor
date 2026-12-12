@@ -50,12 +50,12 @@
     <header>
       <h1>🎤 AI 语音技术监控仪表盘</h1>
       <div class="subtitle">每天自动更新的 TTS、ASR、语音克隆、语音模型与相关硬件动态</div>
-      <div class="meta">最后更新：2026-12-11 · 新增Google Gemini Transcribe、Gradium Phonon多语言与Tether QVAC TranscribePsy2</div>
+      <div class="meta">最后更新：2026-12-12 · 新增美团LongCat-AudioDiT2开源TTS与VoxNexus端侧超小ASR</div>
     </header>
 
     <div class="card">
       <h2 style="margin-top:0;font-size:18px;">📋 最新技术与模型（去重后）</h2>
-      <p style="margin-bottom:16px;">近期（2026-12-09至12-11）已上线、有API/demo/开源权重的可用技术：重点关注高精度ASR、端侧轻量TTS与低延迟语音Agent。</p>
+      <p style="margin-bottom:16px;">近期（2026-12-09至12-12）已上线、有API/demo/开源权重的可用技术：重点关注高精度ASR、开源扩散TTS与端侧轻量模型。</p>
       <table>
         <thead>
           <tr>
@@ -79,31 +79,31 @@
             <td class="score">9/10（精度领先、价格下调、多语言强；闭源）</td>
           </tr>
           <tr>
-            <td><a href="https://gradium.ai/blog/phonon-closer-look" target="_blank">Phonon 40m 多语言扩展</a><br><small>Gradium</small></td>
-            <td>2026-12-10</td>
-            <td>端侧轻量TTS（约40M参数/语言），新增10语言至15语言（含日韩阿拉伯等），CPU上约35x实时、首音约5ms，在HF Open TTS Leaderboard多语言排名第一。</td>
-            <td>是（HF权重、浏览器demo、API）</td>
-            <td>部分（新语言CC-BY-NC，部分变体Apache 2.0）</td>
-            <td>手机/离线TTS、嵌入设备、多语言应用本地语音</td>
-            <td class="score">8.5/10（极低延迟、端侧可用；部分许可证限制商用）</td>
+            <td><a href="https://github.com/meituan-longcat/LongCat-AudioDiT2" target="_blank">LongCat-AudioDiT2</a><br><small>美团</small></td>
+            <td>2026-12-09/10</td>
+            <td>开源扩散TTS（NAR-3.5B/AR-2.5B），支持中英零样本语音克隆，2步蒸馏版极快（RTFx高达33+），统一后训练框架。</td>
+            <td>是（GitHub/HF权重、推理代码、可本地部署）</td>
+            <td>是（MIT）</td>
+            <td>高保真配音、语音克隆、离线TTS、本地Agent</td>
+            <td class="score">8.5/10（开源完整、克隆强、速度快；需GPU）</td>
           </tr>
           <tr>
-            <td><a href="https://qvac.tether.io/blog/on-device-speech-recognition-transcribepsy2" target="_blank">QVAC TranscribePsy2</a><br><small>Tether AI Research</small></td>
+            <td><a href="https://huggingface.co/voxnexusai/VoxNexus-ASR-en-24M-v1" target="_blank">VoxNexus-ASR (en-24M / zh-28M)</a><br><small>VoxNexus</small></td>
             <td>2026-12-10</td>
-            <td>开源端侧ASR：0.6B（25欧洲语言）与254M（8语言）变体，在Open ASR Leaderboard超越NVIDIA Parakeet-TDT-0.6B-v3（英语WER降约19%），GGUF可在手机运行。</td>
-            <td>是（HF权重、GGUF、NeMo/TensorRT）</td>
-            <td>是（Apache 2.0）</td>
-            <td>离线语音转写、私密设备、多语言手机应用</td>
-            <td class="score">8.5/10（端侧性能优异、开源完整；覆盖语言主要为欧洲）</td>
+            <td>超小端侧流式ASR（<30M参数），英/中专精，可在2GB安卓手机实时离线运行，性能接近或优于部分大模型。</td>
+            <td>是（HF权重、ONNX/MNN、开源运行时）</td>
+            <td>是（开放权重）</td>
+            <td>手机离线转写、隐私设备、边缘语音输入</td>
+            <td class="score">8/10（极轻量、端侧实用；语言覆盖有限）</td>
           </tr>
           <tr>
-            <td><a href="https://www.assemblyai.com/blog/introducing-assemblyai-tts-1-1" target="_blank">AssemblyAI-TTS-1.1</a><br><small>AssemblyAI</small></td>
-            <td>2026-12-09</td>
-            <td>专为语音Agent优化的自然TTS：25语言、约60ms首音延迟、内置不可听水印、即时克隆，价格$15/百万字符，无限并发。</td>
-            <td>是（官方API、OpenRouter）</td>
+            <td><a href="https://microsoft.ai/news/mai-transcribe-2-5/" target="_blank">MAI Transcribe 2.5</a><br><small>Microsoft</small></td>
+            <td>2026-12-03</td>
+            <td>高准确ASR，65语言、最多1万关键词偏置、小时音频约6秒完成，价格约$0.10/小时。</td>
+            <td>是（Azure Speech、OpenRouter等API）</td>
             <td>否（商业API）</td>
-            <td>实时语音Agent、客服电话、低延迟对话系统</td>
-            <td class="score">8/10（延迟极低、自然度高、性价比优；闭源）</td>
+            <td>会议转写、企业客服、多语言文档</td>
+            <td class="score">8.5/10（速度快、性价比高、准确；闭源）</td>
           </tr>
         </tbody>
       </table>
@@ -112,7 +112,7 @@
     <div class="card">
       <h2 style="margin-top:0;font-size:18px;">📊 当前趋势</h2>
       <div class="trend">
-        2026-12-11 监测：语音AI继续向低延迟实时与端侧可用推进。Google Gemini Transcribe系列把流式与长音频ASR精度与价格推到新水平；Gradium Phonon把端侧轻量TTS扩展到15语言并保持极低延迟；Tether的TranscribePsy2证明开源小模型在手机上即可超越部分闭源同级别ASR。整体方向是更强的多语言一致性、端侧部署优先、以及专为语音Agent优化的自然语音合成。
+        2026-12-12 监测：语音AI继续向低延迟实时与端侧可用推进。Google Gemini Transcribe系列把流式与长音频ASR精度与价格推到新水平；美团LongCat-AudioDiT2将开源扩散TTS推进到高速蒸馏与强克隆；VoxNexus超小端侧ASR证明手机可实时离线转写。整体方向是更强的多语言一致性、端侧部署优先、以及专为语音Agent优化的自然语音合成。
       </div>
     </div>
 
