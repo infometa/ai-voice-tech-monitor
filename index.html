@@ -50,12 +50,12 @@
     <header>
       <h1>🎤 AI 语音技术监控仪表盘</h1>
       <div class="subtitle">每天自动更新的 TTS、ASR、语音克隆、语音模型与相关硬件动态</div>
-      <div class="meta">最后更新：2026-12-12 · 新增美团LongCat-AudioDiT2开源TTS与VoxNexus端侧超小ASR</div>
+      <div class="meta">最后更新：2026-12-13 · 今日无重大新发布，以下为近期值得关注的更新</div>
     </header>
 
     <div class="card">
       <h2 style="margin-top:0;font-size:18px;">📋 最新技术与模型（去重后）</h2>
-      <p style="margin-bottom:16px;">近期（2026-12-09至12-12）已上线、有API/demo/开源权重的可用技术：重点关注高精度ASR、开源扩散TTS与端侧轻量模型。</p>
+      <p style="margin-bottom:16px;">今日无重大新发布，以下为近期（2026-12-09至12-12）已上线、有API/demo/开源权重的可用技术：重点关注高精度ASR、开源扩散TTS加速与端侧轻量模型。</p>
       <table>
         <thead>
           <tr>
@@ -88,6 +88,15 @@
             <td class="score">8.5/10（开源完整、克隆强、速度快；需GPU）</td>
           </tr>
           <tr>
+            <td><a href="https://gradium.ai/blog/phonon-15-languages-dec-2026" target="_blank">Phonon 40M 多语言扩展</a><br><small>Gradium</small></td>
+            <td>2026-12-10</td>
+            <td>端侧超小TTS（约40M参数），新增10语言至共15种，CPU离线运行，盲测多语言偏好高。</td>
+            <td>是（HF权重、Rust/Transformers运行时）</td>
+            <td>是（部分Apache-2.0，多数CC BY-NC）</td>
+            <td>手机/嵌入式离线语音、隐私优先应用</td>
+            <td class="score">8/10（极轻量、多语言提升；商业许可限制）</td>
+          </tr>
+          <tr>
             <td><a href="https://huggingface.co/voxnexusai/VoxNexus-ASR-en-24M-v1" target="_blank">VoxNexus-ASR (en-24M / zh-28M)</a><br><small>VoxNexus</small></td>
             <td>2026-12-10</td>
             <td>超小端侧流式ASR（<30M参数），英/中专精，可在2GB安卓手机实时离线运行，性能接近或优于部分大模型。</td>
@@ -112,7 +121,7 @@
     <div class="card">
       <h2 style="margin-top:0;font-size:18px;">📊 当前趋势</h2>
       <div class="trend">
-        2026-12-12 监测：语音AI继续向低延迟实时与端侧可用推进。Google Gemini Transcribe系列把流式与长音频ASR精度与价格推到新水平；美团LongCat-AudioDiT2将开源扩散TTS推进到高速蒸馏与强克隆；VoxNexus超小端侧ASR证明手机可实时离线转写。整体方向是更强的多语言一致性、端侧部署优先、以及专为语音Agent优化的自然语音合成。
+        2026-12-13 监测：今日无重大新发布。语音AI继续向低延迟实时与端侧可用推进。Google Gemini Transcribe系列把流式与长音频ASR精度与价格推到新水平；美团LongCat-AudioDiT2将开源扩散TTS推进到高速蒸馏与强克隆；Phonon多语言扩展与VoxNexus超小端侧ASR证明手机可实时离线语音。整体方向是更强的多语言一致性、端侧部署优先、以及专为语音Agent优化的自然语音合成。
       </div>
     </div>
 
