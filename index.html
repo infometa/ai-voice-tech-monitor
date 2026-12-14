@@ -50,12 +50,12 @@
     <header>
       <h1>🎤 AI 语音技术监控仪表盘</h1>
       <div class="subtitle">每天自动更新的 TTS、ASR、语音克隆、语音模型与相关硬件动态</div>
-      <div class="meta">最后更新：2026-12-14 · 今日无重大新发布，以下为近期值得关注的更新</div>
+      <div class="meta">最后更新：2026-12-14 · 近期开源本地与端侧语音模型进展显著</div>
     </header>
 
     <div class="card">
       <h2 style="margin-top:0;font-size:18px;">📋 最新技术与模型（去重后）</h2>
-      <p style="margin-bottom:16px;">今日无重大新发布，以下为近期（2026-12-12至12-14）已上线、有API/demo/开源权重的可用技术：重点关注开源本地语音Agent栈与日语CPU高效TTS运行时。</p>
+      <p style="margin-bottom:16px;">近期（2026-12-09至12-14）已上线、有权重/代码/可运行的实用技术（避免纯论文）：重点关注完全本地语音工作站、高保真开源TTS、强大ASR与超小端侧模型。</p>
       <table>
         <thead>
           <tr>
@@ -70,31 +70,49 @@
         </thead>
         <tbody>
           <tr>
-            <td><a href="https://github.com/egotv/open-cascade" target="_blank">Ego AI open-cascade + Gemma-4-31B-Persona-Voice</a><br><small>Ego AI</small></td>
-            <td>2026-12-13</td>
-            <td>开源本地speech-to-speech栈：微调Gemma 4 31B人设模型 + Parakeet STT + Breeze TTS，一键启动完整语音对话，盲测表现超过GPT-Live。</td>
-            <td>是（GitHub仓库、HF权重/GGUF、一键脚本与浏览器试用）</td>
-            <td>是（Apache-2.0）</td>
-            <td>本地语音Agent、电话助手、隐私优先对话系统</td>
-            <td class="score">8.5/10（完全开源本地、易用、自然度高；需较高内存/GPU）</td>
+            <td><a href="https://github.com/debpalash/VoiceStudio" target="_blank">VoiceStudio v0.6.1</a><br><small>debpalash / VoiceStudio</small></td>
+            <td>2026-12-12</td>
+            <td>完全本地开源语音工作站（原OmniVoice Studio）：支持646语言语音克隆、语音设计、视频配音、听写、转录与有声书。多引擎支持，桌面/移动应用，OpenAI兼容API。</td>
+            <td>是（GitHub发布、桌面安装包、Docker、移动预览）</td>
+            <td>是（AGPL-3.0，核心应用）</td>
+            <td>本地语音克隆与配音、隐私优先有声书、离线多语言工作流</td>
+            <td class="score">9/10（功能完整、易用、完全本地；需一定硬件）</td>
           </tr>
           <tr>
-            <td><a href="https://github.com/nyosegawa/irodori-cpu" target="_blank">irodori-cpu</a><br><small>nyosegawa</small></td>
-            <td>2026-12-13</td>
-            <td>日语Irodori-TTS v5的高速CPU-only运行时：单二进制、无Python，支持参考音频克隆、语音设计与情绪标签，实测超实时数倍。</td>
-            <td>是（GitHub发布、安装脚本、HF模型、可集成Muse）</td>
-            <td>是（Apache-2.0）</td>
-            <td>日语本地配音、Agent语音、离线有声书</td>
-            <td class="score">8/10（极轻量CPU、速度快、易部署；主要日语）</td>
+            <td><a href="https://github.com/meituan-longcat/LongCat-AudioDiT2" target="_blank">LongCat-AudioDiT2</a><br><small>美团 LongCat</small></td>
+            <td>2026-12-09/10</td>
+            <td>开源高保真扩散TTS，波形潜在空间端到端。AR/NAR变体，统一后训练（2步蒸馏+RL），支持中英语音克隆，SIM达业界领先。</td>
+            <td>是（HF权重、GitHub代码与推理API，MIT可商用）</td>
+            <td>是（MIT）</td>
+            <td>高质量语音克隆、定制TTS、内容创作配音</td>
+            <td class="score">8.5/10（质量优异、可商用；需GPU，大模型）</td>
           </tr>
           <tr>
-            <td><a href="https://github.com/k2-fsa/OmniVoice" target="_blank">OmniVoice 本地GGML端（Serveurperso）</a><br><small>k2-fsa / Serveurperso</small></td>
-            <td>2026-12-09</td>
-            <td>小米OmniVoice 646语言零样本语音克隆模型的社区GGML/C++端口，Q4权重约700小可CPU/任意GPU运行，支持OpenAI兼容API。</td>
-            <td>是（GitHub、HF转换权重、CLI与HTTP服务）</td>
-            <td>部分（代码开源，权重CC-BY-NC 4.0）</td>
-            <td>多语言本地克隆、离线配音、低资源部署</td>
-            <td class="score">7.5/10（语言覆盖极广、轻量；非商业许可限制）</td>
+            <td><a href="https://giga.chat/blog/en/posts/giga-am-v4" target="_blank">GigaAM v4 & Multilingual v2</a><br><small>Sber / GigaChat</small></td>
+            <td>2026-12-12（官方新闻）</td>
+            <td>开源流式ASR：v4（238M，俄/英）错误率远低于Whisper；Multilingual v2（774M）21语言，在CIS语言表现最佳。支持实时与离线。</td>
+            <td>是（HF权重、官方博客与模型卡，MIT可商用）</td>
+            <td>是（MIT）</td>
+            <td>俄语/独联体呼叫中心转写、端侧实时语音识别</td>
+            <td class="score">8.5/10（语言优势明显、可商用轻量；英语非绝对最强）</td>
+          </tr>
+          <tr>
+            <td><a href="https://gradium.ai/blog/phonon-15-languages-dec-2026" target="_blank">Phonon TTS（15语言）</a><br><small>Gradium</small></td>
+            <td>2026-12-10</td>
+            <td>超小端侧TTS（~40M），新增10语言至15语言。多数语言在Open TTS Leaderboard领先，支持克隆与语音设计，可CPU运行。</td>
+            <td>是（HF权重、Rust推理引擎ptts、Transformers支持）</td>
+            <td>部分（英语Apache-2.0，多语言CC BY-NC）</td>
+            <td>离线移动应用、边缘设备TTS、语音助手</td>
+            <td class="score">7.5/10（极轻量高质量；非商业许可限制部分用途）</td>
+          </tr>
+          <tr>
+            <td><a href="https://www.voxnexus.ai/blog/on-device-open-weight-models" target="_blank">VoxNexus 端侧ASR/MT</a><br><small>VoxNexus</small></td>
+            <td>2026-12-10</td>
+            <td>超小开放权重模型：24M英语/28M中文ASR（优于Whisper turbo），0.6B多语言翻译。可在2GB手机实时运行，支持流式。</td>
+            <td>是（HF权重、演示App、开源引擎）</td>
+            <td>是（开放权重，部分引擎开源）</td>
+            <td>手机离线转写、实时语音翻译、低资源设备</td>
+            <td class="score">8/10（极端轻量高性能；语言覆盖相对集中）</td>
           </tr>
         </tbody>
       </table>
@@ -103,7 +121,7 @@
     <div class="card">
       <h2 style="margin-top:0;font-size:18px;">📊 当前趋势</h2>
       <div class="trend">
-        2026-12-14 监测：今日无重大新发布。语音AI持续向完全本地、低延迟开源栈推进。Ego AI的open-cascade将微调LLM与开源STT/TTS集成为可一键部署的语音Agent，盲测自然度超过商业方案；irodori-cpu证明日语TTS可在普通CPU上达到多倍实时；社区端口把超多语言克隆带到本地轻量运行。整体趋势是开源小模型/运行时普及、本地优先以降低成本与延迟、以及针对语音Agent优化的自然对话能力。
+        2026-12-14 监测：语音AI持续加速向完全本地、开源与端侧小模型迁移。VoiceStudio提供了可替代云端服务的完整本地工作站，覆盖克隆到配音全链路；美团LongCat-AudioDiT2展示开源扩散模型在保真度与速度上的突破；Sber GigaAM在CIS语言ASR上建立了新标杆；Gradium Phonon与VoxNexus证明超小模型可在普通设备/手机上达到竞争级质量。整体趋势是降低云端依赖、提升隐私与成本效率、并通过开源权重加速落地应用。
       </div>
     </div>
 
