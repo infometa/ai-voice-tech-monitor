@@ -50,12 +50,12 @@
     <header>
       <h1>🎤 AI 语音技术监控仪表盘</h1>
       <div class="subtitle">每天自动更新的 TTS、ASR、语音克隆、语音模型与相关硬件动态</div>
-      <div class="meta">最后更新：2026-12-14 · 近期开源本地与端侧语音模型进展显著</div>
+      <div class="meta">最后更新：2026-12-15 · 今日无重大新发布，以下为近期值得关注的更新</div>
     </header>
 
     <div class="card">
       <h2 style="margin-top:0;font-size:18px;">📋 最新技术与模型（去重后）</h2>
-      <p style="margin-bottom:16px;">近期（2026-12-09至12-14）已上线、有权重/代码/可运行的实用技术（避免纯论文）：重点关注完全本地语音工作站、高保真开源TTS、强大ASR与超小端侧模型。</p>
+      <p style="margin-bottom:16px;">今日（2026-12-15）无重大全新发布，以下为近期（主要12-13至12-14）已上线/可用的实用技术（避免纯论文）：低延迟全双工S2S、完全本地开源工作站与端侧小模型进展显著。</p>
       <table>
         <thead>
           <tr>
@@ -70,49 +70,40 @@
         </thead>
         <tbody>
           <tr>
-            <td><a href="https://github.com/debpalash/VoiceStudio" target="_blank">VoiceStudio v0.6.1</a><br><small>debpalash / VoiceStudio</small></td>
-            <td>2026-12-12</td>
-            <td>完全本地开源语音工作站（原OmniVoice Studio）：支持646语言语音克隆、语音设计、视频配音、听写、转录与有声书。多引擎支持，桌面/移动应用，OpenAI兼容API。</td>
-            <td>是（GitHub发布、桌面安装包、Docker、移动预览）</td>
-            <td>是（AGPL-3.0，核心应用）</td>
-            <td>本地语音克隆与配音、隐私优先有声书、离线多语言工作流</td>
-            <td class="score">9/10（功能完整、易用、完全本地；需一定硬件）</td>
+            <td><a href="https://fish.audio/blog/fish-audio-realtime1-mini/" target="_blank">Fish Audio Realtime1-Mini</a><br><small>Fish Audio</small></td>
+            <td>2026-12-14</td>
+            <td>开源权重全双工语音到语音（S2S）模型，直接处理原始音频（无需先转文本），支持推理、工具调用与自然对话节奏；35B-A3B（约3B活跃），配320ms转向检测。</td>
+            <td>是（HF/GitHub权重、托管API、在线demo、vLLM/SGLang支持）</td>
+            <td>部分（Fish Audio Community License v1.1：研究/非商业免费，有限商业可用）</td>
+            <td>实时语音代理、电话客服、低延迟语音助手</td>
+            <td class="score">8.5/10（性能强、成本低、可自托管；许可证非标准OSI，硬件要求较高）</td>
           </tr>
           <tr>
-            <td><a href="https://github.com/meituan-longcat/LongCat-AudioDiT2" target="_blank">LongCat-AudioDiT2</a><br><small>美团 LongCat</small></td>
-            <td>2026-12-09/10</td>
-            <td>开源高保真扩散TTS，波形潜在空间端到端。AR/NAR变体，统一后训练（2步蒸馏+RL），支持中英语音克隆，SIM达业界领先。</td>
-            <td>是（HF权重、GitHub代码与推理API，MIT可商用）</td>
-            <td>是（MIT）</td>
-            <td>高质量语音克隆、定制TTS、内容创作配音</td>
-            <td class="score">8.5/10（质量优异、可商用；需GPU，大模型）</td>
+            <td><a href="https://github.com/debpalash/VoiceStudio" target="_blank">VoiceStudio</a><br><small>debpalash / VoiceStudio</small></td>
+            <td>持续更新（近期v0.6.x，12-14重点推广）</td>
+            <td>完全本地开源语音工作站：支持646语言语音克隆、语音设计、视频配音、听写、转录与有声书；多引擎、桌面应用、本地OpenAI兼容API与MCP。</td>
+            <td>是（GitHub发布、桌面安装包、Docker、移动预览、本地API）</td>
+            <td>是（AGPL-3.0，核心应用；模型权重各自许可）</td>
+            <td>隐私优先本地克隆/配音、离线多语言内容创作、有声书</td>
+            <td class="score">9/10（功能全面、易用、完全本地；硬件与部分模型许可需注意）</td>
           </tr>
           <tr>
-            <td><a href="https://giga.chat/blog/en/posts/giga-am-v4" target="_blank">GigaAM v4 & Multilingual v2</a><br><small>Sber / GigaChat</small></td>
-            <td>2026-12-12（官方新闻）</td>
-            <td>开源流式ASR：v4（238M，俄/英）错误率远低于Whisper；Multilingual v2（774M）21语言，在CIS语言表现最佳。支持实时与离线。</td>
-            <td>是（HF权重、官方博客与模型卡，MIT可商用）</td>
-            <td>是（MIT）</td>
-            <td>俄语/独联体呼叫中心转写、端侧实时语音识别</td>
-            <td class="score">8.5/10（语言优势明显、可商用轻量；英语非绝对最强）</td>
+            <td><a href="https://github.com/ramamoo3/Whisper-Windows" target="_blank">Whisper Windows</a><br><small>ramamoo3 / Whisper-Windows</small></td>
+            <td>2026-12-13（v0.63更新）</td>
+            <td>完全本地Windows开源听写应用：Whisper模型+GPU/CPU，现支持会议录音、本地LLM总结/行动项、实时字幕与历史搜索。</td>
+            <td>是（GitHub安装包、Windows 11）</td>
+            <td>是（开源，免费）</td>
+            <td>隐私听写、离线会议笔记与总结</td>
+            <td class="score">7.5/10（实用易用、完全本地；仅Windows、模型下载后运行）</td>
           </tr>
           <tr>
-            <td><a href="https://gradium.ai/blog/phonon-15-languages-dec-2026" target="_blank">Phonon TTS（15语言）</a><br><small>Gradium</small></td>
-            <td>2026-12-10</td>
-            <td>超小端侧TTS（~40M），新增10语言至15语言。多数语言在Open TTS Leaderboard领先，支持克隆与语音设计，可CPU运行。</td>
-            <td>是（HF权重、Rust推理引擎ptts、Transformers支持）</td>
-            <td>部分（英语Apache-2.0，多语言CC BY-NC）</td>
-            <td>离线移动应用、边缘设备TTS、语音助手</td>
-            <td class="score">7.5/10（极轻量高质量；非商业许可限制部分用途）</td>
-          </tr>
-          <tr>
-            <td><a href="https://www.voxnexus.ai/blog/on-device-open-weight-models" target="_blank">VoxNexus 端侧ASR/MT</a><br><small>VoxNexus</small></td>
-            <td>2026-12-10</td>
-            <td>超小开放权重模型：24M英语/28M中文ASR（优于Whisper turbo），0.6B多语言翻译。可在2GB手机实时运行，支持流式。</td>
-            <td>是（HF权重、演示App、开源引擎）</td>
-            <td>是（开放权重，部分引擎开源）</td>
-            <td>手机离线转写、实时语音翻译、低资源设备</td>
-            <td class="score">8/10（极端轻量高性能；语言覆盖相对集中）</td>
+            <td><a href="https://huggingface.co/spaces/aizip/Noa-Demo" target="_blank">Aizip Noa ASR</a><br><small>Aizip</small></td>
+            <td>2026-12-14</td>
+            <td>超小流式语音识别模型系列（30M–170M参数），英语30M版本宏观WER约7.64%（优于部分tiny模型）。</td>
+            <td>部分（HF Spaces在线demo可用；权重暂未公开）</td>
+            <td>否（暂未开源）</td>
+            <td>端侧/低资源实时转写、边缘设备ASR</td>
+            <td class="score">6/10（轻量高性能潜力；仅demo，权重未放，成熟度有限）</td>
           </tr>
         </tbody>
       </table>
@@ -121,7 +112,7 @@
     <div class="card">
       <h2 style="margin-top:0;font-size:18px;">📊 当前趋势</h2>
       <div class="trend">
-        2026-12-14 监测：语音AI持续加速向完全本地、开源与端侧小模型迁移。VoiceStudio提供了可替代云端服务的完整本地工作站，覆盖克隆到配音全链路；美团LongCat-AudioDiT2展示开源扩散模型在保真度与速度上的突破；Sber GigaAM在CIS语言ASR上建立了新标杆；Gradium Phonon与VoxNexus证明超小模型可在普通设备/手机上达到竞争级质量。整体趋势是降低云端依赖、提升隐私与成本效率、并通过开源权重加速落地应用。
+        2026-12-15 监测：低延迟全双工S2S（直接音频推理替代传统ASR-LLM-TTS链路）加速落地，开源/开权重本地工作站与端侧小模型持续崛起，强调隐私、成本与可自托管；多语言覆盖与实时转向控制成为实用标配，商业API与开源并存。Fish Audio Realtime1-Mini展示单模型实现听-想-说的低延迟突破，VoiceStudio提供完整本地替代方案，小模型如Noa ASR指向端侧优化。
       </div>
     </div>
 
