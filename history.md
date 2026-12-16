@@ -891,3 +891,20 @@
 - 跟进：DeepSeek V4.1-Flash-1214（2026-09-10 已收录 V4.1-Flash；Agent 能力提升，权重 MIT；12/15 Unsloth 推出动态量化 GGUF，64GB 内存+显存可跑最小 1-bit 版） | https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214 | https://www.ithome.com/1/041/764.htm ; https://www.ithome.com/1/042/195.htm | 更新 2026-12-14 晚（Unsloth 2026-12-15）
 - yap-fc（Rust 托盘应用 + MCP 服务器，让 Claude Code 通过免费 SIP 给用户手机打真实双向语音电话；本地 Whisper + Kokoro，无需 API key；MIT；Show HN） | https://github.com/Aayush-683/yap-fc | https://github.com/Aayush-683/yap-fc | 2026-12-14
 - 智能家居补充：smarthomeassistant.co.uk 近两日无 AI 新品（首页为智能电表显示器、Home Assistant 墙面屏、儿童智能音箱、可视门铃等选购指南及 Ecovacs 圣诞促销） | https://smarthomeassistant.co.uk/ | 2026-12-15 复查
+
+## 2026-12-16
+- 上海豫园商城凝晖路自助影像采集设备（中英双语，数字纪念照） | 官网未找到 | https://paper.xinmin.cn/html/xmwb/2026-12-16/6/254702.html ; https://finance.sina.com.cn/jjxw/2026-12-16/doc-inkeieyp1856425.shtml | 报道 2026-12-16（「近日亮相」）
+- 石家庄邮电职业技术学院（中国邮政）AI文创冰箱贴 / AI明信片与印刷品自助制作一体机集中采购（各2台及耗材，最高限价9.8万元） | 无产品页 | https://www.chinapost.com.cn/cn/report/2612/4805-1.htm | 公告 2026-12-15
+- 「一机游吉林」AI旅行助手（17种语言，行程规划，旅行手账） | 官网未单独核实（小程序） | http://field.10jqka.com.cn/20261216/c682959344.shtml | 2026-12-16
+- 「吉林滑雪通」小程序3.0 冰雪智能体 | 官网未单独核实（小程序） | https://www.thepaper.cn/newsDetail_forward_34715495 | 2026-12-16
+- 三亚大东海「AI·硅来机器人嘉年华」（机器人演艺、互动、IP文创） | 官网未找到 | http://www.ce.cn/cysc/newmain/yc/jsxw/202612/t20261214_3329754.shtml | 报道 2026-12-14（活动 2026-12-20 至 2027-01-20）
+- 艺云科技「AI绘苏州」（AI百变充电宝、数字冰箱贴、数字相框等数字文创；推广稿） | 官网未核实 | https://feng.ifeng.com/c/8yuOfnhdzIA | 刊发 2026-12-16
+- 重庆开州汉丰湖旅游度假区小程序（门票预订、客流监测、票根） | 无 | https://www.1230t.com/blog/zhxt/13806.html | 上线 2026-12-12（整理文章 2026-12-15）
+- 🔥 旧项目：Natura Interface AI 智能戒指 Kickstarter 约 $1,247,325 / 6,614 人（11月中旬 🔥 时约 $399,730 / 2,533 人） | https://natura.inc/interface | https://thetopvoices.com/news/natura-interface-ai-smart-ring-kickstarter-1-1m ; https://fundinginsidernewyork.com/insider-access/interface-ai-smart-ring-for-voice-notes-agents-and-health | 2026-12-16（热度）
+- 联想 AI 主机 P7（技术预览版）（此芯 P1 + 后摩 M50，80GB，17,999元） | https://item.lenovo.com.cn/product/1058928.html | https://www.ithome.com/1/042/945.htm ; https://notebook.cnmo.com/news/824672.html | 2026-12-16
+- ソースネクスト DIGI+AIグラス DGP-ASG01（约42g 相机AI眼镜，Makuake） | https://www.makuake.com/project/digiplus-dgp-asg01/ | https://prtimes.jp/main/html/rd/p/000000835.000035169.html | Makuake 2026-12-15
+- Plike（Ballbot）宠物AI陪伴机器人（Kickstarter） | 官网未核实 | https://crowdfund.news/crowdfunding-project/plike-portable-ai-powered-robot-companion-for-your-pets/ | Kickstarter 2026-12-15
+- 跟进：Nothing Ear (note) 正式开售（199美元）（好书记） | 官网未单独核实 | https://wearable.yesky.com/5/390005.shtml | 开售报道 2026-12-16（12/8 已收录）
+- Gradium Phonon 小型端侧 TTS（4.5M / 6.8M / 13M，英文，CC BY-NC） | https://gradium.ai/blog/phonon-gets-smaller-dec-2026 | https://www.ithome.com/1/042/823.htm | 开源 2026-12-15
+- Willow Notetaker（Mac，无机器人会议记录）（好书记） | https://willowvoice.com/ | https://www.hunted.space/product/willow-voice | Product Hunt 2026-12-16
+- Karpo Land（AI 智能体社交世界） | https://karpo.land/ | https://www.hunted.space/product/karpo-land | Product Hunt 2026-12-15
