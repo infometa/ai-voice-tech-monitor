@@ -50,12 +50,12 @@
     <header>
       <h1>🎤 AI 语音技术监控仪表盘</h1>
       <div class="subtitle">每天自动更新的 TTS、ASR、语音克隆、语音模型与相关硬件动态</div>
-      <div class="meta">最后更新：2026-12-15 · 今日无重大新发布，以下为近期值得关注的更新</div>
+      <div class="meta">最后更新：2026-12-16 · 新增超小端侧TTS与全双工交互模型</div>
     </header>
 
     <div class="card">
       <h2 style="margin-top:0;font-size:18px;">📋 最新技术与模型（去重后）</h2>
-      <p style="margin-bottom:16px;">今日（2026-12-15）无重大全新发布，以下为近期（主要12-13至12-14）已上线/可用的实用技术（避免纯论文）：低延迟全双工S2S、完全本地开源工作站与端侧小模型进展显著。</p>
+      <p style="margin-bottom:16px;">2026-12-15 有两项重要可用发布：Gradium Phonon 超小端侧开源TTS与 Soniox Omnio 实时交互模型（API可用）。以下为近期已上线/可用实用技术。</p>
       <table>
         <thead>
           <tr>
@@ -70,40 +70,40 @@
         </thead>
         <tbody>
           <tr>
-            <td><a href="https://fish.audio/blog/fish-audio-realtime1-mini/" target="_blank">Fish Audio Realtime1-Mini</a><br><small>Fish Audio</small></td>
-            <td>2026-12-14</td>
-            <td>开源权重全双工语音到语音（S2S）模型，直接处理原始音频（无需先转文本），支持推理、工具调用与自然对话节奏；35B-A3B（约3B活跃），配320ms转向检测。</td>
-            <td>是（HF/GitHub权重、托管API、在线demo、vLLM/SGLang支持）</td>
-            <td>部分（Fish Audio Community License v1.1：研究/非商业免费，有限商业可用）</td>
-            <td>实时语音代理、电话客服、低延迟语音助手</td>
-            <td class="score">8.5/10（性能强、成本低、可自托管；许可证非标准OSI，硬件要求较高）</td>
+            <td><a href="https://gradium.ai/blog/phonon-gets-smaller-dec-2026" target="_blank">Phonon 4.5M/6.8M/13M</a><br><small>Gradium</small></td>
+            <td>2026-12-15</td>
+            <td>超小英文端侧TTS模型（量化仅11.5-22MB），支持离线运行、内置音色或自定义克隆/设计音色；13M在难句上词错率优于前代31M版本。</td>
+            <td>是（HF权重、在线体验、GitHub推理代码、多平台离线）</td>
+            <td>是（CC-BY-NC，非商业）</td>
+            <td>端侧/离线语音合成、智能玩具、车载、浏览器、低功耗设备</td>
+            <td class="score">9/10（极小高效、易部署、性能反超；仅英文且非商业许可）</td>
           </tr>
           <tr>
-            <td><a href="https://github.com/debpalash/VoiceStudio" target="_blank">VoiceStudio</a><br><small>debpalash / VoiceStudio</small></td>
-            <td>持续更新（近期v0.6.x，12-14重点推广）</td>
-            <td>完全本地开源语音工作站：支持646语言语音克隆、语音设计、视频配音、听写、转录与有声书；多引擎、桌面应用、本地OpenAI兼容API与MCP。</td>
-            <td>是（GitHub发布、桌面安装包、Docker、移动预览、本地API）</td>
-            <td>是（AGPL-3.0，核心应用；模型权重各自许可）</td>
-            <td>隐私优先本地克隆/配音、离线多语言内容创作、有声书</td>
-            <td class="score">9/10（功能全面、易用、完全本地；硬件与部分模型许可需注意）</td>
+            <td><a href="https://soniox.com/blog/introducing-soniox-omnio" target="_blank">Soniox Omnio</a><br><small>Soniox</small></td>
+            <td>2026-12-15</td>
+            <td>实时交互模型：将语音、文本、屏幕上下文、应用状态与工具调用融入单一全双工会话；支持60+语言，无需外部LLM编排。</td>
+            <td>是（Soniox API可用、交互demo、SDK（Python/JS））</td>
+            <td>否（托管API）</td>
+            <td>语音代理、应用内助手、游戏角色、自助终端、机器人交互</td>
+            <td class="score">8.5/10（低代码胶水、实时多模态；需API费用，无开源权重）</td>
           </tr>
           <tr>
-            <td><a href="https://github.com/ramamoo3/Whisper-Windows" target="_blank">Whisper Windows</a><br><small>ramamoo3 / Whisper-Windows</small></td>
-            <td>2026-12-13（v0.63更新）</td>
-            <td>完全本地Windows开源听写应用：Whisper模型+GPU/CPU，现支持会议录音、本地LLM总结/行动项、实时字幕与历史搜索。</td>
-            <td>是（GitHub安装包、Windows 11）</td>
-            <td>是（开源，免费）</td>
-            <td>隐私听写、离线会议笔记与总结</td>
-            <td class="score">7.5/10（实用易用、完全本地；仅Windows、模型下载后运行）</td>
+            <td><a href="https://github.com/Renakoni/VoiceBag" target="_blank">VoiceBag</a><br><small>Renakoni / VoiceBag</small></td>
+            <td>2026-12-16（v1.3.0）</td>
+            <td>安卓离线TTS应用：集成Qwen3-TTS、CosyVoice3、GPT-SoVITS等多个开源模型，支持本地克隆与生成，骄龙GPU/NPU加速，本地HTTP API。</td>
+            <td>是（GitHub APK发布、完全离线推理）</td>
+            <td>是（开源）</td>
+            <td>手机离线配音、视频配音、隐私优先TTS</td>
+            <td class="score">8/10（手机端易用、多模型；主要骄龙优化）</td>
           </tr>
           <tr>
-            <td><a href="https://huggingface.co/spaces/aizip/Noa-Demo" target="_blank">Aizip Noa ASR</a><br><small>Aizip</small></td>
-            <td>2026-12-14</td>
-            <td>超小流式语音识别模型系列（30M–170M参数），英语30M版本宏观WER约7.64%（优于部分tiny模型）。</td>
-            <td>部分（HF Spaces在线demo可用；权重暂未公开）</td>
-            <td>否（暂未开源）</td>
-            <td>端侧/低资源实时转写、边缘设备ASR</td>
-            <td class="score">6/10（轻量高性能潜力；仅demo，权重未放，成熟度有限）</td>
+            <td><a href="https://www.assemblyai.com/blog/introducing-assemblyai-tts-1-1" target="_blank">AssemblyAI-TTS-1.1</a><br><small>AssemblyAI</small></td>
+            <td>2026-12-09</td>
+            <td>自然语音代理专用TTS，支持25语言，约60ms首包延迟，内置水印，丰富音色库。</td>
+            <td>是（API可用、播放器demo、集成LiveKit等）</td>
+            <td>否（托管API）</td>
+            <td>实时语音代理、电话客服、多语言应用</td>
+            <td class="score">8.5/10（低延迟自然度高、多语言；按字符计费）</td>
           </tr>
         </tbody>
       </table>
@@ -112,7 +112,7 @@
     <div class="card">
       <h2 style="margin-top:0;font-size:18px;">📊 当前趋势</h2>
       <div class="trend">
-        2026-12-15 监测：低延迟全双工S2S（直接音频推理替代传统ASR-LLM-TTS链路）加速落地，开源/开权重本地工作站与端侧小模型持续崛起，强调隐私、成本与可自托管；多语言覆盖与实时转向控制成为实用标配，商业API与开源并存。Fish Audio Realtime1-Mini展示单模型实现听-想-说的低延迟突破，VoiceStudio提供完整本地替代方案，小模型如Noa ASR指向端侧优化。
+        2026-12-16 监测：端侧微缩开源TTS进一步极致化（Phonon 11.5MB级），同时全双工交互模型（如Omnio）将语音与应用状态/工具深度融合，降低构建代理的胶水代码。开源小模型与高质量托管API并存，强调低延迟、离线隐私、多语言一致性与实时多模态交互。端侧与云端分工明显，开源生态系持续崛起。
       </div>
     </div>
 
