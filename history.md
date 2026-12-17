@@ -908,3 +908,30 @@
 - Gradium Phonon 小型端侧 TTS（4.5M / 6.8M / 13M，英文，CC BY-NC） | https://gradium.ai/blog/phonon-gets-smaller-dec-2026 | https://www.ithome.com/1/042/823.htm | 开源 2026-12-15
 - Willow Notetaker（Mac，无机器人会议记录）（好书记） | https://willowvoice.com/ | https://www.hunted.space/product/willow-voice | Product Hunt 2026-12-16
 - Karpo Land（AI 智能体社交世界） | https://karpo.land/ | https://www.hunted.space/product/karpo-land | Product Hunt 2026-12-15
+
+## 2026-12-17
+- 杭州湘湖「AI文宠」（线上「湘小研」＋线下「鱼小悠」AI 手办） | 官网未找到 | http://news.10jqka.com.cn/20261217/c682990362.shtml | 2026-12-17
+- 荷兰 Efteling 主题乐园 AI「童话树」（AI-Sprookjesboom） | https://www.efteling.com/ | https://www.looopings.nl/weblog/35172/Efteling-lanceert-AI-Sprookjesboom-bezoekers-kunnen-voortaan-echt-met-hem-praten.html | 2026-12-16
+- 北京欢乐谷「越AI越快乐」机器人潮玩节 | 官网未找到 | https://news.bjd.com.cn/2026/12/17/12071596.shtml | 报道 2026-12-17（活动 2026-12-19 起）
+- 哈尔滨大雪人启幕：云深处 DR02 人形机器人秩序引导与多语咨询 | 官网未核实 | http://news.10jqka.com.cn/20261217/c683003558.shtml | 活动 2026-12-14（报道 2026-12-17）
+- 中南卡通「天眼未来星球」机器人探索馆（杭州滨江） | https://www.zolandanimation.com/ | https://www.zolandanimation.com/newsdot_642.html | 启幕 2026-12-12
+- 中国传媒大学「智拍机器人」（2026 中国新媒体技术展） | 官网未核实 | https://www.chinanews.com/cul/2026/12-15/10749342.shtml ; https://digital.gmw.cn/2026-12/17/content_39159108.htm | 展出 2026-12-14 至 12-16
+- 影石 Insta360 × 越疆「随行跟拍套装」 | 官网未核实 | https://www.sina.cn/news/detail/5376358428705809.html | 2026-12-15
+- 黄山风景区智慧文旅平台监控广播升级项目验收交付 | 无 | http://hs.wenming.cn/wmcj/cscj/202612/t20261216_9440201.shtml | 报道 2026-12-16
+- 南越王博物院招选文创产品自动销售机器社会化运营合作方 | https://www.nywmuseum.org.cn/ | https://www.nywmuseum.org.cn/News/Details/tzgg?nid=12649 | 公告 2026-12-14
+- 方图智能「靓照易」便民自助照相亭落地广州小鹏科技园 | http://www.fotoit.cn | https://www.zgshwz.com.cn/html/2026/shichangdongtai_1210/109404.html | 2026-12-10
+- 淮北杜集区政务服务中心「个人证件照片查询下载」自助终端 | 无 | http://ah.people.com.cn/n2/2026/1217/c374164-41781887.html | 2026-12-17
+- 香港旺角百老汇「创意梦想体验馆」AI 创意照相馆 | 官网未核实 | https://jetsoeatplaybuy.com/offers/broadway-LoOpvf | 公众开放 2026-12-15
+- 🔥 旧项目：Vocci（Vocci Ring＋Vocci Desktop）Product Hunt 当日第 3；GREEN FUNDING ¥28,455,106 / 863 人（好书记） | https://vocci.ai/products/vocci-ring | https://www.producthunt.com/products/vocci ; https://greenfunding.jp/focal/projects/9034 | 2026-12-17
+- 🔥 旧项目：Aina Ring Product Hunt 当日第 4（209 票） | https://www.aina.com/ | https://www.producthunt.com/leaderboard/daily/2026/12/17 | 2026-12-17
+- sotto ring（耳语语音戒指）（好书记） | https://sottoring.com | https://www.ycombinator.com/launches/a4C-sotto-a-ring-you-whisper-to-claude-with | 2026-12-16
+- 深庭纪智能 Rovar X3 系列（Play / Max） | 官网未核实 | https://finance.sina.com.cn/tech/roll/2026-12-17/doc-inkemupi1614102.shtml | 官宣 2026-12-17（12/28 京东首发）
+- 赛力斯 AIROB Brio 消费级轮足四足机器人 | 官网未核实 | https://cnevpost.com/2026/12/17/seres-robotics-brand-airob-unveils-brio/ | 2026-12-17
+- Booster 1 家庭陪伴人形机器人（开放预订） | 官网未核实 | https://www.originofbots.com/news/booster-1-wants-your-living-room-a-robocup-robot-maker-turns-to-families | 2026-12-16
+- Vibe Buddy 桌面机器人（开始国际发货） | https://vibebuddy.sh/ | https://www.producthunt.com/products/vibe-buddy | Product Hunt 2026-12-17
+- 影驰 RTX Spark N1X 本地智能体 PC | 官网未核实 | https://www.gamersky.com/hardware/202612/2269503.shtml | 2026-12-16
+- Sky Mate AI 熊猫（韩国 Brands Company） | 官网未核实 | https://www.lawissue.co.kr/view.php?ud=202612161812574306204ead0791_12 | 2026-12-16
+- 跟进：Rokid Glasses 2 香港发表并开启预售 | https://global.rokid.com/ | https://unwire.hk/2026/12/16/rokid-glasses-2-hong-kong-csl-preorder/ai/ | 2026-12-16
+- Loyal 6GB（Loyal AI，27B 三值本地模型） | https://huggingface.co/LoyalAI/loyal-6gb | https://newruntime.com/posts/loyal-ai-releases-loyal-6gb-a-27b-ternary-43e9e5/ | 2026-12-16
+- LocalGPT（手机连接自建 LLM 服务器） | https://github.com/yazinsai/localgpt | https://dailylaunch.org/p/localgpt | Show HN 2026-12-16
+- Snowman（浏览器本地 AI，WebTorrent 分享） | https://adoptasnowman.vercel.app | https://www.emerged.app/p/snowman | 2026-12-16
