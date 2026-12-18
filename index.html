@@ -50,12 +50,12 @@
     <header>
       <h1>🎤 AI 语音技术监控仪表盘</h1>
       <div class="subtitle">每天自动更新的 TTS、ASR、语音克隆、语音模型与相关硬件动态</div>
-      <div class="meta">最后更新：2026-12-17 · 新增方言ASR、歌曲配音、超低延迟开源TTS与全双工语音代理</div>
+      <div class="meta">最后更新：2026-12-18 · 新增超小型本地TTS、实时语音代理与语音设计升级</div>
     </header>
 
     <div class="card">
       <h2 style="margin-top:0;font-size:18px;">📋 最新技术与模型（去重后）</h2>
-      <p style="margin-bottom:16px;">2026-12-14至17日有多项重要可用发布：腾讯混元Hy ASR 3.0强方言识别、ElevenLabs歌曲配音v2.5、Hojo超低延迟开源TTS与Fish Audio全双工代理。以下为近期已上线/可用实用技术。</p>
+      <p style="margin-bottom:16px;">2026-12-15至17日有多项重要可用发布：Gradium Phonon超小型本地TTS、Meta Muse Realtime Voice实时语音到语音、ElevenLabs Voice Design v4。以下为近期已上线/可用实用技术。</p>
       <table>
         <thead>
           <tr>
@@ -70,40 +70,40 @@
         </thead>
         <tbody>
           <tr>
-            <td><a href="https://aistudio.tencent.com/modelSquare/home/asr?modelId=321" target="_blank">Hy ASR 3.0</a><br><small>腾讯混元</small></td>
-            <td>2026-12-14</td>
-            <td>支持9大汉语方言大区识别的语音识别模型，语境感知、同音词纠错、热词增强、复杂场景优化；在普通话/英语/粤语/方言公开评测错误率最低。</td>
-            <td>是（AI Studio在线体验、腾讯云API、元宝/WorkBuddy等产品接入）</td>
-            <td>否（托管API与产品）</td>
-            <td>方言客服、会议转写、智能客服、音视频字幕</td>
-            <td class="score">9/10（方言覆盖强、精度领先、已多产品落地；非开源）</td>
-          </tr>
-          <tr>
-            <td><a href="https://elevenlabs.io/blog/eleven-dubbing-v2-5" target="_blank">Eleven Dubbing v2.5</a><br><small>ElevenLabs</small></td>
+            <td><a href="https://huggingface.co/collections/gradium/phonon" target="_blank">Phonon 4.5M/6.8M/13M</a><br><small>Gradium</small></td>
             <td>2026-12-15</td>
-            <td>首款可唱歌的配音模型，支持90+语言，全混音输入输出，保留原声情绪/音色/节奏，无需分离人声；相比v2大幅降低词错与重复。</td>
-            <td>是（ElevenCreative/音乐/API可用，立即上线）</td>
+            <td>超小型本地TTS（量化后仅11.5MB起），无需GPU，支持英语，较大模型可自定义语音克隆；在难句上表现优于之前31M版本。</td>
+            <td>是（HF权重、命令行工具、支持本地/边缘运行）</td>
+            <td>是（CC-BY-NC 4.0，非商业）</td>
+            <td>穿戴设备、离线语音助手、微型硬件TTS、浏览器端语音</td>
+            <td class="score">9/10（极小体积、零成本本地运行、性能优异；仅英语、非商业许可）</td>
+          </tr>
+          <tr>
+            <td><a href="https://siliconangle.com/2026/12/17/meta-launches-muse-realtime-voice-speech-model/" target="_blank">Muse Realtime Voice</a><br><small>Meta</small></td>
+            <td>2026-12-17</td>
+            <td>实时语音到语音模型，低延迟响应，可委托复杂推理到文本后端，AA Index得87分，$1.41/小时；200+预设语音，11语言生产级。</td>
+            <td>是（Meta Model API、LiveKit/Pipecat集成，立即可用）</td>
             <td>否（商业API）</td>
-            <td>影视/广告/歌曲多语言配音、内容本地化</td>
-            <td class="score">8.5/10（歌曲+对话一体、音色保真强；按用量计费，需权限核查）</td>
+            <td>实时语音代理、客服机器人、交互式语音应用</td>
+            <td class="score">8.5/10（性价比优、代理能力强、已集成框架；仅API、语言覆盖限制）</td>
           </tr>
           <tr>
-            <td><a href="https://huggingface.co/HojoAI/Hojo-TTS-Light-V2" target="_blank">Hojo-TTS-Light V2</a><br><small>HojoAI</small></td>
-            <td>2026-12-13（技术报告）</td>
-            <td>约小型（约80-157M）流式零样本语音克隆TTS，GPU上首音延迟约11.9ms，支持英/中，连续潜在+扩散头，可远程部署。</td>
-            <td>是（HF权重、GitHub推理代码与ONNX、可本地运行）</td>
-            <td>是（Apache-2.0）</td>
-            <td>端侧/离线语音代理、低功耗设备、实时对话合成</td>
-            <td class="score">8.5/10（极低延迟、轻量易部署、开源；主要英中，成熟度中）</td>
+            <td><a href="https://elevenlabs.io/blog/voice-design-v4" target="_blank">Voice Design v4</a><br><small>ElevenLabs</small></td>
+            <td>2026-12-16</td>
+            <td>提示到语音模型，为Eleven v4优化，更好捕捉区域口音细节（如约克郡、澳大利亚），声音特征一致性更强，支持语音混音。</td>
+            <td>是（ElevenCreative与API立即可用，盲测表现优于前代）</td>
+            <td>否（商业API/应用）</td>
+            <td>角色配音、故事叙述、多语言内容创作、语音自定义</td>
+            <td class="score">8/10（口音与一致性优秀、易用；付费模型，依赖平台）</td>
           </tr>
           <tr>
-            <td><a href="https://fish.audio/blog/fish-audio-realtime1-mini/" target="_blank">Fish Audio Realtime1-Mini</a><br><small>Fish Audio</small></td>
-            <td>2026-12-14</td>
-            <td>开源权重全双工语音到语音代理（35B-A3B MoE，3B激活），直接处理原始音频、推理后响应并支持工具调用；S2S评测表现优秀。</td>
-            <td>是（开源权重/GitHub参考实现、托管API与代理平台）</td>
-            <td>是（开源权重，社区许可）</td>
-            <td>实时语音代理、电话客服、全双工对话系统</td>
-            <td class="score">8/10（端到端语音推理强、开源可部署；自托管资源需求较高）</td>
+            <td><a href="https://cohere.com/blog/transcribe-2" target="_blank">Transcribe 2 / Nano</a><br><small>Cohere</small></td>
+            <td>2026-12-07</td>
+            <td>开源权重ASR，2B与450M Nano两版，支持14语言，词级时间戳、自动语言检测；Open ASR Leaderboard英语开源第一。</td>
+            <td>是（HF权重、API、vLLM等，可自托管）</td>
+            <td>是（Apache 2.0）</td>
+            <td>会议转写、口述、字幕、多语言ASR应用</td>
+            <td class="score">9/10（精度领先开源、许可商业友好、Nano轻量；语言数量中等）</td>
           </tr>
         </tbody>
       </table>
@@ -112,7 +112,7 @@
     <div class="card">
       <h2 style="margin-top:0;font-size:18px;">📊 当前趋势</h2>
       <div class="trend">
-        2026-12-17 监测：方言与复杂场景ASR精度持续提升（如Hy ASR 3.0），配音模型向歌曲与全混音处理进化（Eleven Dubbing v2.5）。开源超低延迟轻量TTS（Hojo-TTS-Light V2，~12ms TTFA）与全双工端到端语音代理（Realtime1-Mini）并行发展，强调端侧隐私、实时互动与多语言一致性。开源小模型与高质量托管API共存，语音AI正向更低延迟、更强表达与本地化部署演化。
+        2026-12-18 监测：超小型本地无GPU TTS（Phonon 11.5MB级）推动端侧与微型硬件部署，实时语音到语音代理（Meta Muse）强调低延迟与后端推理委托以提升代理能力。语音设计模型更注重区域口音细节与一致性（ElevenLabs v4），同时开源ASR精度持续领先（Cohere Transcribe 2）。整体趋势向极低延迟、超轻量本地运行、多语言/口音一致性以及开源与托管API并存演化。
       </div>
     </div>
 
