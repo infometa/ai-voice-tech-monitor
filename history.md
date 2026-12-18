@@ -935,3 +935,18 @@
 - Loyal 6GB（Loyal AI，27B 三值本地模型） | https://huggingface.co/LoyalAI/loyal-6gb | https://newruntime.com/posts/loyal-ai-releases-loyal-6gb-a-27b-ternary-43e9e5/ | 2026-12-16
 - LocalGPT（手机连接自建 LLM 服务器） | https://github.com/yazinsai/localgpt | https://dailylaunch.org/p/localgpt | Show HN 2026-12-16
 - Snowman（浏览器本地 AI，WebTorrent 分享） | https://adoptasnowman.vercel.app | https://www.emerged.app/p/snowman | 2026-12-16
+
+## 2026-12-18
+- 迪士尼 EPCOT Figment 主题自助照相亭（纸质打印 $10 + 碰一碰 MagicBand/门票免费领数字版） | https://disneyworld.disney.go.com/ | https://www.laughingplace.com/disney-parks/epcot-figment-photo-booth/ | 2026-12-15
+- 珠海香洲「追影低空」景区全自动无人机共享航拍系统 | 官网未核实 | https://dikong.sina.cn/2026-12-17/detail-inkemyvy6908841.d.html | 2026-12-17
+- 平遥古城 AI 讲解员 & 北京通州大运河水幕光影（「人工智能+文旅」论坛落地案例） | 无 | https://news.sina.cn/2026-12-15/detail-inkeermu7435192.d.html | 2026-12-15
+- Rimo Recorder（卡片型磁吸 AI 语音记录仪，16,800 日元，好书记相关） | https://rimo.app/ | https://prtimes.jp/main/html/rd/p/000000063.000064239.html | 2026-12-18
+- Scouter Lab「Scouter」夹片式 AI 透明显示镜片（23.5g、无摄像头、超透镜、$399） | 官网未核实 | https://www.ithome.com/1/043/447.htm | 2026-12-17
+- 兆易创新 × 涂鸦智能 GD32H7 DeskBuddy 桌面 AI 智能体开发套件 | https://www.gigadevice.com/ | https://www.stcn.com/article/detail/4385310.html | 2026-12-17
+- 影目 × 豆包工作 AI 眼镜（INMO GO3 接入豆包工作与飞书生态，2027年1月上线，好书记相关） | https://www.inmo.com/ | https://www.mrjjxw.com/articles/2026-12-17/4680814.html | 2026-12-16（报道 2026-12-17）
+- Meta Muse AI 智能体登陆 Meta 智能眼镜（美国区 Beta） | https://www.meta.com/ai-glasses | https://www.ithome.com/1/043/311.htm | 2026-12-17
+- 跟进：Ultrahuman Ring Pro《沙丘 3》联名款（沙漠金配色，$479） | https://www.ultrahuman.com/ | https://www.ithome.com/1/043/337.htm | 2026-12-16（报道 2026-12-17）
+- Hugging Face SmolSwarm-9B（开源多智能体协作自蒸馏模型，Apache 2.0） | https://huggingface.co/blog/smolswarm | https://huggingface.co/blog/smolswarm | 2026-12-17
+- Sabi Noema-1.5（27B 消费级硬件长程 Agent 模型，16GB GGUF，Apache 2.0） | 见报道 | https://emergent.fm/news/368 | 2026-12-17
+- Agentcall（AI 智能体实时参会技能，90+ 语言，PH 当日冠军，好书记相关） | https://www.producthunt.com/products/agentcall-3 | https://productcosmos.com/products/agentcall-6 | 2026-12-18
+- 智能家居补充：smarthomeassistant.co.uk 近两日无 AI 新品（最新为 Home Assistant 2026.12.2 安全更新及英国选购指南） | https://smarthomeassistant.co.uk/ | 2026-12-18 复查
