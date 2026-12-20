@@ -50,12 +50,12 @@
     <header>
       <h1>🎤 AI 语音技术监控仪表盘</h1>
       <div class="subtitle">每天自动更新的 TTS、ASR、语音克隆、语音模型与相关硬件动态</div>
-      <div class="meta">最后更新：2026-12-19 · 新增超轻量移动端ASR Kirinki-110M，Meta Muse Realtime Voice持续可用</div>
+      <div class="meta">最后更新：2026-12-20 · 今日无重大新发布，补充近期高质量开源模型</div>
     </header>
 
     <div class="card">
       <h2 style="margin-top:0;font-size:18px;">📋 最新技术与模型（去重后）</h2>
-      <p style="margin-bottom:16px;">今日（2026-12-19）有超小型开源ASR新发布Kirinki-110M；Meta Muse Realtime Voice（12月17日开放API）已全面可用。以下为近期已上线/可用实用技术。</p>
+      <p style="margin-bottom:16px;">今日（2026-12-20）无重大新发布，以下为近期值得关注的更新。</p>
       <table>
         <thead>
           <tr>
@@ -70,40 +70,31 @@
         </thead>
         <tbody>
           <tr>
-            <td><a href="https://x.com/max_grev/status/2134084930712093089" target="_blank">Kirinki-110M</a><br><small>FeanorLabs / Max</small></td>
-            <td>2026-12-19</td>
-            <td>超小型开源语音识别模型（74MB，运行仅需27MB），可嵌入iPhone键盘，极速离线转录（iPhone 15 Pro上1小时音频7.1秒），自动清理um等填充词，错误率低于Whisper Tiny 55-65%，在通话/会议/演讲上优于Whisper Large v3。</td>
-            <td>是（权重与基准公开，已集成Auri Keyboard可试用）</td>
-            <td>是（开源权重）</td>
-            <td>移动端离线语音输入、键盘扩展、实时字幕、边缘设备ASR</td>
-            <td class="score">9/10（极小体积、超高速度、移动端友好、性能优异；具体许可证待确认）</td>
-          </tr>
-          <tr>
-            <td><a href="https://research.meta.ai/blog/muse-realtime-voice" target="_blank">Muse Realtime Voice</a><br><small>Meta</small></td>
-            <td>2026-12-17</td>
-            <td>实时语音到语音模型，低延迟（数百毫秒响应），支持后台任务委托到文本模型/自有代理同时继续对话；AA Speech-to-Speech Index 87分，$0.02/分钟（约$1.20/小时语音部分）；200+预设语音，11种验证语言（含中文、日语等）。</td>
-            <td>是（Meta Model API立即可用，LiveKit与Pipecat集成，会话最长60分钟）</td>
-            <td>否（商业API）</td>
-            <td>实时语音代理、客服机器人、交互式语音应用、工具调用语音助手</td>
-            <td class="score">8.5/10（性价比高、代理能力强、框架集成好；仅API、语言生产级限制11种、静默也计费）</td>
-          </tr>
-          <tr>
-            <td><a href="https://huggingface.co/collections/gradium/phonon" target="_blank">Phonon 超小型TTS</a><br><small>Gradium</small></td>
-            <td>2026-12-15（更新）</td>
-            <td>超小型本地TTS（量化后11.5MB起），无需GPU，支持英语及多语言扩展，较大变体支持自定义语音；在难句上表现优于前代。</td>
-            <td>是（HF权重、命令行与本地/边缘运行）</td>
-            <td>是（CC-BY-NC 4.0，非商业）</td>
-            <td>穿戴设备、离线语音助手、微型硬件TTS、浏览器端语音</td>
-            <td class="score">9/10（极小体积、零成本本地、性能好；非商业许可、语言覆盖中等）</td>
+            <td><a href="https://github.com/meituan-longcat/LongCat-AudioDiT2" target="_blank">LongCat-AudioDiT2</a><br><small>美团 LongCat</small></td>
+            <td>2026-12-09</td>
+            <td>开源扩散式TTS（NAR-3.5B与AR-2.5B），统一后训练框架（蒸馏+RL），零样本声音克隆SOTA水平，2步蒸馏版极快（RTFx达33+），中英支持，MIT可商用。</td>
+            <td>是（HF权重、GitHub代码与推理API公开）</td>
+            <td>是（MIT）</td>
+            <td>高质量声音克隆、有声书/配音、本地/自有部署TTS</td>
+            <td class="score">9/10（优秀克隆质量、开源可商用、蒸馏后超快；需一定计算资源）</td>
           </tr>
           <tr>
             <td><a href="https://elevenlabs.io/blog/voice-design-v4" target="_blank">Voice Design v4</a><br><small>ElevenLabs</small></td>
             <td>2026-12-16</td>
-            <td>提示到语音模型，为Eleven v4优化，更好捕捉区域口音细节，声音特征一致性更强，支持语音混音。</td>
+            <td>提示到语音模型，为Eleven v4优化，更好捕捉区域口音细节，声音特征一致性更强，支持语音混音与细粒度控制。</td>
             <td>是（ElevenCreative与API立即可用）</td>
             <td>否（商业API/应用）</td>
             <td>角色配音、故事叙述、多语言内容创作、语音自定义</td>
             <td class="score">8/10（口音与一致性优秀、易用；付费，依赖平台）</td>
+          </tr>
+          <tr>
+            <td><a href="https://huggingface.co/collections/gradium/phonon" target="_blank">Phonon 超小型TTS</a><br><small>Gradium</small></td>
+            <td>2026-12-15</td>
+            <td>超小型本地TTS（量化后11.5MB起，4.5M/6.8M/13M），无需GPU，英语主，较大变体支持自定义/克隆语音，难句表现优于前代。</td>
+            <td>是（HF权重、命令行与本地/边缘运行）</td>
+            <td>是（CC-BY-NC 4.0，非商业）</td>
+            <td>穿戴设备、离线语音助手、微型硬件TTS、浏览器端语音</td>
+            <td class="score">9/10（极小体积、零成本本地、性能好；非商业许可、语言覆盖中等）</td>
           </tr>
         </tbody>
       </table>
@@ -112,7 +103,7 @@
     <div class="card">
       <h2 style="margin-top:0;font-size:18px;">📊 当前趋势</h2>
       <div class="trend">
-        2026-12-19 监测：超轻量移动端与端侧ASR/TTS（Kirinki-110M 27MB级嵌入键盘、Phonon 11.5MB本地TTS）持续推进边缘与离线部署。实时语音到语音代理（Meta Muse Realtime Voice）强调低延迟响应与后台推理委托，减少冷场。语音设计注重口音一致性与可控性。整体趋势：极低延迟与打断友好、超小型开源本地模型、多语言/口音一致性、开源权重与商业API并行发展。
+        2026-12-20 监测：今日无重大新发布。近期趋势集中于开源高质量模型（如美团LongCat-AudioDiT2 MIT可商用、蒸馏后低延迟）与超小型端侧模型（Phonon 11.5MB级）并行。语音设计更重口音细腻度与一致性（ElevenLabs Voice Design v4）。整体：低延迟流式/蒸馏、开源小模型与商业API共存、多语言口音一致性提升、端侧与离线部署加速。
       </div>
     </div>
 
