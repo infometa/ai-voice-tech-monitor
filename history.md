@@ -950,3 +950,42 @@
 - Sabi Noema-1.5（27B 消费级硬件长程 Agent 模型，16GB GGUF，Apache 2.0） | 见报道 | https://emergent.fm/news/368 | 2026-12-17
 - Agentcall（AI 智能体实时参会技能，90+ 语言，PH 当日冠军，好书记相关） | https://www.producthunt.com/products/agentcall-3 | https://productcosmos.com/products/agentcall-6 | 2026-12-18
 - 智能家居补充：smarthomeassistant.co.uk 近两日无 AI 新品（最新为 Home Assistant 2026.12.2 安全更新及英国选购指南） | https://smarthomeassistant.co.uk/ | 2026-12-18 复查
+
+## 2026-12-19
+- LA Photo Party Photo Booth Upload 2026年12月更新（AI贴纸即时打印 + 佳能曝光直控） | https://laphotoparty.com/ | https://laphotoparty.com/photo-booth-upload-update-december-2026/ | 2026-12-17
+- 老君山景区「小君陪爬」三类AI员工（蚂蚁数科智能体超级工厂） | 支付宝小程序「老君山」 | https://dahecube.com/article/296377.html | 2026-12-17（报道 2026-12-19）
+- 黄山旅游「AI绘黄山，一拍即大片」冬游AIGC互动活动 | 官网未单独核实 | https://www.jinguxun.com/article/news/11253542 | 2026-12-16
+- 迪士尼600亿美元乐园与邮轮AI投资（可记住游客姓名的AI互动机器人） | https://disneyexperiences.com/ | https://openjaw.com/newsroom/tourism/2026/12/18/disney-to-pour-us60b-into-parks-cruises-and-ai/ | 2026-12-18
+- 🔥 旧项目：Sipeed MaixStation（Kickstarter预热上线，AX8860P 30W跑Qwen4-35B 200+tps，能效比DGX Spark高6.9x） | https://sipeed.com/ | https://www.kickstarter.com/projects/sipeed/maixstation-the-most-efficient-local-ai-at-every-scale ; https://x.com/TeksEdge/status/2134189491212702094 | 2026-12-19
+- 七彩虹 COLORFIRE 灵创 Mini Pro 超级AI智能体主机（AMD AI Max+ PRO 495，192GB统一内存，59999元） | https://www.colorful.cn/ | http://finance.sina.com.cn/tech/roll/2026-12-19/doc-inkeqqka5887345.shtml ; http://notebook.it168.com/a2026/1218/6966/000006966003.shtml | 2026-12-17（报道 2026-12-18/19）
+- Meta Muse Glimmer 1.5（30B开源本地多模态编码与Agent模型） | https://dev.meta.ai/ | https://www.newsbytesapp.com/news/science/meta-muse-glimmer-1-5-runs-locally-without-an-internet-connection/story | 2026-12-19
+- Meta Muse Realtime Voice（端到端实时语音模型，200+音色，好书记相关） | https://dev.meta.ai/ | https://hunted.space/product/meta-ai | 2026-12-19
+- Google LiteRT 桌面端侧推理更新（联手NVIDIA/Apple/Intel，本地跑Gemma 4提速1.6倍） | https://ai.google.dev/edge/litert | https://www.ithome.com/1/043/801.htm | 2026-12-17（报道 2026-12-18）
+- Mistral NemoChonks Nano & Flash（95B/7B与422B/24B 1M上下文多模态开源权重模型） | https://mistral.ai/ | https://aiweekly.co/alerts/mistral-ships-nemochonks-nano-and-flash-as-open-weights | 2026-12-18
+- Sprocket（硬件与软件研发AI Agent，PCB/外壳/固件/App，PH 12/18） | https://usesprocket.dev/ | https://hunted.space/product/sprocket-2 ; https://github.com/spikonado/sprocket | 2026-12-18
+- 智能家居补充：smarthomeassistant.co.uk 近两日无AI硬件新品（最新为Home Assistant 2026.12.2安全更新及英国选购指南） | https://smarthomeassistant.co.uk/ | 2026-12-19 复查
+## 2026-12-20
+- 中旅数科「云景文博」AI导览穿戴设备落地中国一汽博物馆（视觉自动识别展品+边看边听边问） | https://www.ctg.cn/ | https://www.ctg.cn/article/20245 | 2026-12-19
+- 海尔外骨骼新疆中心旗舰店开业 + 轻量化新品W3M亮相（10月销量同比+162%、11月+237%） | https://www.haier.com/ | https://www.haier.com/about_haier/xinwen/20261217_297663.shtml ; https://www.163.com/dy/article/LEBDR9EH05566G33.html | 2026-12-16（报道 2026-12-17）
+- 武汉黎黄陂路百年老街「80位AI摊主」实景文创市集（现拍现做明信片/冰箱贴，免摊位零抽成） | 无 | https://post.smzdm.com/p/arzlzwgx/ | 2026-12-18（活动 12/18–12/20）
+- 北京市文旅局「十五五」数智文旅规划发布（中轴线/长城AR实景导航、数字讲解员、「入京通」多语种AI翻译） | 无 | https://www.sohu.com/a/1115234974_114988 | 2026-12-15
+- Botato（把已有AI Agent拉进Google Meet/Teams会议，语音/@调用与会后纪要，PH 12/19第2，好书记相关） | https://bota.to/ | https://hunted.space/product/botato-2 ; https://www.producthunt.com/leaderboard/daily/2026/12/19 | 2026-12-19
+- Tether QVAC Grid（Apache 2.0开源C++私有GPU推理引擎，支持DeepSeek/GLM/Qwen，吞吐较vLLM快24%） | https://qvac.tether.io/products/grid | https://github.com/tetherto/qvac-grid ; https://www.gate.com/zh/news/detail/tether-launches-qvac-grid-ai-inference-engine-achieving-up-to-26x-faster-26379331 | 2026-12-18（报道 2026-12-19）
+- Inflow AI（端侧本地工作记忆，任意输入框一键上下文补全+MCP+会前简报，好书记相关） | https://stayinflowai.com/ | https://freshweights.com/launch/inflow-ai-on-device-work-memory-that-writes-inside-every-text-field/ | 2026-12-18（收录 2026-12-19）
+- Fish Audio Realtime1-Mini（开源35B-A3B全双工实时语音Agent，77ms延迟，PH 12/20第4，好书记相关） | https://fish.audio/realtime1-mini/ | https://www.producthunt.com/leaderboard/daily/2026/12/20 ; https://fish.audio/blog/fish-audio-realtime1-mini/ | 2026-12-20（模型开源 2026-12-14）
+- Wispr Flow for Linux（Linux端语音听写与Notetaker，Canto-2模型，好书记相关） | https://wisprflow.ai/ | https://wisprflow.ai/post/flow-on-linux ; https://www.producthunt.com/leaderboard/daily/2026/12/19 | 2026-12-19（官方发布 2026-12-16）
+- 智能家居补充：smarthomeassistant.co.uk 近两日无AI硬件新品（最新仍为Home Assistant 2026.12.2安全更新及英国选购指南） | https://smarthomeassistant.co.uk/ | 2026-12-20 复查
+## 2026-12-21
+- 迪士尼EPCOT Figment主题自助拍照亭（实体打印10美元 + 刷MagicBand/门票免费领数字拍立得条） | https://disneyworld.disney.go.com/ | https://www.laughingplace.com/disney-parks/epcot-figment-photo-booth/ | 2026-12-15
+- 2026中国新媒体技术展「智能拍摄机器人」与「文创立等可取」（中国传媒大学手势锁定自动跟拍） | 无单一产品官网 | https://k.sina.cn/article_5953740931_162dee083067047tgr.html | 2026-12-15（报道 2026-12-16）
+- 山东省2026年度AIGC赋能沉浸式体验项目名单公布（泰山文旅「泰山AI伴游」「泰山神启数字体验馆」双入选，平台1800万人次/18.5亿销售额） | https://tsgw.taian.gov.cn/ | https://tsgw.taian.gov.cn/art/2026/12/17/art_48270_10327605.html ; https://cj.sina.com.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fjjxw%2F2026-12-17%2Fdoc-inkemcsc7405736.shtml&finpagefr=w_110 | 2026-12-17
+- 🔥 旧项目：Natura Interface Ring（Rolling Square | Natura Inc，Kickstarter 12/20收官达152万美元/8042人，超额76倍，好书记相关） | https://natura.inc/ | https://crowdfund.news/projects/ai-smart-ring-ends-kickstarter-with-1-52m-on-a-20000-goal-30102/ | 2026-12-20（报道 2026-12-21）
+- 北京人形机器人创新中心「天轶 3.0」（X-Humanoid TianYi 3.0，轮式工业人形机器人 + Pelican-VL 3.0/TG-WGI/Pelican-Unify 2.0三款具身模型） | https://www.x-humanoid.com/ | https://roboticsandautomationnews.com/2026/12/20/x-humanoid-unveils-tianyi-3-0-wheeled-humanoid-robot-in-beijing/109100/ ; https://imasters.com/tecnologia/x-humanoid-launches-wheeled-humanoid-robot-for-industry-and-three-ai-models | 2026-12-19（报道 2026-12-20）
+- 华为鸿蒙智能手表「小艺 Work Beta」上线（支持WATCH 5/6/Ultimate 2非凡探索，抬腕跑AI任务与多端办公接力） | https://consumer.huawei.com/ | https://www.ithome.com/1/045/102.htm | 2026-12-21
+- SmilePlanet ROCCO系列成人AI陪伴硬件（4种可定制性格与表情角色，端侧智能与本地存储、长期记忆与情绪轨迹） | 官网未单独核实 | https://www.streetinsider.com/Pinion+Newswire/SmilePlanet+Unveils+ROCCO+Series+of+AI+Companion+Devices+for+Adults+Bringing+a+Human-Centered+Approach+to+Responsible+AI/27500388.html | 2026-12-21
+- 安川电机 Yaskawa MOTOMAN NEXT-NHC10DE 双臂协作AI机器人（15轴双臂，单臂10kg负载/1091mm臂展，装配与包装） | https://www.yaskawa.com/ | https://www.eeherald.com/section/new-products/p1797853644960nwn2-yaskawa-launches-motoman-next-nhc10de-dual | 2026-12-21
+- Google DeepMind Gemini Helium（更快低成本编码与并行Agent模型，同价替代Hydrogen，PH 12/21第6） | https://deepmind.google/models/model-cards/gemini-helium/ | https://dataconomy.com/2026/12/21/google-launches-gemini-helium-a-faster-low-cost-coding-ai/ ; https://www.producthunt.com/leaderboard/daily/2026/12/21 | 2026-12-21
+- Raycast Agents（v2.18，Mac原生多智能体应用，统一跑Claude Code与Codex，PH 12/21第4） | https://www.raycast.com/blog/introducing-raycast-agents | https://www.producthunt.com/leaderboard/daily/2026/12/21 ; https://www.raycast.com/changelog/macos/2-18 | 2026-12-21（官方发布 2026-12-17）
+- ZizkaDB（开源AI Agent合规与哈希链防篡改审计数据库，PH 12/20第1） | https://zizka.ai/ | https://www.producthunt.com/leaderboard/daily/2026/12/20 ; https://hunted.space/product/zizka-ai | 2026-12-20
+- OpenAI Voyager计划与首款模型GPT-Ada（面向芯片设计、机器人、物理工程的前沿模型定向开放，接入Codex与API） | https://openai.com/ | https://www.ithome.com/1/045/391.htm | 2026-12-21
+- 智能家居补充：smarthomeassistant.co.uk 近两日无AI硬件新品（仍以Home Assistant 2026年12月英国设备选购指南为主） | https://smarthomeassistant.co.uk/ | 2026-12-21 复查
