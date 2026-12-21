@@ -50,12 +50,12 @@
     <header>
       <h1>🎤 AI 语音技术监控仪表盘</h1>
       <div class="subtitle">每天自动更新的 TTS、ASR、语音克隆、语音模型与相关硬件动态</div>
-      <div class="meta">最后更新：2026-12-20 · 今日无重大新发布，补充近期高质量开源模型</div>
+      <div class="meta">最后更新：2026-12-21 · 今日无重大新发布，以下为近期值得关注的更新</div>
     </header>
 
     <div class="card">
       <h2 style="margin-top:0;font-size:18px;">📋 最新技术与模型（去重后）</h2>
-      <p style="margin-bottom:16px;">今日（2026-12-20）无重大新发布，以下为近期值得关注的更新。</p>
+      <p style="margin-bottom:16px;">今日（2026-12-21）无重大全新旗舰发布，以下为近期值得关注的更新（包含12月20日新建的超小型模型）。</p>
       <table>
         <thead>
           <tr>
@@ -70,22 +70,13 @@
         </thead>
         <tbody>
           <tr>
-            <td><a href="https://github.com/meituan-longcat/LongCat-AudioDiT2" target="_blank">LongCat-AudioDiT2</a><br><small>美团 LongCat</small></td>
-            <td>2026-12-09</td>
-            <td>开源扩散式TTS（NAR-3.5B与AR-2.5B），统一后训练框架（蒸馏+RL），零样本声音克隆SOTA水平，2步蒸馏版极快（RTFx达33+），中英支持，MIT可商用。</td>
-            <td>是（HF权重、GitHub代码与推理API公开）</td>
-            <td>是（MIT）</td>
-            <td>高质量声音克隆、有声书/配音、本地/自有部署TTS</td>
-            <td class="score">9/10（优秀克隆质量、开源可商用、蒸馏后超快；需一定计算资源）</td>
-          </tr>
-          <tr>
-            <td><a href="https://elevenlabs.io/blog/voice-design-v4" target="_blank">Voice Design v4</a><br><small>ElevenLabs</small></td>
-            <td>2026-12-16</td>
-            <td>提示到语音模型，为Eleven v4优化，更好捕捉区域口音细节，声音特征一致性更强，支持语音混音与细粒度控制。</td>
-            <td>是（ElevenCreative与API立即可用）</td>
-            <td>否（商业API/应用）</td>
-            <td>角色配音、故事叙述、多语言内容创作、语音自定义</td>
-            <td class="score">8/10（口音与一致性优秀、易用；付费，依赖平台）</td>
+            <td><a href="https://github.com/zhu-j-faceonlive/Chotu-TTS" target="_blank">Chotu-TTS</a><br><small>KingNish / 社区</small></td>
+            <td>2026-12-20</td>
+            <td>超小型英语流式TTS（~0.9-1.3MB ONNX，792K-约1.1M参数），CPU/浏览器WASM可运行，多音色（可混合），首音延迟低至~5-11ms，单核~100x实时。部分版本支持零样本克隆。</td>
+            <td>是（HF权重、GitHub代码、浏览器与Python演示）</td>
+            <td>是（Apache-2.0）</td>
+            <td>端侧/离线语音助手、浏览器内嵌语音、嵌入式设备TTS、低延迟应答</td>
+            <td class="score">8.5/10（极小体积、零云端、超低延迟；仅英语、表达与多语尚浅）</td>
           </tr>
           <tr>
             <td><a href="https://huggingface.co/collections/gradium/phonon" target="_blank">Phonon 超小型TTS</a><br><small>Gradium</small></td>
@@ -96,6 +87,15 @@
             <td>穿戴设备、离线语音助手、微型硬件TTS、浏览器端语音</td>
             <td class="score">9/10（极小体积、零成本本地、性能好；非商业许可、语言覆盖中等）</td>
           </tr>
+          <tr>
+            <td><a href="https://github.com/meituan-longcat/LongCat-AudioDiT2" target="_blank">LongCat-AudioDiT2</a><br><small>美团 LongCat</small></td>
+            <td>2026-12-09</td>
+            <td>开源扩散式TTS（NAR-3.5B与AR-2.5B），统一后训练框架（蒸馏+RL），零样本声音克隆SOTA水平，2步蒸馏版极快（RTFx达33+），中英支持，MIT可商用。</td>
+            <td>是（HF权重、GitHub代码与推理API公开）</td>
+            <td>是（MIT）</td>
+            <td>高质量声音克隆、有声书/配音、本地/自有部署TTS</td>
+            <td class="score">9/10（优秀克隆质量、开源可商用、蒸馏后超快；需一定计算资源）</td>
+          </tr>
         </tbody>
       </table>
     </div>
@@ -103,7 +103,7 @@
     <div class="card">
       <h2 style="margin-top:0;font-size:18px;">📊 当前趋势</h2>
       <div class="trend">
-        2026-12-20 监测：今日无重大新发布。近期趋势集中于开源高质量模型（如美团LongCat-AudioDiT2 MIT可商用、蒸馏后低延迟）与超小型端侧模型（Phonon 11.5MB级）并行。语音设计更重口音细腻度与一致性（ElevenLabs Voice Design v4）。整体：低延迟流式/蒸馏、开源小模型与商业API共存、多语言口音一致性提升、端侧与离线部署加速。
+        2026-12-21 监测：今日无重大旗舰新发布。近期趋势持续推向极致小型端侧/离线模型（Chotu-TTS <1MB英语流式、Phonon 11.5MB级）与高质量开源模型（美团LongCat-AudioDiT2 MIT可商用、蒸馏后低延迟）并行。工具链与本地运行时（如speech.cpp统一二进制管线）越发成熟。整体：低延迟流式与蒸馏、开源小模型与端侧部署加速、多语言与口音一致性提升、本地全链路工具普及。
       </div>
     </div>
 
