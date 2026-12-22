@@ -989,3 +989,17 @@
 - ZizkaDB（开源AI Agent合规与哈希链防篡改审计数据库，PH 12/20第1） | https://zizka.ai/ | https://www.producthunt.com/leaderboard/daily/2026/12/20 ; https://hunted.space/product/zizka-ai | 2026-12-20
 - OpenAI Voyager计划与首款模型GPT-Ada（面向芯片设计、机器人、物理工程的前沿模型定向开放，接入Codex与API） | https://openai.com/ | https://www.ithome.com/1/045/391.htm | 2026-12-21
 - 智能家居补充：smarthomeassistant.co.uk 近两日无AI硬件新品（仍以Home Assistant 2026年12月英国设备选购指南为主） | https://smarthomeassistant.co.uk/ | 2026-12-21 复查
+
+## 2026-12-22
+- 北京一站式文旅服务平台「京彩游」上线（引入AI智能体「小京」，活动日历/票务/导览/文创好物微信小程序） | 微信小程序「京彩游」 | https://finance.sina.com.cn/stock/estate/integration/2026-12-22/doc-inkeyxxu2537665.shtml | 2026-12-22
+- 布里斯班 Powerhouse「Story Seekers」生成式AI互动体验展（儿童关键词实时生成专属故事与图文反馈） | https://brisbanepowerhouse.org/ | https://www.brisbanetimes.com.au/national/queensland/positive-social-impact-brisbane-tech-exec-launches-ai-kids-experience-20261222-p61o1n.html | 2026-12-22
+- 纽约州签署《数字内容溯源法案》（S6954B/A6540E，要求AI生成图片写入溯源元数据） | 见报道 | https://www.ithome.com/1/045/566.htm | 2026-12-20（报道 2026-12-22）
+- 🔥 旧项目：HooRii ClawStage（10/17收录的HooRii StageGo演进，OpenClaw实体桌面+Home Assistant中枢，KS收官达HK$477万/1538人/超额121倍） | https://www.hoorii.io/clawstage | https://www.kickstarter.com/projects/hoorii/hoorii-stage-your-proactive-smart-personalized-companion-hub | 2026-12-18 更新（收官爆发）
+- 华硕 a豆智能豆叮 AI 玩偶（Asus Adol Smart AI Doll，雷达靠近主动问候+5点触摸+6轴传感，阿里云+MiniMax，4G+Wi-Fi，¥499） | https://www.asus.com.cn/ | https://finance.sina.com.cn/tech/digi/2026-12-22/doc-inkeyxxp7230299.shtml ; https://www.gizmochina.com/2026/12/22/asus-adol-ai-plush-robot-launched-specs-price/ | 2026-12-22
+- 波士顿动力 Spot 四足机器人「双足直立行走」假日新 Demo（后腿平衡行走并向Atlas递礼） | https://bostondynamics.com/ | https://www.theverge.com/tech/1060144/boston-dynamics-robot-dog-spot-holidays-walk-two-legs | 2026-12-21
+- 紫东太初 ZDTaichu5.1-4B（TaichuAI开源4B多模态具身机器人控制模型，直接生成可执行Python控制代码，适配国产与海外芯片） | 见报道 | https://imasters.com/tecnologia/taichuai-open-sources-zdtaichu5-1-4b-multimodal-model-for-robots | 2026-12-21
+- Liquid AI LFM3-DFlash2（4-bit端侧模型硬件感知草稿树加速，最高提速4.5倍，M5 Max达1353 tok/s、S26 Ultra达178 tok/s，PH 12/22第10） | https://www.liquid.ai/blog/lfm3-dflash2 | https://www.liquid.ai/blog/lfm3-dflash2 ; https://www.producthunt.com/leaderboard/daily/2026/12/22 | 2026-12-21（PH 2026-12-22）
+- Call.md（无Bot本地录音转写，会议进行中一键带实时文稿问Claude/ChatGPT+实时教练+Markdown复盘+MCP，PH 12/22第16，好书记相关） | https://www.producthunt.com/products/call-md | https://www.producthunt.com/products/call-md ; https://www.producthunt.com/leaderboard/daily/2026/12/22 | 2026-12-22
+- Google Antigravity 手机端（iOS/Android上线，手机远程创建/监控/控制AI Agent，PH 12/22第8） | https://www.producthunt.com/leaderboard/daily/2026/12/22 | https://www.androidauthority.com/google-antigravity-mobile-app-3748845/ ; https://www.producthunt.com/leaderboard/daily/2026/12/22 | 2026-12-21（PH 2026-12-22）
+- Anthropic Claude Opus 5.6 & Sonnet 5.6（加量不加价，长程低干预Agent/编码/3D构建旗舰，PH 12/22第2） | https://www.anthropic.com/claude/opus | https://www.technology.org/2026/12/22/claude-opus-5-6-sonnet-5-6-release-same-price-cb-2-safeguards/ ; https://www.producthunt.com/leaderboard/daily/2026/12/22 | 2026-12-21（PH 2026-12-22）
+- 智能家居补充：smarthomeassistant.co.uk 近两日无AI硬件新品（首页仍以2026年12月Home Assistant英国设备选购指南为主） | https://smarthomeassistant.co.uk/ | 2026-12-22 复查
