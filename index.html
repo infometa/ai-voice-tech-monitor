@@ -50,12 +50,12 @@
     <header>
       <h1>🎤 AI 语音技术监控仪表盘</h1>
       <div class="subtitle">每天自动更新的 TTS、ASR、语音克隆、语音模型与相关硬件动态</div>
-      <div class="meta">最后更新：2026-12-21 · 近期突出：极小端侧模型、商业语音API进步与排名更新</div>
+      <div class="meta">最后更新：2026-12-22 · 今日无重大全新发布，以下为近期值得关注的更新</div>
     </header>
 
     <div class="card">
       <h2 style="margin-top:0;font-size:18px;">📋 最新技术与模型（去重后）</h2>
-      <p style="margin-bottom:16px;">基于X与网络搜索的近 1-2 天动态（重点关注已落地、可用的技术）。</p>
+      <p style="margin-bottom:16px;">基于X与网络搜索的近 1-2 天动态（重点关注已落地、可用的技术）。今日无重大全新模型发布，以下为近期可用更新。</p>
       <table>
         <thead>
           <tr>
@@ -70,49 +70,49 @@
         </thead>
         <tbody>
           <tr>
-            <td><a href="https://github.com/Ampixa/sanoTTS" target="_blank">sanoTTS (QR版极小TTS)</a><br><small>Ampixa Labs</small></td>
-            <td>2026-12-20</td>
-            <td>极小神经TTS（最小8,979参数/~2.8KB，可打包进单个QR码），支持16语言多音色，可在MCU、浏览器WASM、Python等运行。更大变体质量更好。</td>
-            <td>是（GitHub代码、PyPI/npm、演示页、HF权重）</td>
-            <td>是（GPL-3.0，运行时MIT）</td>
-            <td>微控制器/边缘设备TTS、离线语音、嵌入式系统、教育演示</td>
-            <td class="score">8.5/10（极致小体积、真正边缘可运行；质量有限、许可限制）</td>
+            <td><a href="https://huggingface.co/KingNish/Chotu-TTS-v0.3" target="_blank">Chotu-TTS (v0.3/v0.5系列)</a><br><small>KingNish</small></td>
+            <td>2026-12-22（X热议，模型近期更新）</td>
+            <td>极小英语TTS（~792K参数，INT8 <1MB至1.6MB），8+音色，支持流式与后期版本零样本克隆，首音迟延低至5-11ms，CPU/WASM高实时倍率。</td>
+            <td>是（HF权重、ONNX、浏览器演示Space、本地运行）</td>
+            <td>是（Apache 2.0）</td>
+            <td>浏览器端/边缘设备TTS、离线语音、轻量应用</td>
+            <td class="score">8.5/10（极小易部署、零云端；仅英语、质量中等）</td>
           </tr>
           <tr>
-            <td><a href="https://gradium.ai/blog/phonon-gets-smaller-dec-2026" target="_blank">Phonon 4.5M/6.8M/13M</a><br><small>Gradium</small></td>
-            <td>2026-12-15</td>
-            <td>超小本地英语TTS（量化后11.5-22MB，主网络4.5M-13M），无需GPU，大变体支持自定义/克隆语音，难句与自然度优于前代31M版。</td>
-            <td>是（HF权重、本地运行、Studio语音设计）</td>
-            <td>是（CC-BY-NC 4.0，非商业）</td>
-            <td>穿戴设备、离线语音助手、汽车/玩具TTS、浏览器端</td>
-            <td class="score">9/10（极小高效、零云端、性能优；非商业许可、仅英语）</td>
-          </tr>
-          <tr>
-            <td><a href="https://dev.meta.ai/resources/blog/introducing-muse-realtime-voice" target="_blank">Muse Realtime Voice</a><br><small>Meta</small></td>
+            <td><a href="https://developers.deepgram.com/changelog" target="_blank">Deepgram Flux STT v1.5</a><br><small>Deepgram</small></td>
             <td>2026-12-17</td>
-            <td>语音到语音模型，低延迟对话，可同步委托后台代理/模型处理复杂任务，200+音色，11语言验证，$0.02/分钟。</td>
-            <td>是（Meta Model API、LiveKit/Pipecat集成，已用于Muse App）</td>
-            <td>否（仅托管API）</td>
-            <td>语音代理、客服机器人、实时对话系统</td>
-            <td class="score">8/10（低成本代理集成、自然对话；非全双工、语言有限）</td>
+            <td>对话感知STT，多语版本扩展至55语言，引入跨轮次上下文，短回复与关键词更准，内置轮次检测。</td>
+            <td>是（云API立即可用，支持流式，自托管即将支持）</td>
+            <td>否（仅API）</td>
+            <td>多语言语音代理、客服转写、实时会议</td>
+            <td class="score">9/10（低延迟、对话优化、语言覆盖广；云端成本）</td>
           </tr>
           <tr>
-            <td><a href="https://ai.google.dev/gemini-api/docs/speech-generation" target="_blank">Gemini 3.8 Flash TTS</a><br><small>Google</small></td>
-            <td>~2026-09（近期功能强调）</td>
-            <td>130+语言表现力TTS，支持语音设计、克隆（需同意）、逐句风格控制、多说话者，Studio级质量。</td>
-            <td>是（Gemini API / AI Studio / Enterprise）</td>
+            <td><a href="https://inworld.ai/blog/introducing-realtime-stt-1-5" target="_blank">Inworld Realtime STT-1.5</a><br><small>Inworld</small></td>
+            <td>2026-12-17</td>
+            <td>专为语音代理设计的STT，内置轮次检测，对话英语WER降低34%，价格低至$0.10/小时。</td>
+            <td>是（API立即可用，流式/文件都支持）</td>
             <td>否</td>
-            <td>有声书、角色配音、多语言语音应用、产品集成</td>
-            <td class="score">9/10（高质量、多语言、控制细；云端、克隆有限制）</td>
+            <td>语音代理、客服机器人、实时交互</td>
+            <td class="score">8.5/10（低成本、轮次集成好；主要英语优化）</td>
           </tr>
           <tr>
-            <td><a href="https://www.voiceaispace.com/news/launches/speech-to-speech" target="_blank">Seed TTS 3.0</a><br><small>ByteDance Seed</small></td>
-            <td>~2026-12-01（AA排名更新）</td>
-            <td>高表现力多语TTS，100+语言，80+控制标签（情绪/副语言），1000+音色，跨语克隆。AA Controlled Voice Arena英语#3，多语言多项#1。</td>
-            <td>是（Volcano Engine / BytePlus API，部分区域）</td>
-            <td>否</td>
-            <td>内容创作、配音、本地化视频、语音应用</td>
-            <td class="score">8.5/10（高质量多语、控制丰富；API可用性受地区限制）</td>
+            <td><a href="https://fish.audio/blog/fish-audio-realtime1-mini/" target="_blank">Fish Audio Realtime1-Mini</a><br><small>Fish Audio</small></td>
+            <td>2026-12-14</td>
+            <td>开源权重全双工语音代理核心（35B-A3B思维模型 + 轮次检测），直接处理原始音频推理，S2S指数84.9，可配对流式TTS。</td>
+            <td>是（HF权重、GitHub代码、托管API、OpenAI Realtime兼容）</td>
+            <td>是（Fish Audio Community License）</td>
+            <td>自托管语音代理、客服系统、实时对话</td>
+            <td class="score">8/10（高性能开源核心、低延迟；许可证限制、需配TTS）</td>
+          </tr>
+          <tr>
+            <td><a href="https://huggingface.co/naklecha/caramel-2" target="_blank">Caramel-2</a><br><small>Cloudy</small></td>
+            <td>2026-12-15</td>
+            <td>开源1.1B参数英语TTS，两个音色，支持笑声等自然表现，离线运行于Apple Silicon（MLX），首音~190ms。</td>
+            <td>是（HF权重、GitHub、本地运行）</td>
+            <td>是（Apache 2.0）</td>
+            <td>Mac离线语音、本地代理、内容创作</td>
+            <td class="score">8/10（开源高质量、本地运行；仅Apple Silicon与英语）</td>
           </tr>
         </tbody>
       </table>
@@ -121,7 +121,7 @@
     <div class="card">
       <h2 style="margin-top:0;font-size:18px;">📊 当前趋势</h2>
       <div class="trend">
-        2026-12-21 监测：极小端侧/离线TTS持续突破（sanoTTS打包进QR码、Phonon 11.5MB级），与商业语音代理API（Meta Muse Realtime Voice低成本委托式、Google Gemini TTS多语克隆）并行发展。Artificial Analysis排名显示Seed TTS 3.0、Qwen、MOSS等在受控语音质量上竞争激烈。整体：边缘小模型成熟化加速、语音代理成本下降、多语言与控制细粒度提升、开源与云端两条线并存。
+        2026-12-22 监测：今日无重大全新发布，但极小开源端侧TTS（如Chotu-TTS亚MB级）与低成本/多语STT（Deepgram Flux v1.5、Inworld）继续推进。全双工语音代理开源权重（Fish Realtime1-Mini）与本地高质量模型（Caramel-2）并行。整体趋势：低延迟流式与轮次感知成熟、开源小模型极端缩小、多语言一致性提升、云端API与本地开源双轨发展。
       </div>
     </div>
 
