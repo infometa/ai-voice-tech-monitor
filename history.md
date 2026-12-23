@@ -1003,3 +1003,13 @@
 - Google Antigravity 手机端（iOS/Android上线，手机远程创建/监控/控制AI Agent，PH 12/22第8） | https://www.producthunt.com/leaderboard/daily/2026/12/22 | https://www.androidauthority.com/google-antigravity-mobile-app-3748845/ ; https://www.producthunt.com/leaderboard/daily/2026/12/22 | 2026-12-21（PH 2026-12-22）
 - Anthropic Claude Opus 5.6 & Sonnet 5.6（加量不加价，长程低干预Agent/编码/3D构建旗舰，PH 12/22第2） | https://www.anthropic.com/claude/opus | https://www.technology.org/2026/12/22/claude-opus-5-6-sonnet-5-6-release-same-price-cb-2-safeguards/ ; https://www.producthunt.com/leaderboard/daily/2026/12/22 | 2026-12-21（PH 2026-12-22）
 - 智能家居补充：smarthomeassistant.co.uk 近两日无AI硬件新品（首页仍以2026年12月Home Assistant英国设备选购指南为主） | https://smarthomeassistant.co.uk/ | 2026-12-22 复查
+
+## 2026-12-23
+- GravityB 3D Studio × Eric Paré 六机位 3D 高斯泼溅圣诞拍照亭（6 相机同步拍摄 + 3DGS 可运镜短视频 + 节日特效预设） | https://petapixel.com/2026/12/20/we-built-a-six-camera-3d-christmas-photo-booth-for-dogs/ | https://petapixel.com/2026/12/20/we-built-a-six-camera-3d-christmas-photo-booth-for-dogs/ | 2026-12-20
+- 天津「第一百零一个自己」影视级 AI 数字文创平台（热砂集团，游客无需专业设备生成个人影像并嵌入天津城市场景做成可分享短剧） | 官网未单独核实 | https://www.sohu.com/a/1117447732_120769211 | 2026-12-19（报道 2026-12-20）
+- 浙江舟山黄龙岛 × 阿里公益/千问办公「Token 自由岛」（全国首个 Token Free 海岛，凭住宿订单核验领一年 AI 会员，旅居创业者可申领约 10 亿 Token） | 官网未单独核实 | https://www.ithome.com/1/045/545.htm | 2026-12-22
+- Speechless（Mac 摄像头无声唇语听写开源工具，不开麦克风、本地端侧识别唇动输入，PH 12/23 第 7，好书记相关） | https://speechless.ajt.dev/ | https://www.producthunt.com/leaderboard/daily/2026/12/23 ; https://github.com/andytyler/speechless | 2026-12-23
+- LLM-jp-Moshi-v1.1（日本 NII 开源日语全双工语音对话模型，4000 小时语料，支持自然附和与打断，免费下载，好书记相关） | https://llm-jp.github.io/llm-jp-moshi/v1.1/ | https://gigazine.net/gsc_news/en/20261223-llm-jp-moshi-v1-1/ ; https://llmc.nii.ac.jp/topics/20261222/ | 2026-12-22（报道 2026-12-23）
+- Claude 3D Builds（Anthropic 3D 打印建模 Beta，文本/照片/草图生成可编辑 3D 模型并支持受力仿真与 STL/3MF/STEP 导出，PH 12/23 第 8） | https://claude.com/resources/articles/claude-3d-builds | https://claude.com/changelog/design-3d-parts-in-claude ; https://www.producthunt.com/leaderboard/daily/2026/12/23 | 2026-12-21（PH 2026-12-23）
+- 月之暗面 Kimi K3.2 Flash（百万上下文高速多模态模型，适配昇腾 950DT/平头哥真武 890 等国产芯片，拟数周内开源权重） | https://www.kimi.com/ | https://www.ithome.com/1/045/486.htm | 2026-12-22
+- 智能家居补充：smarthomeassistant.co.uk 近两日无 AI 硬件新品（最新仍为 2026 年 12 月英国 Home Assistant/Zigbee 设备选购指南） | https://smarthomeassistant.co.uk/ | 2026-12-23 复查
