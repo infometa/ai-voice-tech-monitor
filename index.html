@@ -50,7 +50,7 @@
     <header>
       <h1>🎤 AI 语音技术监控仪表盘</h1>
       <div class="subtitle">每天自动更新的 TTS、ASR、语音克隆、语音模型与相关硬件动态</div>
-      <div class="meta">最后更新：2026-12-22 · 今日无重大全新发布，以下为近期值得关注的更新</div>
+      <div class="meta">最后更新：2026-12-23 · 今日无重大全新发布，以下为近期值得关注的更新</div>
     </header>
 
     <div class="card">
@@ -70,49 +70,31 @@
         </thead>
         <tbody>
           <tr>
-            <td><a href="https://huggingface.co/KingNish/Chotu-TTS-v0.3" target="_blank">Chotu-TTS (v0.3/v0.5系列)</a><br><small>KingNish</small></td>
-            <td>2026-12-22（X热议，模型近期更新）</td>
-            <td>极小英语TTS（~792K参数，INT8 <1MB至1.6MB），8+音色，支持流式与后期版本零样本克隆，首音迟延低至5-11ms，CPU/WASM高实时倍率。</td>
-            <td>是（HF权重、ONNX、浏览器演示Space、本地运行）</td>
+            <td><a href="https://cohere.com/blog/transcribe-2" target="_blank">Cohere Transcribe 2 / Transcribe 2 Nano</a><br><small>Cohere</small></td>
+            <td>2026-12-07</td>
+            <td>开源权重ASR模型（2B与450M Nano），支持14种语言、词级时间戳、自动语言检测、verbatim/clean模式，英文WER领先开源模型（约4.39%）。</td>
+            <td>是（HF权重、Transformers/vLLM支持、HF Space演示、Cohere API与Model Vault）</td>
             <td>是（Apache 2.0）</td>
-            <td>浏览器端/边缘设备TTS、离线语音、轻量应用</td>
-            <td class="score">8.5/10（极小易部署、零云端；仅英语、质量中等）</td>
+            <td>私有/本地转写、会议记录、多语言内容字幕、边缘设备</td>
+            <td class="score">9/10（准确率高、开源可商用、Nano适合本地；语言覆盖中等）</td>
           </tr>
           <tr>
-            <td><a href="https://developers.deepgram.com/changelog" target="_blank">Deepgram Flux STT v1.5</a><br><small>Deepgram</small></td>
-            <td>2026-12-17</td>
-            <td>对话感知STT，多语版本扩展至55语言，引入跨轮次上下文，短回复与关键词更准，内置轮次检测。</td>
-            <td>是（云API立即可用，支持流式，自托管即将支持）</td>
+            <td><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/" target="_blank">Google Gemini Transcribe 1 & Transcribe Live 1</a><br><small>Google</small></td>
+            <td>2026-12-10</td>
+            <td>高精度STT：Live版专为实时语音代理与电话（88语言，抗噪强），Transcribe版支持最长8小时录音（93语言，词级时间戳、最多8说话人）。</td>
+            <td>是（Gemini API、AI Studio、企业版立即可用，已用于YouTube字幕等）</td>
             <td>否（仅API）</td>
-            <td>多语言语音代理、客服转写、实时会议</td>
-            <td class="score">9/10（低延迟、对话优化、语言覆盖广；云端成本）</td>
+            <td>长会议/播客转写、实时语音代理、电话客服、多语言字幕</td>
+            <td class="score">9/10（精度与长音频能力突出、低成本；非开源）</td>
           </tr>
           <tr>
-            <td><a href="https://inworld.ai/blog/introducing-realtime-stt-1-5" target="_blank">Inworld Realtime STT-1.5</a><br><small>Inworld</small></td>
-            <td>2026-12-17</td>
-            <td>专为语音代理设计的STT，内置轮次检测，对话英语WER降低34%，价格低至$0.10/小时。</td>
-            <td>是（API立即可用，流式/文件都支持）</td>
+            <td><a href="https://www.assemblyai.com/blog/introducing-assemblyai-tts-1-1" target="_blank">AssemblyAI TTS-1.1</a><br><small>AssemblyAI</small></td>
+            <td>2026-12-09</td>
+            <td>自然对话TTS，支持25种语言（从原6种大幅扩展），每段音频内置不可听水印，低延迟（约60-90ms首音），适合语音代理。</td>
+            <td>是（API立即可用，支持流式/HTTP、OpenAI兼容端点、LiveKit/Pipecat集成，含大量音色与克隆）</td>
             <td>否</td>
-            <td>语音代理、客服机器人、实时交互</td>
-            <td class="score">8.5/10（低成本、轮次集成好；主要英语优化）</td>
-          </tr>
-          <tr>
-            <td><a href="https://fish.audio/blog/fish-audio-realtime1-mini/" target="_blank">Fish Audio Realtime1-Mini</a><br><small>Fish Audio</small></td>
-            <td>2026-12-14</td>
-            <td>开源权重全双工语音代理核心（35B-A3B思维模型 + 轮次检测），直接处理原始音频推理，S2S指数84.9，可配对流式TTS。</td>
-            <td>是（HF权重、GitHub代码、托管API、OpenAI Realtime兼容）</td>
-            <td>是（Fish Audio Community License）</td>
-            <td>自托管语音代理、客服系统、实时对话</td>
-            <td class="score">8/10（高性能开源核心、低延迟；许可证限制、需配TTS）</td>
-          </tr>
-          <tr>
-            <td><a href="https://huggingface.co/naklecha/caramel-2" target="_blank">Caramel-2</a><br><small>Cloudy</small></td>
-            <td>2026-12-15</td>
-            <td>开源1.1B参数英语TTS，两个音色，支持笑声等自然表现，离线运行于Apple Silicon（MLX），首音~190ms。</td>
-            <td>是（HF权重、GitHub、本地运行）</td>
-            <td>是（Apache 2.0）</td>
-            <td>Mac离线语音、本地代理、内容创作</td>
-            <td class="score">8/10（开源高质量、本地运行；仅Apple Silicon与英语）</td>
+            <td>实时语音代理、客服机器人、多语言内容生成</td>
+            <td class="score">8.5/10（自然度与合规水印好、价格友好；非开源）</td>
           </tr>
         </tbody>
       </table>
@@ -121,7 +103,7 @@
     <div class="card">
       <h2 style="margin-top:0;font-size:18px;">📊 当前趋势</h2>
       <div class="trend">
-        2026-12-22 监测：今日无重大全新发布，但极小开源端侧TTS（如Chotu-TTS亚MB级）与低成本/多语STT（Deepgram Flux v1.5、Inworld）继续推进。全双工语音代理开源权重（Fish Realtime1-Mini）与本地高质量模型（Caramel-2）并行。整体趋势：低延迟流式与轮次感知成熟、开源小模型极端缩小、多语言一致性提升、云端API与本地开源双轨发展。
+        2026-12-23 监测：今日无重大全新发布，但近期开源权重ASR（Cohere Transcribe 2，高准确率与Nano边缘）、高精度长音频/实时STT（Gemini Transcribe）与多语言合规TTS（AssemblyAI TTS-1.1，水印）持续推进。整体趋势：低延迟流式与轮次感知成熟、开源小模型推动本地部署、多语言一致性提升、合规特性（水印）内建、云端API与开源权重双轨发展。
       </div>
     </div>
 
