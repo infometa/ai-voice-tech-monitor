@@ -1013,3 +1013,16 @@
 - Claude 3D Builds（Anthropic 3D 打印建模 Beta，文本/照片/草图生成可编辑 3D 模型并支持受力仿真与 STL/3MF/STEP 导出，PH 12/23 第 8） | https://claude.com/resources/articles/claude-3d-builds | https://claude.com/changelog/design-3d-parts-in-claude ; https://www.producthunt.com/leaderboard/daily/2026/12/23 | 2026-12-21（PH 2026-12-23）
 - 月之暗面 Kimi K3.2 Flash（百万上下文高速多模态模型，适配昇腾 950DT/平头哥真武 890 等国产芯片，拟数周内开源权重） | https://www.kimi.com/ | https://www.ithome.com/1/045/486.htm | 2026-12-22
 - 智能家居补充：smarthomeassistant.co.uk 近两日无 AI 硬件新品（最新仍为 2026 年 12 月英国 Home Assistant/Zigbee 设备选购指南） | https://smarthomeassistant.co.uk/ | 2026-12-23 复查
+
+## 2026-12-24
+- 携程 × 深圳锦绣中华「科技嘉年华」赛博庙会（几十台机器人舞鱼灯/打功夫/化身李白对诗与DJ+千架无人机+AI互动装置，展期至2027-02-20） | 官网未单独核实 | https://finance.sina.com.cn/tech/roll/2026-12-24/doc-inkffsms1249724.shtml | 2026-12-23（报道 2026-12-24）
+- 桂林临届数字 AI 导览数字人「小漓」与 50 款 AR 文创矩阵（象鼻山实景语音问答导览+VR/3D网页虚拟展厅+11大类50款AR文创） | 官网未单独核实 | https://www.chinatimes.com/newspapers/20261224000898-260305 | 2026-12-24
+- 东莞茶山「AI 玩具产业园」正式开园（14万㎡园区+AI玩具赋能/标准/测评中心+开源鸿蒙联合实验室+文旅消费专线） | 官网未单独核实 | https://m.21jingji.com/article/20261223/herald/6f45a4f1a59a550498f1f53504c76176.html | 2026-12-23
+- 自变量机器人「椰仔」通用商用服务机器人（轮式双臂，共享WALL-B世界统一模型+XR-Harness，切入酒店/康养/文旅商用场景） | 官网未单独核实 | https://www.mrjjxw.com/articles/2026-12-22/4684813.html | 2026-12-22（报道 2026-12-23）
+- 佰维（Biwin）首款 AI SSD M350A（CES 2027预告，DRAM层LLM推理数据卸载至NAND层，PCIe 4.0×4 7400/6600MB/s，1TB/2TB） | https://www.biwintech.com/ | https://www.ithome.com/1/046/088.htm | 2026-12-23
+- 三星 SmartThings × ChatGPT 官方插件（基于 MCP 协议自然语言控制设备/切换场景/触发自动化，门锁仅查状态） | https://www.smartthings.com/ | https://www.ithome.com/1/047/071.htm | 2026-12-24
+- Nvidia NOCA v0.0.2（开源桌面/浏览器/终端AI智能体，新增Nemotron/Qwen/DeepSeek自动兼容，8虚拟机并行Demo，GitHub日榜第1超9k星） | https://github.com/nvidia | https://marketspeaker.com/nvidia-noca-open-computer-agent-skydive-github/ | 2026-12-23（更新 2026-12-24）
+- 眸深智能 MotionBrain 1.0（原生统一架构具身模型CoE-STA，端侧时延4.0-6.5ms，云端Token降99.1%，支持纯端侧断网运行） | 官网未单独核实 | https://www.ncsti.gov.cn/kjdt/kjrd/202612/t20261224_270629.html | 2026-12-23（报道 2026-12-24）
+- Google Research Harness2（开源开放世界递归智能体调用框架，登上GitHub Trending） | https://github.com/google-research/harness2 | https://aitoolly.com/ai-news/article/2026-12-24-google-research-releases-harness2-an-open-world-recursive-agent-utilization-framework-on-github | 2026-12-23（报道 2026-12-24）
+- Osaurus for iPhone and iPad（本地Mac/PC开源AI智能体的移动端遥控伴侣，远程语音呼叫/拍照提问/触发工作流/生图，PH 12/23第10，好书记相关） | https://osaurus.ai/ios | https://hunted.space/product/osaurus ; https://www.producthunt.com/leaderboard/daily/2026/12/23 | 2026-12-23
+- 智能家居补充：smarthomeassistant.co.uk 近两日无AI硬件新品（首页仍以2026年12月英国Home Assistant/Nuki/Eve/UniFi Protect等设备选购指南为主） | https://smarthomeassistant.co.uk/ | https://smarthomeassistant.co.uk/ | 2026-12-24 复查
