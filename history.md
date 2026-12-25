@@ -1026,3 +1026,16 @@
 - Google Research Harness2（开源开放世界递归智能体调用框架，登上GitHub Trending） | https://github.com/google-research/harness2 | https://aitoolly.com/ai-news/article/2026-12-24-google-research-releases-harness2-an-open-world-recursive-agent-utilization-framework-on-github | 2026-12-23（报道 2026-12-24）
 - Osaurus for iPhone and iPad（本地Mac/PC开源AI智能体的移动端遥控伴侣，远程语音呼叫/拍照提问/触发工作流/生图，PH 12/23第10，好书记相关） | https://osaurus.ai/ios | https://hunted.space/product/osaurus ; https://www.producthunt.com/leaderboard/daily/2026/12/23 | 2026-12-23
 - 智能家居补充：smarthomeassistant.co.uk 近两日无AI硬件新品（首页仍以2026年12月英国Home Assistant/Nuki/Eve/UniFi Protect等设备选购指南为主） | https://smarthomeassistant.co.uk/ | https://smarthomeassistant.co.uk/ | 2026-12-24 复查
+
+## 2026-12-25
+- 智行甲景区外骨骼机器人（覆盖张家界/武功山等全国25个景区，行业测算88天回本，上海12月纳入以旧换新补贴） | 官网未单独核实 | https://news.pedaily.cn/20261222/146140.shtml | 2026-12-22
+- 深圳南山欢乐海岸「AICT首届AI创意文化科技展暨AI共创周」（5000㎡商圈无闸机免门票开放式AI展，超120家企业，机器人互动+即试即买） | 官网未单独核实 | https://feng.ifeng.com/c/8z5o9ltaBiX | 2026-12-23（展期 2026-12-26 至 12-28）
+- 影驰（GALAX）AI 智能体主机系列（XTR Station 395/PLUS 搭载锐龙 AI Max+ 395 最高128GB+双10GbE；ENT A1 0.7L迷你主机） | https://www.galax.com/ | https://www.ithome.com/1/046/807.htm | 2026-12-24
+- 范式智能 Phai-E1（4B 开源端侧机器人规划模型，接入 PhanthyMotus 跨本体框架，无网本地部署） | https://huggingface.co/ | https://pandaily.com/phancy-phai-e1-4b-on-device-robot-planner-open-source ; https://www.qbitai.com/2026/12/519396.html | 2026-12-25
+- Neutrino-2（26.4B 推理模型压缩至 4.8GB，自研 Metal 4/CUDA 内核 + Fermion-KV，6.3GB 内存跑 131K 上下文，PH 12/25 第 4） | https://fermionresearch.com | https://www.producthunt.com/products/neutrino-2 ; https://www.producthunt.com/leaderboard/daily/2026/12/25 | 2026-12-25
+- Loyal Puli 1.5（30B 三值权重本地助手模型压至 6.9GB，基于 Muse Glimmer 1.5 30B，保留 131K 上下文与工具调用） | https://loyal.ai/puli1.5 | https://loyal.ai/puli1.5 ; https://i10x.ai/news/loyal-puli-1-5-30b-ternary-local-ai-model-6-9-gb-benchmarks | 2026-12-24（报道 2026-12-25）
+- 蚂蚁集团 inclusionAI Agent-Venus（开源 125BA6B 与 35BA3B 多模态 MoE 智能体模型，专攻工具/浏览器/桌面操控） | https://huggingface.co/ | https://pandaily.com/ant-group-inclusionai-agent-venus-multimodal-moe-agent-models-open-source | 2026-12-23
+- Hey Mint（开源 Mac 刘海语音助手，无 Bot 本地会议纪要 + 语音操控 + 审批 Claude Code，PH 12/25 第 10，好书记相关） | https://www.producthunt.com/products/hey-mint | https://www.producthunt.com/products/hey-mint ; https://www.producthunt.com/leaderboard/daily/2026/12/25 | 2026-12-25
+- ChatGPT Dot for Meetings（OpenAI Mac 端无 Bot 入会会议转写与行动项执行助手，PH 12/24 第 6，好书记相关） | https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/ | https://www.digitalapplied.com/blog/chatgpt-dot-meeting-notes-plans-setup-permission ; https://www.producthunt.com/leaderboard/daily/2026/12/24 | 2026-12-22（PH 2026-12-24）
+- Creature Lab（开源机器人物理仿真调试与摔倒回归测试工具，适配足式机器人与机械臂，PH 12/25 第 13） | https://github.com/oney-erge/creature-lab | https://www.producthunt.com/products/creature-lab ; https://www.producthunt.com/leaderboard/daily/2026/12/25 | 2026-12-25
+- 智能家居补充：smarthomeassistant.co.uk 近两日无 AI 硬件新品（首页仍以 2026 年 12 月英国 Home Assistant/Netatmo/Nuki/Eve/UniFi Protect 等选购指南为主） | https://smarthomeassistant.co.uk/ | https://smarthomeassistant.co.uk/ | 2026-12-25 复查
