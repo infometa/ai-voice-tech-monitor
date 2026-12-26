@@ -50,7 +50,7 @@
     <header>
       <h1>🎤 AI 语音技术监控仪表盘</h1>
       <div class="subtitle">每天自动更新的 TTS、ASR、语音克隆、语音模型与相关硬件动态</div>
-      <div class="meta">最后更新：2026-12-25 · 今日无重大全新发布，以下为近期值得关注的更新</div>
+      <div class="meta">最后更新：2026-12-26 · 今日无重大全新发布，以下为近期值得关注的更新</div>
     </header>
 
     <div class="card">
@@ -72,29 +72,47 @@
           <tr>
             <td><a href="https://huggingface.co/Zyphra/ZONOS3-Small" target="_blank">ZONOS3-Small</a><br><small>Zyphra</small></td>
             <td>2026-12-22</td>
-            <td>61B 总参数 / 3.9B 激活的 MoE 音频语言模型，单一权重统一处理 TTS、语音克隆、ASR（含说话人分离）、语音翻译（至195语言）与音频问答。支持自然语言控制与流式。</td>
+            <td>61B 总参数 / 3.9B 激活的 MoE 音频语言模型，单一权重统一处理 TTS、语音克隆/设计、ASR（含说话人分离）、语音翻译（至195语言）与音频问答。支持自然语言控制与流式。</td>
             <td>是（HF 权重、GitHub 推理引擎/Studio UI、Zyphra Inference Cloud API、SGLang 支持）</td>
             <td>是（Apache 2.0）</td>
             <td>服务端语音代理、多任务音频处理、多语言转写/翻译、可控语音生成</td>
             <td class="score">8.5/10（统一模型强大、开源可商用、多任务；需要 H100 级显卡，边缘部署困难）</td>
           </tr>
           <tr>
-            <td><a href="https://huggingface.co/TelegramMessenger/TinyASR" target="_blank">TinyASR</a><br><small>Telegram Messenger</small></td>
-            <td>2026-12-17（更新至 12-23）</td>
-            <td>超轻量端侧 ASR，每语言模型约 30-38 MiB（INT4），支持 75 语言，可在手机、桌面与浏览器（WASM）完全离线运行，带标点、时间戳与段落分割。</td>
-            <td>是（HF 权重、GitHub 库、Web Demo、Telegram 应用集成）</td>
-            <td>是（GPL-3.0）</td>
-            <td>离线听写、手机/浏览器语音输入、隐私优先转写、嵌入式设备</td>
-            <td class="score">9/10（体积极小、速度快、完全离线、多语言；GPL 限制商用闭源集成）</td>
+            <td><a href="https://huggingface.co/SakanaAI/longtail-tts" target="_blank">LongTail-TTS</a><br><small>Sakana AI</small></td>
+            <td>2026-12-23/24</td>
+            <td>基于 Qwen3-TTS 1.7B 的约 2B 日语 TTS，专注从纯文本正确读出难读汉字（如「吾輩」「〆切」），无需振假名。在 SpeechFreq-Yomi 上达 92.3%，超越 Gemini 等。</td>
+            <td>是（HF 权重、GitHub 推理代码与评估脚本、本地推理）</td>
+            <td>部分（权重非商用许可证，代码 MIT）</td>
+            <td>日语有声书/新闻播报、难读词正确朗读、研究与评估</td>
+            <td class="score">7.5/10（日语难读表现优秀、本地可跑；非商用限制、仅单声音、无克隆）</td>
           </tr>
           <tr>
-            <td><a href="https://github.com/meituan-longcat/LongCat-AudioDiT2" target="_blank">LongCat-AudioDiT2</a><br><small>美团 LongCat</small></td>
-            <td>2026-12-09/10</td>
-            <td>基于波形潜空间的扩散 TTS，提供 NAR-3.5B 与 AR-2.5B，统一后训练（少步蒸馏 + RL），2 步推理高速，零样本克隆性能优异，支持中英文。</td>
-            <td>是（GitHub + HF 权重、推理脚本、统一 API）</td>
-            <td>是（MIT）</td>
-            <td>高质量语音克隆、有声书/配音、本地高保真合成、研究与定制</td>
-            <td class="score">8.5/10（克隆与速度优秀、MIT 可商用、开源完整；主要中英文，需 GPU）</td>
+            <td><a href="https://the-decoder.com/alibabas-new-qwen-models-can-clone-voices-from-three-seconds-of-audio/" target="_blank">Qwen3-TTS VD/VC-Flash</a><br><small>Alibaba Qwen</small></td>
+            <td>2026-12-23</td>
+            <td>VoiceDesign：通过自然语言描述创建自定义音色；VoiceClone：仅需3秒音频即可克隆并支持10语言。声称性能优于部分商用模型。</td>
+            <td>是（阿里云 API、Hugging Face Demo、Qwen Chat）</td>
+            <td>否（商用 API；相关开源权重后续发布）</td>
+            <td>语音代理、多语言本地化、角色播报、实时交互</td>
+            <td class="score">8.5/10（低延迟克隆与控制强、API 就绪；主要依赖云端，成本需注意）</td>
+          </tr>
+          <tr>
+            <td><a href="https://huggingface.co/llm-jp/llm-jp-moshi-v1.1-base" target="_blank">LLM-jp-Moshi-v1.1</a><br><small>NII LLM-jp</small></td>
+            <td>2026-12-22</td>
+            <td>日语全双工（听说同时）语音对话模型，支持相榭与打断，话题追随提升。基于 Moshi，使用合成对话数据训练。</td>
+            <td>是（HF 权重、GitHub、推理支持）</td>
+            <td>是（Apache 2.0）</td>
+            <td>日语实时语音助手、客服、互动对话系统</td>
+            <td class="score">7.5/10（开源可商用、真实全双工；需 24GB+ GPU，质量仍在改进中）</td>
+          </tr>
+          <tr>
+            <td><a href="https://platform.moss.cn" target="_blank">MOSS-TTS-2.0-Pro-Preview</a><br><small>MOSS / 模思智能</small></td>
+            <td>2026-12（Preview）</td>
+            <td>高质量 TTS，在 Artificial Analysis 英文受控音色榜上位于帕累托前沿，性价比优异（约 $2.99/百万字符），支持克隆与多语言。</td>
+            <td>是（MOSS API、已上榜）</td>
+            <td>否（商用 API）</td>
+            <td>客服语音、内容叙事、多语言本地化</td>
+            <td class="score">8/10（榜单表现优秀、价格低；预览版，依赖 API）</td>
           </tr>
         </tbody>
       </table>
@@ -103,7 +121,7 @@
     <div class="card">
       <h2 style="margin-top:0;font-size:18px;">📊 当前趋势</h2>
       <div class="trend">
-        2026-12-25 监测：今日无重大全新发布，但近期出现统一多任务音频大模型（ZONOS3-Small，单一权重处理说、听、理解）、极端轻量端侧 ASR（TinyASR，30MB级别离线多语言）与高质量开源克隆 TTS（LongCat-AudioDiT2，少步高速 + MIT）。整体趋势：统一模型减少级联复杂度、超小模型推动边缘/离线部署、开源高保真克隆与低延迟流式并行发展、多语言一致性持续提升。
+        2026-12-26 监测：今日无重大全新发布，但近期高质量开源与商用并行。统一多任务音频大模型（ZONOS3-Small）、日语难读优化开源 TTS（LongTail-TTS）、低样本克隆与语音设计（Qwen3-TTS）、开源全双工日语对话（LLM-jp-Moshi）以及高性价比商用 TTS（MOSS）同时活跃。整体趋势：低延迟流式、开源小/中模型与统一大模型并存、多语言与难读词一致性持续提升、全双工实时交互成为新亮点。
       </div>
     </div>
 
