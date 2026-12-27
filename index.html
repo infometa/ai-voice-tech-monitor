@@ -50,7 +50,7 @@
     <header>
       <h1>🎤 AI 语音技术监控仪表盘</h1>
       <div class="subtitle">每天自动更新的 TTS、ASR、语音克隆、语音模型与相关硬件动态</div>
-      <div class="meta">最后更新：2026-12-26 · 今日无重大全新发布，以下为近期值得关注的更新</div>
+      <div class="meta">最后更新：2026-12-27 · 今日无重大全新发布，以下为近期值得关注的更新</div>
     </header>
 
     <div class="card">
@@ -70,49 +70,40 @@
         </thead>
         <tbody>
           <tr>
+            <td><a href="https://huggingface.co/neuphonic/neutts-mini-1" target="_blank">NeuTTS Mini 1</a><br><small>Neuphonic</small></td>
+            <td>2026-12-22</td>
+            <td>约37M参数的超小端侧TTS，支持9种语言（英/法/德/西/葡/意/韩/中/日），24kHz流式输出。可选本地语音克隆（额外编码器），在真实手机上首包延迟极低（iPhone中位19ms、Android 48ms）。</td>
+            <td>是（HF权重、GitHub代码+Python/Swift/Android/C实现、可直接pip安装运行，无GPU需求）</td>
+            <td>是（Neuphonic Open License；语音编码器Apache 2.0）</td>
+            <td>手机/可穿戴设备离线语音播报、隐私敏感App、实时字幕/朗读、边缘语音代理</td>
+            <td class="score">9/10（极小体积、超低延迟、真机验证、多语言+本地克隆；许可证需确认商业细节）</td>
+          </tr>
+          <tr>
             <td><a href="https://huggingface.co/Zyphra/ZONOS3-Small" target="_blank">ZONOS3-Small</a><br><small>Zyphra</small></td>
             <td>2026-12-22</td>
-            <td>61B 总参数 / 3.9B 激活的 MoE 音频语言模型，单一权重统一处理 TTS、语音克隆/设计、ASR（含说话人分离）、语音翻译（至195语言）与音频问答。支持自然语言控制与流式。</td>
-            <td>是（HF 权重、GitHub 推理引擎/Studio UI、Zyphra Inference Cloud API、SGLang 支持）</td>
+            <td>61B总参数 / 3.9B激活的MoE音频语言模型，单一权重统一支持TTS、零样本语音克隆/设计、ASR（含说话人信息）、语音翻译（至195语言）、音频问答与理解。自然语言控制强。</td>
+            <td>是（HF权重、GitHub推理引擎/Studio UI/SGLang支持、Zyphra Inference Cloud API）</td>
             <td>是（Apache 2.0）</td>
-            <td>服务端语音代理、多任务音频处理、多语言转写/翻译、可控语音生成</td>
-            <td class="score">8.5/10（统一模型强大、开源可商用、多任务；需要 H100 级显卡，边缘部署困难）</td>
+            <td>服务端多任务语音代理、多语言转写+合成一体化、可控角色语音、音频理解应用</td>
+            <td class="score">8.5/10（统一强大、完全开源可商用；需H100级显卡，不适合边缘）</td>
           </tr>
           <tr>
             <td><a href="https://huggingface.co/SakanaAI/longtail-tts" target="_blank">LongTail-TTS</a><br><small>Sakana AI</small></td>
             <td>2026-12-23/24</td>
-            <td>基于 Qwen3-TTS 1.7B 的约 2B 日语 TTS，专注从纯文本正确读出难读汉字（如「吾輩」「〆切」），无需振假名。在 SpeechFreq-Yomi 上达 92.3%，超越 Gemini 等。</td>
-            <td>是（HF 权重、GitHub 推理代码与评估脚本、本地推理）</td>
-            <td>部分（权重非商用许可证，代码 MIT）</td>
-            <td>日语有声书/新闻播报、难读词正确朗读、研究与评估</td>
-            <td class="score">7.5/10（日语难读表现优秀、本地可跑；非商用限制、仅单声音、无克隆）</td>
+            <td>基于Qwen3-TTS 1.7B的约2B日语TTS，专注从纯文本正确朗读难读/稀有汉字（如「吾輩」「〆切」「山茶花」），无需振假名。在SpeechFreq-Yomi基准上约92.3%，超越Gemini 3.8 Flash TTS等。</td>
+            <td>是（HF权重、GitHub推理与评估代码、本地NVIDIA GPU可跑）</td>
+            <td>部分（权重非商用许可证，代码MIT）</td>
+            <td>日语有声书/新闻/教育朗读、难读词正确发音、研究评估</td>
+            <td class="score">7.5/10（日语难读表现突出、本地可用；非商用限制、仅固定单声音、无克隆）</td>
           </tr>
           <tr>
-            <td><a href="https://the-decoder.com/alibabas-new-qwen-models-can-clone-voices-from-three-seconds-of-audio/" target="_blank">Qwen3-TTS VD/VC-Flash</a><br><small>Alibaba Qwen</small></td>
-            <td>2026-12-23</td>
-            <td>VoiceDesign：通过自然语言描述创建自定义音色；VoiceClone：仅需3秒音频即可克隆并支持10语言。声称性能优于部分商用模型。</td>
-            <td>是（阿里云 API、Hugging Face Demo、Qwen Chat）</td>
-            <td>否（商用 API；相关开源权重后续发布）</td>
-            <td>语音代理、多语言本地化、角色播报、实时交互</td>
-            <td class="score">8.5/10（低延迟克隆与控制强、API 就绪；主要依赖云端，成本需注意）</td>
-          </tr>
-          <tr>
-            <td><a href="https://huggingface.co/llm-jp/llm-jp-moshi-v1.1-base" target="_blank">LLM-jp-Moshi-v1.1</a><br><small>NII LLM-jp</small></td>
-            <td>2026-12-22</td>
-            <td>日语全双工（听说同时）语音对话模型，支持相榭与打断，话题追随提升。基于 Moshi，使用合成对话数据训练。</td>
-            <td>是（HF 权重、GitHub、推理支持）</td>
-            <td>是（Apache 2.0）</td>
-            <td>日语实时语音助手、客服、互动对话系统</td>
-            <td class="score">7.5/10（开源可商用、真实全双工；需 24GB+ GPU，质量仍在改进中）</td>
-          </tr>
-          <tr>
-            <td><a href="https://platform.moss.cn" target="_blank">MOSS-TTS-2.0-Pro-Preview</a><br><small>MOSS / 模思智能</small></td>
-            <td>2026-12（Preview）</td>
-            <td>高质量 TTS，在 Artificial Analysis 英文受控音色榜上位于帕累托前沿，性价比优异（约 $2.99/百万字符），支持克隆与多语言。</td>
-            <td>是（MOSS API、已上榜）</td>
-            <td>否（商用 API）</td>
-            <td>客服语音、内容叙事、多语言本地化</td>
-            <td class="score">8/10（榜单表现优秀、价格低；预览版，依赖 API）</td>
+            <td><a href="https://mistral.ai" target="_blank">Voxtral 3.1</a><br><small>Mistral</small></td>
+            <td>2026-12-21（公开预览）</td>
+            <td>语音模型家族更新：含离线/实时ASR（多语言、说话人分离）与TTS（预设声音+即时语音克隆）。TTS在Artificial Analysis榜单表现强，价格约为ElevenLabs的1/6。</td>
+            <td>是（Mistral API公开预览，可直接调用）</td>
+            <td>否（商用API，预览阶段）</td>
+            <td>实时语音代理、多语言客服、低成本高质量合成与转写</td>
+            <td class="score">8/10（性能与价格平衡好、API就绪；预览状态，依赖云端）</td>
           </tr>
         </tbody>
       </table>
@@ -121,7 +112,7 @@
     <div class="card">
       <h2 style="margin-top:0;font-size:18px;">📊 当前趋势</h2>
       <div class="trend">
-        2026-12-26 监测：今日无重大全新发布，但近期高质量开源与商用并行。统一多任务音频大模型（ZONOS3-Small）、日语难读优化开源 TTS（LongTail-TTS）、低样本克隆与语音设计（Qwen3-TTS）、开源全双工日语对话（LLM-jp-Moshi）以及高性价比商用 TTS（MOSS）同时活跃。整体趋势：低延迟流式、开源小/中模型与统一大模型并存、多语言与难读词一致性持续提升、全双工实时交互成为新亮点。
+        2026-12-27 监测：今日无重大全新发布，但近期高质量开源与商用并行。端侧超小模型（NeuTTS Mini 1）与统一多任务大模型（ZONOS3-Small）并行推进；低延迟流式、本地隐私保护、难读词/多语言一致性持续提升；开源权重（Apache/自定义开放许可证）与高性价比商用API同时活跃。全双工与实时交互仍是重点方向，硬件门槛分化明显（手机级 vs H100级）。
       </div>
     </div>
 
