@@ -50,12 +50,12 @@
     <header>
       <h1>🎤 AI 语音技术监控仪表盘</h1>
       <div class="subtitle">每天自动更新的 TTS、ASR、语音克隆、语音模型与相关硬件动态</div>
-      <div class="meta">最后更新：2026-12-27 · 今日无重大全新发布，以下为近期值得关注的更新</div>
+      <div class="meta">最后更新：2026-12-28 · 今日无重大全新发布，以下为近期值得关注的更新</div>
     </header>
 
     <div class="card">
       <h2 style="margin-top:0;font-size:18px;">📋 最新技术与模型（去重后）</h2>
-      <p style="margin-bottom:16px;">基于X与网络搜索的近 1-2 天动态（重点关注已落地、可用的技术）。今日无重大全新模型发布，以下为近期可用更新。</p>
+      <p style="margin-bottom:16px;">基于X与网络搜索的近 1-2 天动态（重点关注已落地、可用的技术）。今日无重大全新模型发布，以下为近期可用更新，包含端侧超小模型与多任务统一模型。</p>
       <table>
         <thead>
           <tr>
@@ -70,6 +70,15 @@
         </thead>
         <tbody>
           <tr>
+            <td><a href="https://huggingface.co/TelegramMessenger/TinyASR" target="_blank">TinyASR</a><br><small>Telegram / dkaraush</small></td>
+            <td>2026-12-27左右</td>
+            <td>超小端侧ASR库与模型集合，每语言包约30-38 MiB（INT4），支持75种语言，支持流式+二通过、词级时间戳、VAD、语言识别。手机/桌面/浏览器（WASM）离线运行，性能优于同级Whisper且体积小两个数量级。</td>
+            <td>是（HF权重、GitHub Rust库+C API、浏览器演示、Telegram Android已集成）</td>
+            <td>是（GPL-3.0）</td>
+            <td>离线手机转写/字幕、隐私敏感语音输入、浏览器端实时语音交互、移动端语音代理</td>
+            <td class="score">9.5/10（极小体积、真实产品集成、多语言高效、离线可用；GPL需注意商业分发）</td>
+          </tr>
+          <tr>
             <td><a href="https://huggingface.co/neuphonic/neutts-mini-1" target="_blank">NeuTTS Mini 1</a><br><small>Neuphonic</small></td>
             <td>2026-12-22</td>
             <td>约37M参数的超小端侧TTS，支持9种语言（英/法/德/西/葡/意/韩/中/日），24kHz流式输出。可选本地语音克隆（额外编码器），在真实手机上首包延迟极低（iPhone中位19ms、Android 48ms）。</td>
@@ -77,6 +86,15 @@
             <td>是（Neuphonic Open License；语音编码器Apache 2.0）</td>
             <td>手机/可穿戴设备离线语音播报、隐私敏感App、实时字幕/朗读、边缘语音代理</td>
             <td class="score">9/10（极小体积、超低延迟、真机验证、多语言+本地克隆；许可证需确认商业细节）</td>
+          </tr>
+          <tr>
+            <td><a href="https://github.com/ASLP-lab/M5-TTS" target="_blank">M5-TTS</a><br><small>ASLP-lab</small></td>
+            <td>2026-11（近期X热议）</td>
+            <td>约50M参数语言模型的轻量TTS（不含codec），支持中/英/德/法/日/韩+粤语/四川话，零样本语音克隆，CPU实时流式推理（ONNX可用）。在Seed测试上表现优秀。</td>
+            <td>是（GitHub代码、HF权重与ONNX版本、演示页与Space、CPU可跑）</td>
+            <td>是（Apache-2.0）</td>
+            <td>移动端离线朗读、方言语音应用、低成本本地TTS、隐私保护语音生成</td>
+            <td class="score">8.5/10（小体积CPU可用、方言支持、完全开源；音调自然度有提升空间）</td>
           </tr>
           <tr>
             <td><a href="https://huggingface.co/Zyphra/ZONOS3-Small" target="_blank">ZONOS3-Small</a><br><small>Zyphra</small></td>
@@ -87,24 +105,6 @@
             <td>服务端多任务语音代理、多语言转写+合成一体化、可控角色语音、音频理解应用</td>
             <td class="score">8.5/10（统一强大、完全开源可商用；需H100级显卡，不适合边缘）</td>
           </tr>
-          <tr>
-            <td><a href="https://huggingface.co/SakanaAI/longtail-tts" target="_blank">LongTail-TTS</a><br><small>Sakana AI</small></td>
-            <td>2026-12-23/24</td>
-            <td>基于Qwen3-TTS 1.7B的约2B日语TTS，专注从纯文本正确朗读难读/稀有汉字（如「吾輩」「〆切」「山茶花」），无需振假名。在SpeechFreq-Yomi基准上约92.3%，超越Gemini 3.8 Flash TTS等。</td>
-            <td>是（HF权重、GitHub推理与评估代码、本地NVIDIA GPU可跑）</td>
-            <td>部分（权重非商用许可证，代码MIT）</td>
-            <td>日语有声书/新闻/教育朗读、难读词正确发音、研究评估</td>
-            <td class="score">7.5/10（日语难读表现突出、本地可用；非商用限制、仅固定单声音、无克隆）</td>
-          </tr>
-          <tr>
-            <td><a href="https://mistral.ai" target="_blank">Voxtral 3.1</a><br><small>Mistral</small></td>
-            <td>2026-12-21（公开预览）</td>
-            <td>语音模型家族更新：含离线/实时ASR（多语言、说话人分离）与TTS（预设声音+即时语音克隆）。TTS在Artificial Analysis榜单表现强，价格约为ElevenLabs的1/6。</td>
-            <td>是（Mistral API公开预览，可直接调用）</td>
-            <td>否（商用API，预览阶段）</td>
-            <td>实时语音代理、多语言客服、低成本高质量合成与转写</td>
-            <td class="score">8/10（性能与价格平衡好、API就绪；预览状态，依赖云端）</td>
-          </tr>
         </tbody>
       </table>
     </div>
@@ -112,7 +112,7 @@
     <div class="card">
       <h2 style="margin-top:0;font-size:18px;">📊 当前趋势</h2>
       <div class="trend">
-        2026-12-27 监测：今日无重大全新发布，但近期高质量开源与商用并行。端侧超小模型（NeuTTS Mini 1）与统一多任务大模型（ZONOS3-Small）并行推进；低延迟流式、本地隐私保护、难读词/多语言一致性持续提升；开源权重（Apache/自定义开放许可证）与高性价比商用API同时活跃。全双工与实时交互仍是重点方向，硬件门槛分化明显（手机级 vs H100级）。
+        2026-12-28 监测：今日无重大全新发布，但端侧超小开源模型持续火热。TinyASR（Telegram）与NeuTTS Mini 1、M5-TTS代表了离线、隐私优先、多语言/方言支持的趋势；统一多任务大模型（ZONOS3-Small）与超小端侧模型并行发展。低延迟流式、本地隐私保护、多语言一致性与方言支持成为亮点；开源权重（Apache/GPL）使得高质量语音能力更易下沉到边缘设备。全双工与实时交互仍是重点方向，硬件门槛从手机CPU到服务器GPU分化明显。
       </div>
     </div>
 
