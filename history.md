@@ -1039,3 +1039,40 @@
 - ChatGPT Dot for Meetings（OpenAI Mac 端无 Bot 入会会议转写与行动项执行助手，PH 12/24 第 6，好书记相关） | https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/ | https://www.digitalapplied.com/blog/chatgpt-dot-meeting-notes-plans-setup-permission ; https://www.producthunt.com/leaderboard/daily/2026/12/24 | 2026-12-22（PH 2026-12-24）
 - Creature Lab（开源机器人物理仿真调试与摔倒回归测试工具，适配足式机器人与机械臂，PH 12/25 第 13） | https://github.com/oney-erge/creature-lab | https://www.producthunt.com/products/creature-lab ; https://www.producthunt.com/leaderboard/daily/2026/12/25 | 2026-12-25
 - 智能家居补充：smarthomeassistant.co.uk 近两日无 AI 硬件新品（首页仍以 2026 年 12 月英国 Home Assistant/Netatmo/Nuki/Eve/UniFi Protect 等选购指南为主） | https://smarthomeassistant.co.uk/ | https://smarthomeassistant.co.uk/ | 2026-12-25 复查
+
+## 2026-12-26
+- 舟山蚂蚁岛创业礼堂 AI 旅拍机落地（免换装生成海岛旅拍照片；评论区同步折射代运营招商风险） | 官网未单独核实 | https://www.sina.cn/news/detail/5379289240568966.html | 2026-12-23
+- 全国 5A 景区 AI 伴游落地数据（5A 景区数字化改造率 100%；颐和园「小颐」年咨询破 120 万/+22.8%；黄山 AI 伴游 435.4 万人；西湖数字导游停留 5h/二消 +30%） | 官网未单独核实 | https://www.thepaper.cn/newsDetail_forward_34789082 | 2026-12-25
+- 元旦冰雪旅游季景区 AI 拍照换装机咨询激增与旺季回本观察（严寒免脱衣换装拍照成冰雪景区二消热门） | 官网未单独核实 | https://www.sohu.com/a/1117663517_123063110 | 2026-12-21
+- Esavvo Defy 智能运动太阳镜（无摄像头、BES2800BP+64GB 离线听歌、四麦+骨传导 32 人对讲、11 语种实时翻译、55g、$349 / $249 VIP 预约） | https://www.esavvo.com/ | https://www.notebookcheck.net/Esavvo-Defy-smart-sunglasses-unveiled-with-on-board-music-32-person-intercom-real-time-translation-and-bone-conducting-mic.1488143.0.html | 2026-12-25
+- PILO 钛金属 AI 语音输入戒指（Yonder Arc，实体按键+触控、离线独立录音 8h+可选 512GB 底座，Kickstarter 超额 22 倍收官并开 Late Pledges，好书记相关） | https://www.kickstarter.com/projects/yonderarc/pilo-private-voice-input-for-everyday-ai | https://gadgetlistings.com/blog/pilo-titanium-ai-voice-ring-kickstarter-funding-late-pledge-december-2026 | 2026-12-25
+- Syno Ring R1 智能眼镜手势控制戒指（轻点/滑动/画圈/长按替代敲镜腿，$99 免预付款预订，预计 2027 Q1 发货） | https://www.synoring.ai/ | https://agihunt.info/p/1a2aad7d63b8b6a740259c4869d | 2026-12-25
+- AIVELA Ring 2（2.4mm/3.6g 超薄陶瓷智能戒指，续航 7–10 天）& Bracelet 1 预告 CES 2027 演示 | 官网未单独核实 | https://idevice.com/aivelas-ring-2-is-a-2-4-mm-ceramic-smart-ring-it-will-demo-at-ces-2027 | 2026-12-25
+- NVIDIA Nemotron Cascade-3（30B-A3B 开源 MoE 智能体编程模型，SWE-bench Verified 75.7） | https://huggingface.co/ | https://firsthandwire.com/story/2026/12/26/nvidia-releases-nemotron-cascade-3-an-open-30b-agentic-coding-model/ | 2026-12-26
+- SolidCraft（免费开源跨平台参数化 3D CAD，支持与 Claude Code/Codex 接力建模，PH 12/26 第 6） | https://solidcraft.io/ | https://www.producthunt.com/products/solidcraft ; https://www.producthunt.com/leaderboard/daily/2026/12/26 | 2026-12-26
+- Sabi-Noema-1.5（开源 27B 循环架构长周期 Agent 模型，Terminal-Bench 2.1 78.7%） | 官网未单独核实 | https://neurohive.io/en/news/sabi-noema-1-5-looped-qwen3-8-27b-open-model/ | 2026-12-25
+- LLM-jp-4.2-8b-thinking（日本 NII Apache 2.0 开源 8B 本地推理模型，同步释放 GGUF） | https://llmc.nii.ac.jp/llm-jp/blog/llm-jp-4-2-8b/ | https://gigazine.net/gsc_news/en/20261225-llm-jp-4-2 | 2026-12-25
+- Nothing Ear (note)（旧项目突然火起来：11/24 首次收录，12/15 发售配合 BTS V 金泰亨全球代言活动几分钟内售罄，官方转为补货后单独发购买链接，好书记相关） | https://nothing.tech/products/ear-note | https://www.asiaartistawards.com/en/news/2026122107025294629 ; https://www.kpopstarz.com/articles/323630/20261220/nothing-ear-note-earbuds-sellout-bts-v.htm | 2026-12-20/21 走红
+- 智能家居补充：smarthomeassistant.co.uk 近两日无 AI 硬件新品（首页仍以 2026 年 12 月英国 Home Assistant/Bosch/WiZ/Netatmo/Nuki/Eve 等选购指南为主） | https://smarthomeassistant.co.uk/ | https://smarthomeassistant.co.uk/ | 2026-12-26 复查
+
+## 2026-12-27
+- SUPER X 炁界超新星科技超乐场（济南经四路万达 2000㎡ 沉浸式 AI 科幻乐园开业，内置「AI 百变秀场」随手拍生成国潮/漫画艺术照 + MR 卡丁车 + XR 全感大空间） | 官网未单独核实 | https://www.sohu.com/a/1120274020_261880 | 2026-12-25（报道 2026-12-26）
+- Vastnaut One 4×4 全腿模块化户外外骨骼（全球首款量产交付四电机双髋+双膝消费级外骨骼，10秒快拆切换双/四电机，VastSynergy AI 实时心率助力） | 官网未单独核实 | https://walkingpost.com/health/vastnaut-launches-4x4-full-leg-exoskeleton/ ; https://www.prnewswire.com/news-releases/vastnaut-launches-the-most-advanced-4x4-full-leg-exoskeleton-vastnaut-one-302967590.html | 2026-12-23
+- Remae Band Alpha Edition（维也纳 Vxneolabs 无屏 AI 记忆手环，双击触发录音、只留转写文本不存原始音频，配套免费 App 与 42 个 Routine，Kickstarter €199，好书记相关） | https://remae.ai/products | https://trendygadget.com/remae-band-alpha-edition-kickstarter-screenless-ai-band/ | 2026-12-26
+- Simplexity Robotics A7 双足人形机器人 & LaST1.0 具身基座模型（预告 CES 2027 现场首发，训练期几何教师+部署期零额外视觉推理开销） | 官网未单独核实 | https://robottoday.com/article/simplexity-robotics-ces-2027-debut-a7-humanoid | 2026-12-26
+- OpenMOSS ETA-RL-27B（Apache 2.0 开源 27B 具身机器人控制模型，Qwen3.8-27B + RL 436步，438 模拟任务成功率 79.27%，通过 Clean MCP 接 5 款编程 Agent 开机器人） | https://github.com/OpenMOSS/OpenETA | https://www.bytenote.net/article/eta-rl-27b-open-weights-438-tasks-7927 | 2026-12-26
+- 蚂蚁百灵 Ling-3.3-flash（开源 560B/25B 激活原生多模态 MoE Agent 模型，1M 上下文，AA v5.1.1 得分 41 居开源 Flash 首位，吞吐最高 2.75x、Token 时延降 50%） | https://huggingface.co/inclusionAI/Ling-3.3-flash | https://www.infoq.cn/article/2OXBHwpRX0p9QPiGV1Te | 2026-12-26
+- sanoTTS（Ampixa Labs 开源极限压缩神经网络 TTS，8,979 参数 2.5-bit 压至 2,795 字节塞进单个二维码，浏览器离线朗读且可跑在 3 美元 ESP32-S3） | https://github.com/Ampixa/sanoTTS | https://www.ithome.com/1/047/808.htm ; https://www.tomshardware.com/tech-industry/artificial-intelligence/nepal-based-ai-lab-squeezes-a-text-to-speech-model-into-a-single-qr-code-all-2-795-bytes-load-from-the-square-itself-with-no-model-download | 2026-12-25/26 报道（12/20 开源单码版）
+- 智能家居补充：smarthomeassistant.co.uk 近两日无 AI 硬件新品（首页仍以 2026 年 12 月英国 Home Assistant/Arlo/Meross/Bosch/WiZ/Netatmo/Nuki/Eve 选购指南为主） | https://smarthomeassistant.co.uk/ | https://smarthomeassistant.co.uk/ | 2026-12-27 复查
+## 2026-12-28
+- 智元 × 珠海长隆飞船乐园「疯狂 101」百台机器人大巡游（600+ 机器人常态化服务，101 台机器人每日 14:30 巡游，自研「灵动LinkBots」群控平台 + 5G-A 切片 + LiDAR/UWB 定位） | https://www.chimelong.com/zh/zh-park-science/ | https://www.jfdaily.com/staticsg/res/html/web/newsDetail.html?id=1237456 | 2026-12-26
+- 远望谷「AI+RFID」数智文旅终端与互动文创体系（RFID 互动护照/NFC 卡牌/盲盒渗透 800+ 核心景区，e 章智显/随行磁信零售终端落地 40+ 新景区） | 官网未单独核实 | https://www.mrjjxw.com/articles/2026-12-22/4684228.html | 2026-12-22
+- 西安城墙「AR 时空镜」多点位无人值守 AR 沉浸终端 + AI 外骨骼 + MR 金甲卫城组合玩法 | 官网未单独核实 | https://www.163.com/dy/article/LF7NQR4J0553TF8P.html | 2026-12-28
+- 魅族 AI 小方块（Meizu AI Cube，4 英寸四边等宽小方屏、99g、5G、Unibody 机身、Flyme AIOS + WorkBuddy 跨智能体协同，12/28 开启预约，1/6 发布） | https://www.meizu.com/ | https://www.ithome.com/1/048/462.htm ; https://www.notebookcheck.net/New-pocket-sized-5G-AI-device-with-4-inch-display-and-99-g-weight-set-to-launch.1489689.0.html | 2026-12-28
+- CT5 HI-ZONE / ZONE HSS1（韩国 CT5 挂脖式无屏多模态 AI Agent 可穿戴设备，获 CES 2027 Travel & Tourism 创新奖，支持实时多语种翻译、景区导览与语义记忆，好书记/文旅双相关） | 官网未单独核实 | https://kr.aving.net/news/articleView.html?idxno=1818574 | 2026-12-28
+- 原力灵机（Dexmal）DM1-Flash / DM1.0-Flash（开源 5B 通用具身机器人基础模型，支持 Thinking/非思考双模式与 vLLM Day-0，178 项真机任务零样本成功率 62.92%，单次平均 64.25 秒） | https://github.com/dexmal/opendm | https://pandaily.com/dexmal-open-sources-dm1-flash-5b-embodied-foundation-model ; https://news.aibase.cn/news/43135 | 2026-12-28
+- Amlogic amlnn-llama.cpp ADLA NPU 版（晶晨开源端侧大模型方案，将 llama.cpp/GGUF 接入 A311Y3 ADLA NPU，支持自动编译缓存与 OpenAI 兼容服务端） | https://github.com/Amlogic-NN/amlnn-llama.cpp | https://m.21jingji.com/article/20261228/herald/887c7a2dae430370be42c63fb970c9f8.html | 2026-12-28
+- visiongrep（MIT 开源本地 CLIP 图像检索 CLI，面向 Claude Code/Codex 等 AI Agent，无需上传与 API Key，PH 12/28 第 11） | https://github.com/udayj/visiongrep | https://www.producthunt.com/products/visiongrep | 2026-12-28
+- Willow Notetaker for iOS（移动版会议纪要应用，PH 12/28 第 8，好书记相关；Mac 版此前已收录） | https://willowvoice.com/ | https://www.producthunt.com/leaderboard/daily/2026/12/28 | 2026-12-28
+- 影石 Insta360 Toast 电子墨水屏相纸（旧项目突然火起来：11/22 已收录，12/25–12/28 出海登陆香港及更多海外市场引发新一轮媒体关注） | https://www.insta360.com/ | https://stuff.co.za/2026/12/28/insta360s-toast-departs-china-to-other-countries-that-want-e-ink-photo-frames/ ; https://www.am730.com.hk/article/1070943 | 2026-12-28 跟进
+- 智能家居补充：smarthomeassistant.co.uk 近两日无 AI 硬件新品（首页仍以 2026 年 12 月英国 Home Assistant/Arlo/Meross/Bosch/WiZ/Netatmo/Nuki/Eve 选购指南为主） | https://smarthomeassistant.co.uk/ | https://smarthomeassistant.co.uk/ | 2026-12-28 复查
