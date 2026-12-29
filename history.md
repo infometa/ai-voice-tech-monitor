@@ -1076,3 +1076,16 @@
 - Willow Notetaker for iOS（移动版会议纪要应用，PH 12/28 第 8，好书记相关；Mac 版此前已收录） | https://willowvoice.com/ | https://www.producthunt.com/leaderboard/daily/2026/12/28 | 2026-12-28
 - 影石 Insta360 Toast 电子墨水屏相纸（旧项目突然火起来：11/22 已收录，12/25–12/28 出海登陆香港及更多海外市场引发新一轮媒体关注） | https://www.insta360.com/ | https://stuff.co.za/2026/12/28/insta360s-toast-departs-china-to-other-countries-that-want-e-ink-photo-frames/ ; https://www.am730.com.hk/article/1070943 | 2026-12-28 跟进
 - 智能家居补充：smarthomeassistant.co.uk 近两日无 AI 硬件新品（首页仍以 2026 年 12 月英国 Home Assistant/Arlo/Meross/Bosch/WiZ/Netatmo/Nuki/Eve 选购指南为主） | https://smarthomeassistant.co.uk/ | https://smarthomeassistant.co.uk/ | 2026-12-28 复查
+
+### 2026-12-29
+- Polygom Into3 Studio 无人自助 3D 拍照亭（96 相机 0.1 秒全身 360° 扫描，4 形态即时打印 + 3D 视频扫码下载 + App 定制手办） | https://www.polygom.studio/about/polygom | https://www.nbntv.co.kr/en/news/articleView.html?idxno=4029428 | 2026-12-22
+- EMEET PIXY Cameraman（全球首款全向移动具身 AI 跟拍机器人，全向底盘+机械臂+云台，CES 2027 首秀） | https://emeet.com | https://www.prnewswire.com/news-releases/emeet-debuts-pixy-cameraman-the-worlds-first-omnidirectional-mobile-robotic-ai-cameraman-at-ces-2027-302975335.html | 2026-12-29
+- 美图 RoboNeo「脑洞剧场」CP33 线下互动区（联袂美图六大影像与谷子设计产品矩阵） | 官网未单独核实 | https://finance.sina.com.cn/stock/t/2026-12-29/doc-inkfvaca9786416.shtml | 2026-12-29
+- Rebodies ReboStep（三星 C-Lab 隐形衣物内穿戴式膝关节助行机器人，获 CES 2027 三项创新奖） | https://www.ces.tech/ces-innovation-awards/2027/rebostep-ultra-thin-robotic-apparel-enabling-invisible-gait-assistance/ | https://en.sedaily.com/business/2026/12/29/samsung-backed-startups-head-to-ces-with-wearable-robots-ai | 2026-12-29
+- 阿里通义千问 Qwen 新一代 AI 穿戴矩阵（AI 眼镜 + AI 耳机，CES 2027 首秀） | 官网未单独核实 | https://technode.com/2026/12/29/alibabas-qwen-to-showcase-new-ai-wearables-at-ces-2027/ | 2026-12-29
+- Telegram TinyASR（35 MB 端侧离线语音识别开源模型，支持 75 种语言与浏览器 WASM，好书记相关） | https://huggingface.co/TelegramMessenger/TinyASR/tree/main | https://durovscode.com/telegram-tinyasr-offline-speech-recognition | 2026-12-28
+- 蚂蚁 Inclusion AI LLaDA3.0-Live（开源全双工语音大模型，7.9B MoE/1.3B 激活，990ms 打断恢复，好书记/景区导览相关） | https://github.com/inclusionAI/LLaDA3.0-Live | https://aiweekly.co/alerts/ants-inclusion-ai-open-sources-llada30-live-duplex-speech-llm | 2026-12-29
+- NVIDIA Open Computer Agent（NOCA，开源沙盒计算机操控 Agent，OSWorld 88.1%，PH 12/29 第 5） | https://github.com/NVIDIA/NOCA | https://www.producthunt.com/leaderboard/daily/2026/12/29 ; https://www.bytenote.net/article/nvidia-noca-002-openshell-osworld-881 | 2026-12-28
+- 腾讯混元 Hypa（物理世界机器人智能体框架，复用 Claude Code/Codex 底座通过 5 个接口控机械臂） | https://hy.tencent.com/research/hypa | https://mlq.ai/news/tencents-hypa-runs-robots-through-claude-code-and-codex-agent-tools/ | 2026-12-29
+- 🔥 旧项目突然火起来：Genspark SecondBrain VoicePad（11/24）& Aina Ring（11/05）入选 TechCrunch 2027 开年六大 AI 语音听写硬件专题（好书记相关） | https://shop.genspark.ai/pages/voicepad ; https://www.aina.com/ | https://techcrunch.com/2026/12/28/talk-softly-and-carry-a-smart-ring-six-dictation-gadgets-for-the-new-year/ | 2026-12-28 跟进
+- 智能家居补充：smarthomeassistant.co.uk 近两日无 AI 硬件新品（首页仍以 2026 年 12 月英国 Home Assistant/Arlo/Meross/Bosch/WiZ/Netatmo 选购指南为主） | https://smarthomeassistant.co.uk/ | https://smarthomeassistant.co.uk/ | 2026-12-29 复查
