@@ -50,12 +50,12 @@
     <header>
       <h1>🎤 AI 语音技术监控仪表盘</h1>
       <div class="subtitle">每天自动更新的 TTS、ASR、语音克隆、语音模型与相关硬件动态</div>
-      <div class="meta">最后更新：2026-12-29 · 端侧超小模型与离线TTS持续火热，TinyASR与Loudkit引领本地化趋势</div>
+      <div class="meta">最后更新：2026-12-30 · TinyASR正式改为Apache 2.0，Kanti Tiny推出254KB超小TTS，端侧轻量化持续加速</div>
     </header>
 
     <div class="card">
       <h2 style="margin-top:0;font-size:18px;">📋 最新技术与模型（去重后）</h2>
-      <p style="margin-bottom:16px;">基于X与网络搜索的近 1-2 天动态（重点关注已落地、可用的技术）。端侧超小开源模型与离线TTS成为亮点。</p>
+      <p style="margin-bottom:16px;">基于X与网络搜索的近 1-2 天动态（重点关注已落地、可用的技术）。今日重点：TinyASR许可证升级与新增超小嵌入式TTS。</p>
       <table>
         <thead>
           <tr>
@@ -70,49 +70,40 @@
         </thead>
         <tbody>
           <tr>
-            <td><a href="https://huggingface.co/TelegramMessenger/TinyASR" target="_blank">TinyASR</a><br><small>Telegram</small></td>
-            <td>2026-12-17/27</td>
-            <td>超小端侧ASR库与模型，每语言包约30-38 MiB（INT4），支持75种语言，支持流式+二通过、词级时间戳、VAD、语言识别。手机/桌面/浏览器（WASM）离线运行，多语言性能优于同级商业端侧系统。</td>
-            <td>是（HF权重、GitHub Rust库+C API、浏览器演示、Telegram Android已集成）</td>
-            <td>是（GPL-3.0）</td>
-            <td>离线手机转写/字幕、隐私敏感语音输入、浏览器端实时语音交互、移动端语音代理</td>
-            <td class="score">9.5/10（极小体积、真实产品集成、多语言高效、离线可用；GPL需注意商业分发）</td>
+            <td><a href="https://huggingface.co/TelegramMessenger/TinyASR" target="_blank">TinyASR</a><br><small>Telegram / Pavel Durov</small></td>
+            <td>2026-12-17（初发） / 12-29~30（Apache 2.0）</td>
+            <td>超小端侧多语言ASR库与模型集合，每语言包约30-38 MiB（INT4，约60M参数），支持75种语言/脚本变体。CPU仅运行，支持流式+二通过、时间戳、VAD，手机/桌面/浏览器（WASM）完全离线。多语言性能接近或优于Whisper Large等大模型。</td>
+            <td>是（HF权重、GitHub Rust库+C API、浏览器演示、已集成Telegram Android，多个第三方应用）</td>
+            <td>是（现Apache 2.0，之前GPL-3.0+例外）</td>
+            <td>离线手机听写/字幕、隐私敏感语音输入、浏览器端实时交互、移动端语音代理、嵌入式设备</td>
+            <td class="score">9.5/10（极小体积、真实产品集成、多语言高效、完全离线；Apache许可大大提升商业可用性）</td>
           </tr>
           <tr>
-            <td><a href="https://github.com/loudreader/loudkit" target="_blank">Loudkit</a><br><small>LoudReader / Jeremi Podlasek</small></td>
-            <td>2026-12-28（亮点）</td>
-            <td>开源离线TTS引擎，64个声音、10种语言，10秒语音克隆，747MB模型。支持iPhone实时、GPU/CPU运行，多SDK（Python/Swift/Go/Rust/TS），完全本地无云。</td>
-            <td>是（GitHub、HF模型、Colab、在线演示、iOS App集成）</td>
+            <td><a href="https://github.com/kantiai/kanti-tts" target="_blank">Kanti Tiny</a><br><small>Kanti AI</small></td>
+            <td>2026-12-27~29</td>
+            <td>极致小型英语神经TTS，引擎+词典+规则+声音全包仅约254 KB（259,878字节），纯C99无malloc，24 kHz单声道。可在ESP32-C3等微控制器、浏览器、CPU上运行（ESP32-C3约6s/秒语音）。</td>
+            <td>是（GitHub源码、官网浏览器演示、Python包、ESP32实测固件）</td>
             <td>是（Apache 2.0）</td>
-            <td>离线阅读器、本地语音代理、多语言配音、隐私敏感TTS应用</td>
-            <td class="score">8.5/10（完全离线、多语言克隆、多SDK易用、可商用；模型约747MB中等体积）</td>
+            <td>微控制器/传感器语音播报、智能玩具、低功耗设备提示、离线嵌入式语音、实验性微型语音</td>
+            <td class="score">7.5/10（极致轻量、可商用、真实硬件跑通；仅英语、弱芯非实时、音质中等）</td>
+          </tr>
+          <tr>
+            <td><a href="https://huggingface.co/Zyphra/ZONOS3-Small" target="_blank">ZONOS3-Small</a><br><small>Zyphra</small></td>
+            <td>2026-12-22</td>
+            <td>61B总参数 / 3.9B激活的MoE音频-语言模型，单一checkpoint支持TTS（零样本克隆、音色设计、情绪控制）、ASR、语音翻译（195语言）、音频QA与音效生成。100+语言。</td>
+            <td>是（HF权重、GitHub推理引擎/Studio、托管API、SGLang/vLLM支持）</td>
+            <td>是（Apache 2.0）</td>
+            <td>服务端多任务语音代理、高质量多语言转写+合成、可控角色语音、音频理解与生成</td>
+            <td class="score">8.5/10（统一强大、完全开源、自然语言控制；需高端GPU（约40GiB+），基础检查点）</td>
           </tr>
           <tr>
             <td><a href="https://github.com/Ampixa/sanoTTS" target="_blank">sanoTTS (QR版)</a><br><small>Ampixa Labs</small></td>
             <td>2026-12-20/28</td>
-            <td>极致小型英语神经TTS，8,979参数压缩至2,795字节嵌入单张QR码（或两张含G2P），浏览器本地解码合成，完全无需下载模型。WER约11%，适合极端设备。</td>
-            <td>是（GitHub、在线QR演示、Python离线脚本、浏览器可跑）</td>
+            <td>极致小型英语神经TTS，模型压缩至2,795字节嵌入单张QR码（或两张含G2P），浏览器本地解码合成，完全无需下载模型。WER约11-19%。</td>
+            <td>是（GitHub、在线QR演示、Python脚本）</td>
             <td>是（开源）</td>
             <td>极端嵌入式语音播报、断网演示、教育/低功耗设备、实验性微型语音</td>
             <td class="score">7/10（极致小体积、零下载、完全离线；质量一般、仅英语）</td>
-          </tr>
-          <tr>
-            <td><a href="https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family" target="_blank">Voxtral 3.1</a><br><small>Mistral AI</small></td>
-            <td>2026-12-21</td>
-            <td>四款音频模型Public Preview：离线/实时STT（54/46语言，从$0.0035/分钟）、TTS（39语言+方言，43声音，克隆，$13/M字符）。实时流式低延迟。</td>
-            <td>是（API & AI Studio可用，公开预览）</td>
-            <td>否（闭源API）</td>
-            <td>企业语音代理、多语言会议转写、实时客服、欧洲/美国托管语音应用</td>
-            <td class="score">8/10（多语言强、价格竞争力、实时支持；非开源、预览阶段）</td>
-          </tr>
-          <tr>
-            <td><a href="https://huggingface.co/Zyphra/ZONOS3-Small" target="_blank">ZONOS3-Small</a><br><small>Zyphra</small></td>
-            <td>2026-12-23</td>
-            <td>61B总/约3.9B激活MoE音频模型，统一TTS、克隆、ASR（含说话人）、语音翻译（195语言）、音频QA。自然语言控制强。</td>
-            <td>是（HF权重、GitHub推理/演示、SGLang、Cloud API）</td>
-            <td>是（Apache 2.0）</td>
-            <td>服务端多任务语音代理、多语言转写+合成、可控角色语音、音频理解</td>
-            <td class="score">8.5/10（统一强大、完全开源；需H100级资源）</td>
           </tr>
         </tbody>
       </table>
@@ -121,7 +112,7 @@
     <div class="card">
       <h2 style="margin-top:0;font-size:18px;">📊 当前趋势</h2>
       <div class="trend">
-        2026-12-29 监测：端侧超小开源模型与完全离线TTS持续主导。Telegram TinyASR（30-38MiB/75语言）仍在HF热门并实际集成于产品；Loudkit提供64声音多语言本地TTS与克隆，Apache可商用；Ampixa sanoTTS将语音模型压缩至QR码级别展示极端可能性。Mistral Voxtral 3.1以竞争力价格与多语言实时能力补充商用API。整体趋势：低延迟流式、完全离线隐私、多语言/方言一致性、极致轻量化并行发展；开源权重使高质量语音更易下沉到边缘设备，全双工与实时交互仍是重点。
+        2026-12-30 监测：端侧超小开源模型与完全离线仍为核心趋势。Telegram TinyASR正式切换至Apache 2.0，大大降低商业集成门槛，30-38MiB/75语言的实用性使其在HF与开发者社区持续爆发。Kanti Tiny将完整英语神经TTS（含引擎）压缩到254 KB并在ESP32实测，展示微控制器级语音可能性。ZONOS3-Small等大规模开源权重提供统一多任务能力。整体趋势：极致轻量化与端侧部署加速、开源许可证更友好（Apache 2.0普及）、多语言一致性与低延迟流式并行发展；高质量语音能力正快速下沉到边缘与嵌入式设备。
       </div>
     </div>
 
