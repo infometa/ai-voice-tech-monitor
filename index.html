@@ -50,12 +50,12 @@
     <header>
       <h1>🎤 AI 语音技术监控仪表盘</h1>
       <div class="subtitle">每天自动更新的 TTS、ASR、语音克隆、语音模型与相关硬件动态</div>
-      <div class="meta">最后更新：2026-12-30 · TinyASR正式改为Apache 2.0，Kanti Tiny推出254KB超小TTS，端侧轻量化持续加速</div>
+      <div class="meta">最后更新：2026-12-31 · 阿里发布Qwen-Audio-4系列（Live/TTS/ASR），TTS在Artificial Analysis双榜登顶</div>
     </header>
 
     <div class="card">
       <h2 style="margin-top:0;font-size:18px;">📋 最新技术与模型（去重后）</h2>
-      <p style="margin-bottom:16px;">基于X与网络搜索的近 1-2 天动态（重点关注已落地、可用的技术）。今日重点：TinyASR许可证升级与新增超小嵌入式TTS。</p>
+      <p style="margin-bottom:16px;">基于X与网络搜索的近 1-2 天动态（重点关注已落地、可用的技术）。今日重点：阿里巴巴Qwen-Audio-4语音全家桶上线。</p>
       <table>
         <thead>
           <tr>
@@ -70,40 +70,31 @@
         </thead>
         <tbody>
           <tr>
-            <td><a href="https://huggingface.co/TelegramMessenger/TinyASR" target="_blank">TinyASR</a><br><small>Telegram / Pavel Durov</small></td>
+            <td><a href="https://www.alibabacloud.com/help/en/model-studio/qwen-audio-tts-http-api" target="_blank">Qwen-Audio-4 系列</a><br><small>Alibaba / 阿里云百炼 & 千问平台</small><br>（Live / TTS / ASR）</td>
+            <td>2026-12-30</td>
+            <td>三款专项模型：Live为原生全双工实时交互（边听边说、可语音中断/修改任务，FDB六项中五项第一）；TTS支持138种语言+24种方言、零样本克隆与音色/韵律解耦，在Artificial Analysis Provider Voice与Controlled Voice英文榜登顶（Elo 1370）；ASR支持153种语言、实时多说话人分离，且支持共享屏幕视觉上下文识别术语。部分后训练在平头哥真武脈芯片上完成。Live价格低至0.18元/分钟。</td>
+            <td>是（已上线千问AI平台/百炼API，HTTP/WebSocket/SDK可用；目前主要通过Aliyun国内可访问，国际版尚未全面开放）</td>
+            <td>否（仅API服务，未发布权重）</td>
+            <td>实时语音代理/办公Agent、语音编程（Voice Coding）、多语言配音与克隆、会议转写与多说话人分离、智能座舱、客服系统</td>
+            <td class="score">9/10（榜单领先、多语言强、价格极低、全双工实用；但非开源、国际访问受限、需实测延迟与方言稳定性）</td>
+          </tr>
+          <tr>
+            <td><a href="https://huggingface.co/TelegramMessenger/TinyASR" target="_blank">TinyASR</a><br><small>Telegram</small></td>
             <td>2026-12-17（初发） / 12-29~30（Apache 2.0）</td>
-            <td>超小端侧多语言ASR库与模型集合，每语言包约30-38 MiB（INT4，约60M参数），支持75种语言/脚本变体。CPU仅运行，支持流式+二通过、时间戳、VAD，手机/桌面/浏览器（WASM）完全离线。多语言性能接近或优于Whisper Large等大模型。</td>
-            <td>是（HF权重、GitHub Rust库+C API、浏览器演示、已集成Telegram Android，多个第三方应用）</td>
-            <td>是（现Apache 2.0，之前GPL-3.0+例外）</td>
-            <td>离线手机听写/字幕、隐私敏感语音输入、浏览器端实时交互、移动端语音代理、嵌入式设备</td>
-            <td class="score">9.5/10（极小体积、真实产品集成、多语言高效、完全离线；Apache许可大大提升商业可用性）</td>
-          </tr>
-          <tr>
-            <td><a href="https://github.com/kantiai/kanti-tts" target="_blank">Kanti Tiny</a><br><small>Kanti AI</small></td>
-            <td>2026-12-27~29</td>
-            <td>极致小型英语神经TTS，引擎+词典+规则+声音全包仅约254 KB（259,878字节），纯C99无malloc，24 kHz单声道。可在ESP32-C3等微控制器、浏览器、CPU上运行（ESP32-C3约6s/秒语音）。</td>
-            <td>是（GitHub源码、官网浏览器演示、Python包、ESP32实测固件）</td>
+            <td>超小端侧多语言ASR库与模型集合，每语言包约30-38 MiB（INT4，约60M参数），支持75种语言。CPU仅运行，支持流式、完全离线，手机/桌面/浏览器可用。</td>
+            <td>是（HF权重、GitHub库、浏览器演示、Telegram集成）</td>
             <td>是（Apache 2.0）</td>
-            <td>微控制器/传感器语音播报、智能玩具、低功耗设备提示、离线嵌入式语音、实验性微型语音</td>
-            <td class="score">7.5/10（极致轻量、可商用、真实硬件跑通；仅英语、弱芯非实时、音质中等）</td>
+            <td>离线手机听写/字幕、隐私敏感语音输入、端侧语音代理</td>
+            <td class="score">9.5/10（极小体积、真实集成、多语言高效、完全离线；许可证友好）</td>
           </tr>
           <tr>
-            <td><a href="https://huggingface.co/Zyphra/ZONOS3-Small" target="_blank">ZONOS3-Small</a><br><small>Zyphra</small></td>
-            <td>2026-12-22</td>
-            <td>61B总参数 / 3.9B激活的MoE音频-语言模型，单一checkpoint支持TTS（零样本克隆、音色设计、情绪控制）、ASR、语音翻译（195语言）、音频QA与音效生成。100+语言。</td>
-            <td>是（HF权重、GitHub推理引擎/Studio、托管API、SGLang/vLLM支持）</td>
-            <td>是（Apache 2.0）</td>
-            <td>服务端多任务语音代理、高质量多语言转写+合成、可控角色语音、音频理解与生成</td>
-            <td class="score">8.5/10（统一强大、完全开源、自然语言控制；需高端GPU（约40GiB+），基础检查点）</td>
-          </tr>
-          <tr>
-            <td><a href="https://github.com/Ampixa/sanoTTS" target="_blank">sanoTTS (QR版)</a><br><small>Ampixa Labs</small></td>
-            <td>2026-12-20/28</td>
-            <td>极致小型英语神经TTS，模型压缩至2,795字节嵌入单张QR码（或两张含G2P），浏览器本地解码合成，完全无需下载模型。WER约11-19%。</td>
-            <td>是（GitHub、在线QR演示、Python脚本）</td>
-            <td>是（开源）</td>
-            <td>极端嵌入式语音播报、断网演示、教育/低功耗设备、实验性微型语音</td>
-            <td class="score">7/10（极致小体积、零下载、完全离线；质量一般、仅英语）</td>
+            <td><a href="https://gradium.ai/blog/phonon-gets-smaller-dec-2026" target="_blank">Phonon Small（超小模型）</a><br><small>Gradium</small></td>
+            <td>2026-12-15</td>
+            <td>三款超小英语开源TTS模型（4.5M~13M参数），最小下载包仅11.5 MB，完全离线，支持自定义音色与短录音克隆。适合微控制器、浏览器、老手机。</td>
+            <td>是（HF权重、官方演示、端侧可运行）</td>
+            <td>是（CC-BY-NC）</td>
+            <td>端侧离线语音播报、智能玩具、低功耗设备、浏览器本地TTS</td>
+            <td class="score">8/10（极致轻量、离线可用、支持克隆；非商业许可、仅英语）</td>
           </tr>
         </tbody>
       </table>
@@ -112,7 +103,7 @@
     <div class="card">
       <h2 style="margin-top:0;font-size:18px;">📊 当前趋势</h2>
       <div class="trend">
-        2026-12-30 监测：端侧超小开源模型与完全离线仍为核心趋势。Telegram TinyASR正式切换至Apache 2.0，大大降低商业集成门槛，30-38MiB/75语言的实用性使其在HF与开发者社区持续爆发。Kanti Tiny将完整英语神经TTS（含引擎）压缩到254 KB并在ESP32实测，展示微控制器级语音可能性。ZONOS3-Small等大规模开源权重提供统一多任务能力。整体趋势：极致轻量化与端侧部署加速、开源许可证更友好（Apache 2.0普及）、多语言一致性与低延迟流式并行发展；高质量语音能力正快速下沉到边缘与嵌入式设备。
+        2026-12-31 监测：语音AI继续向低成本、高质量多语言与全双工实时交互演进。阿里Qwen-Audio-4-TTS在Artificial Analysis英文语音合成与克隆榜登顶，支持百种以上语言方言，Live模型实现原生全双工与任务中断，ASR新增视觉上下文能力，部分训练已迁移至国产芯片。中国队伍在中英文克隆榜前列包揽，成本优势明显（分钟级定价）。同时端侧超小开源模型（TinyASR、Phonon等）仍在加速离线部署。整体趋势：低延迟全双工、多语言一致性与克隆质量提升、API价格大幅下降，但头部模型仍以闭源API为主，开源重点在极端轻量化。
       </div>
     </div>
 
