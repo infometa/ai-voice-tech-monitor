@@ -1111,3 +1111,17 @@
 - 小米 Xiaomi-Robotics-2（XR-2）通用机器人基座模型（Apache 2.0，200+ 开放任务开箱即用，连续 20h 工厂作业，权重待放） | https://robotics.xiaomi.com/xiaomi-robotics-2.html ; https://github.com/XiaomiRobotics/Xiaomi-Robotics-2 | https://aiproducthub.cn/newsflash/xiaomi-robotics-2-open-source-200-tasks/ | 2026-12-30
 - Unsloth Creative Studio（v0.1.944/945-beta，Apache 2.0 本地图像/视频/音乐/TTS与10秒声音克隆一体化工作台，PH 12/31 #4） | https://unsloth.ai/creative ; https://github.com/unslothai/unsloth | https://www.bytenote.net/article/unsloth-01944-creative-studio-86114-stars-local-media ; https://hunted.space/all-products/2026/December/31 | 2026-12-30（PH 2026-12-31）
 - 智能家居补充：smarthomeassistant.co.uk 近两日无 AI 硬件新品（首页仍以 2026 年 12 月英国 Home Assistant/Zigbee/温控/安防选购指南为主） | https://smarthomeassistant.co.uk/ | https://smarthomeassistant.co.uk/ | 2026-12-31 复查
+
+## 2027-01-01
+- 泰山文旅集团「25台具身机器人元旦六点位全域联动展演」（天街/太平顶/红门等6点位，人形机器人+机器狗，央视直播） | 官网未单独核实 | https://www.163.com/dy/article/LFJ1TUO20514CFC7.html | 2027-01-01
+- 智元机器人 × 珠海长隆海洋王国「AGIBOT · 机甲星夜」跨年600架无人机与烟花大秀 | https://agibot.com/ | https://agibot.com/news/newsroom/agibot-and-chimelong-ring-in-2027-with-robot-the-2tjbde | 2026-12-31
+- 宜昌「ZAI2036人机共生街区」正式开街（200+台具身机器人落地三峡非遗in巷+湖北文旅5000万消费券，此前12月初收录筹建预告） | 官网未单独核实 | https://www.sohu.com/a/1122539551_362042 | 2026-12-31
+- Khadas VIM 5 Block（4.7寸屏语音直出App掌上AI创作终端）+ Mind Pro 96GB 桌面本地算力节点 | https://www.khadas.com/ | https://businessupturn.com/technology/khadas-puts-a-voice-to-app-terminal-in-your-hand-and-96gb-of-memory-on-your-desk/ | 2026-12-31
+- Noise Alt Watch（Agentic AI 智能手表，语音代办打车/点餐/邮件+主动预测执行，CES 2027） | https://www.gonoise.com/ | https://indiantelevision.com/mam/noise-unveils-agentic-ai-smartwatch-ahead-of-ces-2027/ | 2026-12-31
+- 智元机器人 AgiBot NORA（103自由度超仿生具身偶像机器人，49kg，AGILE全身运控） | https://agibot.com/ | https://global.eefocus.com/article/agibot-unveils-nora-a-hyper-realistic-embodied-idol-robot-with-103-dofs.html | 2026-12-30
+- OlloBot OlloTi & OlloNeon（第二代家庭陪伴概念机器人+桌面功能型陪伴机器人，CES 2027首秀） | https://www.ollobot.com/ | https://www.morningstar.com/news/pr-newswire/20261231cn28269/building-on-olloni-ss1-pre-orders-ollobot-to-debut-two-new-robots-to-ces-2027 | 2026-12-31
+- THIRDREALITY CES 2027 离线优先 Zigbee 3.0 / Matter 新品矩阵与 Gen 3 双本地中枢 | https://3reality.com/ | https://www.pokipsie.ch/news/thirdreality-ces-2027/ | 2026-12-30
+- Voice Cube（ESP32-S3 + ESPHome 开源 Home Assistant 本地语音助手方块） | 开源DIY项目（官网未单独核实） | https://www.electronicsforu.com/news/esp32-s3-powers-cube-shaped-smart-home-voice-assistant | 2026-12-29
+- 蚂蚁 inclusionAI LLaDA3.0-Air-Preview（124B MIT协议开源视觉语言模型，块扩散自投机解码提速3.27倍） | https://huggingface.co/inclusionAI | https://news.lavx.hu/article/ant-group-s-inclusionai-open-sources-124b-llada3-0-air-preview-vlm-with-self-spec-decoding | 2026-12-31
+- Home Assistant 2027.1 Beta（能源面板新增集中供暖与基础费、Matter门锁定时权限） | https://www.home-assistant.io/ | https://appdevelopermagazine.com/home-assistant-2027.1-beta-adds-heating/ | 2026-12-30
+- 智能家居补充：smarthomeassistant.co.uk 今日更新 Best Sonos Speakers UK (2027)，无 AI 硬件新品 | https://smarthomeassistant.co.uk/ | https://smarthomeassistant.co.uk/ | 2027-01-01
